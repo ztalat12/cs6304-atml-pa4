@@ -1,0 +1,7 @@
+method,end,middle,start
+fp16,1.0,1.0,1.0
+evict_sink_recent,1.0,0.0,0.0
+evict_question,1.0,1.0,1.0
+int4_token,0.0,0.0,0.0
+int4_kivi,1.0,1.0,1.0
+hybrid_q_int2,1.0,0.9666666666666667,1.0

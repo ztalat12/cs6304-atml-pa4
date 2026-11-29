@@ -1,0 +1,7 @@
+method,2048,4096
+fp16,1.0,1.0
+evict_sink_recent,0.3333333333333333,0.3333333333333333
+evict_question,1.0,1.0
+int4_token,0.0,0.0
+int4_kivi,1.0,1.0
+hybrid_q_int2,0.9777777777777777,1.0

@@ -1,0 +1,92 @@
+[
+ {
+  "label": "transformers pinned for cache editing",
+  "intended": "4.57.1",
+  "actual": "4.57.1",
+  "ok": true
+ },
+ {
+  "label": "huggingface_hub pinned",
+  "intended": "0.36.2",
+  "actual": "0.36.2",
+  "ok": true
+ },
+ {
+  "label": "180 frozen prompts, balanced 2 x 3 x 3 grid with 10 per cell",
+  "intended": "(180, {10})",
+  "actual": "(180, {10})",
+  "ok": true
+ },
+ {
+  "label": "gold evidence characters match the supplied evidence text (all prompts)",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "gold evidence token span decodes to text containing the code (all prompts)",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "the question suffix starts at QUESTION_BEGIN and the evidence lies in the pre-question context",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "split prefill+suffix logits == one full forward (FP16 tolerance)",
+  "intended": "max |dlogit| < 0.2, top-1 agree >= 0.95",
+  "actual": "[(0.127, 0.9705882668495178), (0.104, 1.0), (0.098, 1.0)]",
+  "ok": true
+ },
+ {
+  "label": "100% retention through the cache-edit path reproduces ordinary generation",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "our manual greedy loop == model.generate (greedy)",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "evicted cache with ABSOLUTE rotary positions == full cache with those keys masked out",
+  "intended": "max |dlogit| < 0.2",
+  "actual": "[0.115, 0.095, 0.088]",
+  "ok": true
+ },
+ {
+  "label": "all validation logits finite",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "every prompt finished without error",
+  "intended": "180",
+  "actual": "180",
+  "ok": true
+ },
+ {
+  "label": "every compressed cache stays within its INT4 reference budget",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "FP16 reference produces finite logits on every prompt",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "actual packed bytes == byte formula used for the budget (every benchmark shape)",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ }
+]

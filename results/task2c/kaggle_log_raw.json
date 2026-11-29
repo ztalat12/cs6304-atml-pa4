@@ -1,0 +1,210 @@
+[{"stream_name":"stderr","time":7.651624409,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.651666236,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.651669956,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.651672412,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.230696271,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.230750928,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.230755983,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.230760115,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.60070181,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":24.600731495,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":24.600736858,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":24.600741016,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":24.600745141,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":31.262813408,"data":"\u001b[0mcourse data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets\n"}
+,{"stream_name":"stdout","time":31.262844305,"data":"locked upstream revisions: {\n"}
+,{"stream_name":"stdout","time":31.26284905,"data":" \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":31.262852805,"data":" \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":31.262856412,"data":" \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":31.26286001,"data":" \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":31.262863399,"data":" \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":31.26286685,"data":" \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":31.262870291,"data":" \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":31.262873836,"data":"}\n"}
+,{"stream_name":"stderr","time":57.082987502,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":57.083029453,"data":"I0000 00:00:1795926851.452013      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":57.285923479,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":57.285943026,"data":"I0000 00:00:1795926851.452013      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":57.285978088,"data":"\n"}
+,{"stream_name":"stderr","time":57.285982574,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":57.285986445,"data":"I0000 00:00:1795926851.452013      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":83.454459209,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'revision': '989aa7980e4cf806f80c7fef2b1adb7bc71aa306', 'data_source_revisions': {'c4': '1588ec454efa1a09f29cd18ddd04fe05fc8653a2', 'wikitext': 'b08601e04326c79dfdd32d625aee71d232d685c3', 'hellaswag': '218ec52e09a7e7462a5400043bb9a69a41d06b76', 'gsm8k': '740312add88f781978c0658806c59bc2815b9866', 'model_base': '8faed761d45a263340a0528343f099c05c9a4323', 'model_target': '989aa7980e4cf806f80c7fef2b1adb7bc71aa306', 'model_draft': '7ae557604adf67be50417f59c2c2f167def9a775'}, 'torch': '2.11.0+cu130', 'transformers': '4.57.1', 'huggingface_hub': '0.36.2', 'gpu': 'Tesla T4', 'attn_implementation': 'sdpa', 'dtype': 'torch.float16'}\n"}
+,{"stream_name":"stdout","time":83.454493758,"data":"[PASS] transformers pinned for cache editing\n"}
+,{"stream_name":"stdout","time":83.454499093,"data":"        intended: 4.57.1\n"}
+,{"stream_name":"stdout","time":83.454502727,"data":"        actual:   4.57.1\n"}
+,{"stream_name":"stdout","time":83.454506058,"data":"[PASS] huggingface_hub pinned\n"}
+,{"stream_name":"stdout","time":83.454509298,"data":"        intended: 0.36.2\n"}
+,{"stream_name":"stdout","time":83.454512673,"data":"        actual:   0.36.2\n"}
+,{"stream_name":"stdout","time":83.489013115,"data":"layers 28, query heads 12, KV heads 2 (GQA), head dim 128 -\u003e 28,672 bytes per cached FP16 position\n"}
+,{"stream_name":"stdout","time":85.053448971,"data":"[PASS] 180 frozen prompts, balanced 2 x 3 x 3 grid with 10 per cell\n"}
+,{"stream_name":"stdout","time":85.053484582,"data":"        intended: (180, {10})\n"}
+,{"stream_name":"stdout","time":85.053488437,"data":"        actual:   (180, {10})\n"}
+,{"stream_name":"stdout","time":85.053490909,"data":"[PASS] gold evidence characters match the supplied evidence text (all prompts)\n"}
+,{"stream_name":"stdout","time":85.053493471,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":85.053495751,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":85.053497921,"data":"[PASS] gold evidence token span decodes to text containing the code (all prompts)\n"}
+,{"stream_name":"stdout","time":85.053500216,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":85.053502401,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":85.053504686,"data":"[PASS] the question suffix starts at QUESTION_BEGIN and the evidence lies in the pre-question context\n"}
+,{"stream_name":"stdout","time":85.053506988,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":85.053509146,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":85.053511311,"data":"   nominal 2048: actual encoded prompt tokens (chat template included) min 2639, mean 2661, max 2683\n"}
+,{"stream_name":"stdout","time":85.053513716,"data":"   nominal 4096: actual encoded prompt tokens (chat template included) min 5226, mean 5251, max 5277\n"}
+,{"stream_name":"stdout","time":85.053516014,"data":"   evidence relative token position,  start: mean 0.09 (min 0.08, max 0.09)\n"}
+,{"stream_name":"stdout","time":85.053518261,"data":"   evidence relative token position, middle: mean 0.48 (min 0.48, max 0.49)\n"}
+,{"stream_name":"stdout","time":85.05352051,"data":"   evidence relative token position,    end: mean 0.90 (min 0.90, max 0.90)\n"}
+,{"stream_name":"stdout","time":85.05353113,"data":"Example suffix: 'QUESTION_BEGIN\\nWhat is the access code for CASE-2048-START-0-00? Reply with only five digits.\u003c|im_end|\u003e\\n\u003c|im_start|\u003eassistant\\n'\n"}
+,{"stream_name":"stderr","time":88.841033154,"data":"The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.\n"}
+,{"stream_name":"stderr","time":88.841080925,"data":"\n"}
+,{"stream_name":"stderr","time":88.841085726,"data":"The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.\n"}
+,{"stream_name":"stdout","time":90.678809708,"data":"{'id': 'KV-2048-start-0-00', 'L': 2633, 'split_vs_direct_maxabs': 0.126953125, 'split_vs_direct_top1': 0.9705882668495178, 'edit100_same_tokens': True, 'edit100_first_logit_maxabs': 0.0, 'ordinary_vs_hf_generate_same': True, 'evicted_vs_masked_maxabs': 0.115234375, 'evicted_vs_masked_top1': 1.0, 'all_finite': True, 'ordinary_answer': '26836'}\n"}
+,{"stream_name":"stdout","time":94.787873805,"data":"{'id': 'KV-2048-start-0-01', 'L': 2641, 'split_vs_direct_maxabs': 0.103515625, 'split_vs_direct_top1': 1.0, 'edit100_same_tokens': True, 'edit100_first_logit_maxabs': 0.0, 'ordinary_vs_hf_generate_same': True, 'evicted_vs_masked_maxabs': 0.0947265625, 'evicted_vs_masked_top1': 1.0, 'all_finite': True, 'ordinary_answer': '19180'}\n"}
+,{"stream_name":"stdout","time":98.900512112,"data":"{'id': 'KV-2048-start-0-02', 'L': 2641, 'split_vs_direct_maxabs': 0.09814453125, 'split_vs_direct_top1': 1.0, 'edit100_same_tokens': True, 'edit100_first_logit_maxabs': 0.0, 'ordinary_vs_hf_generate_same': True, 'evicted_vs_masked_maxabs': 0.087890625, 'evicted_vs_masked_top1': 1.0, 'all_finite': True, 'ordinary_answer': '24040'}\n"}
+,{"stream_name":"stdout","time":98.934854964,"data":"[PASS] split prefill+suffix logits == one full forward (FP16 tolerance)\n"}
+,{"stream_name":"stdout","time":98.934877063,"data":"        intended: max |dlogit| \u003c 0.2, top-1 agree \u003e= 0.95\n"}
+,{"stream_name":"stdout","time":98.934882694,"data":"        actual:   [(0.127, 0.9705882668495178), (0.104, 1.0), (0.098, 1.0)]\n"}
+,{"stream_name":"stdout","time":98.934887192,"data":"[PASS] 100% retention through the cache-edit path reproduces ordinary generation\n"}
+,{"stream_name":"stdout","time":98.934891534,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":98.934895704,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":98.934899754,"data":"[PASS] our manual greedy loop == model.generate (greedy)\n"}
+,{"stream_name":"stdout","time":98.934903998,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":98.934908111,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":98.934912237,"data":"[PASS] evicted cache with ABSOLUTE rotary positions == full cache with those keys masked out\n"}
+,{"stream_name":"stdout","time":98.934916594,"data":"        intended: max |dlogit| \u003c 0.2\n"}
+,{"stream_name":"stdout","time":98.934920738,"data":"        actual:   [0.115, 0.095, 0.088]\n"}
+,{"stream_name":"stdout","time":98.934926754,"data":"[PASS] all validation logits finite\n"}
+,{"stream_name":"stdout","time":98.934934355,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":98.934937381,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":99.135117861,"data":"0 prompts already done; aligned-generation examples will be prompts ['KV-2048-end-8-00', 'KV-2048-middle-8-00', 'KV-2048-start-8-00', 'KV-4096-end-8-00', 'KV-4096-middle-8-00', 'KV-4096-start-8-00']\n"}
+,{"stream_name":"stdout","time":104.973034255,"data":"   prompt   KV-2048-start-0-00 (L=2633, start, 0 distr.): FP16 '26836' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 6s\n"}
+,{"stream_name":"stdout","time":162.398696863,"data":"   prompt   KV-2048-start-2-00 (L=2639, start, 2 distr.): FP16 '68251' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 63s\n"}
+,{"stream_name":"stdout","time":220.36857378,"data":"   prompt   KV-2048-start-8-00 (L=2607, start, 8 distr.): FP16 '67030' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 121s\n"}
+,{"stream_name":"stdout","time":278.594286774,"data":"   prompt  KV-2048-middle-0-00 (L=2642, middle, 0 distr.): FP16 '32056' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 179s\n"}
+,{"stream_name":"stdout","time":336.767225751,"data":"   prompt  KV-2048-middle-2-00 (L=2635, middle, 2 distr.): FP16 '49115' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 237s\n"}
+,{"stream_name":"stdout","time":394.971862981,"data":"   prompt  KV-2048-middle-8-00 (L=2613, middle, 8 distr.): FP16 '84561' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✗ | 296s\n"}
+,{"stream_name":"stdout","time":453.237178307,"data":"   prompt     KV-2048-end-0-00 (L=2638, end, 0 distr.): FP16 '38757' | evict_sink_recent: ✓ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 354s\n"}
+,{"stream_name":"stdout","time":511.05137527,"data":"   prompt     KV-2048-end-2-00 (L=2628, end, 2 distr.): FP16 '99331' | evict_sink_recent: ✓ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 412s\n"}
+,{"stream_name":"stdout","time":569.078301611,"data":"   prompt     KV-2048-end-8-00 (L=2614, end, 8 distr.): FP16 '33634' | evict_sink_recent: ✓ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 470s\n"}
+,{"stream_name":"stdout","time":630.841671242,"data":"   prompt   KV-4096-start-0-00 (L=5217, start, 0 distr.): FP16 '45142' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 532s\n"}
+,{"stream_name":"stdout","time":725.688328819,"data":"   prompt   KV-4096-start-2-00 (L=5214, start, 2 distr.): FP16 '17679' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 626s\n"}
+,{"stream_name":"stdout","time":820.889786523,"data":"   prompt   KV-4096-start-8-00 (L=5201, start, 8 distr.): FP16 '21406' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 722s\n"}
+,{"stream_name":"stdout","time":915.657489468,"data":"   prompt  KV-4096-middle-0-00 (L=5212, middle, 0 distr.): FP16 '30246' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 816s\n"}
+,{"stream_name":"stdout","time":1010.922435294,"data":"   prompt  KV-4096-middle-2-00 (L=5234, middle, 2 distr.): FP16 '89891' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 912s\n"}
+,{"stream_name":"stdout","time":1105.370662904,"data":"   prompt  KV-4096-middle-8-00 (L=5209, middle, 8 distr.): FP16 '73510' | evict_sink_recent: ✗ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 1006s\n"}
+,{"stream_name":"stdout","time":1200.480575045,"data":"   prompt     KV-4096-end-0-00 (L=5233, end, 0 distr.): FP16 '68534' | evict_sink_recent: ✓ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 1101s\n"}
+,{"stream_name":"stdout","time":1295.618084701,"data":"   prompt     KV-4096-end-2-00 (L=5217, end, 2 distr.): FP16 '26084' | evict_sink_recent: ✓ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 1196s\n"}
+,{"stream_name":"stdout","time":1390.698221172,"data":"   prompt     KV-4096-end-8-00 (L=5201, end, 8 distr.): FP16 '59145' | evict_sink_recent: ✓ | evict_question: ✓ | int4_token: ✗ | int4_kivi: ✓ | hybrid_q_int2: ✓ | 1291s\n"}
+,{"stream_name":"stdout","time":1475.554749941,"data":"[PASS] every prompt finished without error\n"}
+,{"stream_name":"stdout","time":1475.554783453,"data":"        intended: 180\n"}
+,{"stream_name":"stdout","time":1475.554787241,"data":"        actual:   180\n"}
+,{"stream_name":"stdout","time":1475.554790243,"data":"[PASS] every compressed cache stays within its INT4 reference budget\n"}
+,{"stream_name":"stdout","time":1475.554793825,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":1475.554812061,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":1475.554817549,"data":"[PASS] FP16 reference produces finite logits on every prompt\n"}
+,{"stream_name":"stdout","time":1475.554822585,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":1475.55482763,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":1477.761696812,"data":"   B=1 L=2048: packed 15.8 MB (formula 15.8) vs FP16 56.0 MB | encode 7.53 ms | unpack 4.44 ms | decode step FP16 39.48 ms vs with unpack 44.36 ms \n"}
+,{"stream_name":"stdout","time":1480.359774561,"data":"   B=1 L=4096: packed 31.5 MB (formula 31.5) vs FP16 112.0 MB | encode 15.22 ms | unpack 8.75 ms | decode step FP16 46.30 ms vs with unpack 55.98 ms \n"}
+,{"stream_name":"stdout","time":1487.683071511,"data":"   B=8 L=2048: packed 126.0 MB (formula 126.0) vs FP16 448.0 MB | encode 60.33 ms | unpack 34.60 ms | decode step FP16 110.42 ms vs with unpack 148.55 ms \n"}
+,{"stream_name":"stdout","time":1501.73604542,"data":"   B=8 L=4096: packed 252.0 MB (formula 252.0) vs FP16 896.0 MB | encode 121.49 ms | unpack 69.04 ms | decode step FP16 226.34 ms vs with unpack 303.38 ms \n"}
+,{"stream_name":"stdout","time":1501.736079819,"data":"[PASS] actual packed bytes == byte formula used for the budget (every benchmark shape)\n"}
+,{"stream_name":"stdout","time":1501.736085749,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":1501.736090671,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":1501.936386298,"data":"== C1: full FP16 cache retrieval accuracy per cell (10 prompts each) — read this BEFORE the compressed results ==\n"}
+,{"stream_name":"stdout","time":1501.936433969,"data":"nd             0    2    8\n"}
+,{"stream_name":"stdout","time":1501.936440629,"data":"ctx  loc                  \n"}
+,{"stream_name":"stdout","time":1501.936445739,"data":"2048 end     1.0  1.0  1.0\n"}
+,{"stream_name":"stdout","time":1501.936450665,"data":"     middle  1.0  1.0  1.0\n"}
+,{"stream_name":"stdout","time":1501.936455437,"data":"     start   1.0  1.0  1.0\n"}
+,{"stream_name":"stdout","time":1501.936459526,"data":"4096 end     1.0  1.0  1.0\n"}
+,{"stream_name":"stdout","time":1501.936463721,"data":"     middle  1.0  1.0  1.0\n"}
+,{"stream_name":"stdout","time":1501.936467739,"data":"     start   1.0  1.0  1.0\n"}
+,{"stream_name":"stdout","time":1501.936471943,"data":"overall FP16 accuracy: 1.000 on 180 prompts\n"}
+,{"stream_name":"stdout","time":1501.936476149,"data":"\n"}
+,{"stream_name":"stdout","time":1501.936480334,"data":"== Matched-INT4-budget table (all prompts; budget = actual bytes of uniform INT4 KIVI cache of the context) ==\n"}
+,{"stream_name":"stdout","time":1501.93648509,"data":"                   accuracy  accuracy_given_fp16_correct  ref_answer_nll  kl_post_prefill  kl_teacher_forced  evidence_retained_fp16  bytes_frac_of_fp16  packed_MB  score_ms  build_ms  question_prefill_ms  decode_ms  peak_alloc_MB  live_cache_MB\n"}
+,{"stream_name":"stdout","time":1501.936505714,"data":"method                                                                                                                                                                                                                                               \n"}
+,{"stream_name":"stdout","time":1501.936508866,"data":"fp16                 1.0000                       1.0000          0.0050           0.0000             0.0000                     NaN              1.0000   107.2501    0.0000    0.0000              43.9204   231.1447            NaN       107.2501\n"}
+,{"stream_name":"stdout","time":1501.936511456,"data":"evict_sink_recent    0.3333                       0.3333          9.1641           2.0981             1.8301                  0.3333              0.2867    30.7080    0.0000    9.0846              38.2375   195.5018      3255.6473        31.7940\n"}
+,{"stream_name":"stdout","time":1501.936514028,"data":"evict_question       1.0000                       1.0000          0.0041           0.0012             0.0002                  1.0000              0.2867    30.7080   69.0566    9.9385              38.6460   194.5710      3255.6843        31.7926\n"}
+,{"stream_name":"stdout","time":1501.936517278,"data":"int4_token           0.0000                       0.0000         21.7937           5.5907             4.3569                     NaN              0.2869    30.7332    0.0000   41.9887              46.7168   695.5935      3500.3168        32.0912\n"}
+,{"stream_name":"stdout","time":1501.93653422,"data":"int4_kivi            1.0000                       1.0000          0.0082           0.0024             0.0005                     NaN              0.2869    30.7332    0.0000   43.5457              46.9724   231.6291      3500.6711        31.8178\n"}
+,{"stream_name":"stdout","time":1501.936538824,"data":"hybrid_q_int2        0.9889                       0.9889          0.0562           0.0165             0.0098                  0.9940              0.2781    29.7316   69.0566   28.2723              43.2841   230.9995      3500.6202        30.8163\n"}
+,{"stream_name":"stdout","time":1501.936543083,"data":"(shared) context prefill: mean 2838 ms — eviction after a full prefill does NOT lower prefill peak memory\n"}
+,{"stream_name":"stdout","time":1501.936547424,"data":"\n"}
+,{"stream_name":"stdout","time":1501.936551049,"data":"INT4 reconstruction error (relative squared error, context cache):\n"}
+,{"stream_name":"stdout","time":1501.936554816,"data":"            K_rel_err  V_rel_err\n"}
+,{"stream_name":"stdout","time":1501.93655812,"data":"method                          \n"}
+,{"stream_name":"stdout","time":1501.936561784,"data":"int4_kivi    0.000046   0.009765\n"}
+,{"stream_name":"stdout","time":1501.936565228,"data":"int4_token   0.021868   0.009765\n"}
+,{"stream_name":"stdout","time":1501.936568511,"data":"\n"}
+,{"stream_name":"stdout","time":1501.936571591,"data":"== accuracy by nominal context length (10 prompts per grid cell are descriptive only) ==\n"}
+,{"stream_name":"stdout","time":1502.062900513,"data":"ctx                 2048   4096\n"}
+,{"stream_name":"stdout","time":1502.062923146,"data":"method                         \n"}
+,{"stream_name":"stdout","time":1502.062928503,"data":"fp16               1.000  1.000\n"}
+,{"stream_name":"stdout","time":1502.062932216,"data":"evict_sink_recent  0.333  0.333\n"}
+,{"stream_name":"stdout","time":1502.062935788,"data":"evict_question     1.000  1.000\n"}
+,{"stream_name":"stdout","time":1502.06293951,"data":"int4_token         0.000  0.000\n"}
+,{"stream_name":"stdout","time":1502.062955125,"data":"int4_kivi          1.000  1.000\n"}
+,{"stream_name":"stdout","time":1502.06295918,"data":"hybrid_q_int2      0.978  1.000\n"}
+,{"stream_name":"stdout","time":1502.062962876,"data":"\n"}
+,{"stream_name":"stdout","time":1502.062966498,"data":"== accuracy by evidence position (10 prompts per grid cell are descriptive only) ==\n"}
+,{"stream_name":"stdout","time":1502.062970393,"data":"loc                end  middle  start\n"}
+,{"stream_name":"stdout","time":1502.062974063,"data":"method                               \n"}
+,{"stream_name":"stdout","time":1502.062977786,"data":"fp16               1.0   1.000    1.0\n"}
+,{"stream_name":"stdout","time":1502.062981344,"data":"evict_sink_recent  1.0   0.000    0.0\n"}
+,{"stream_name":"stdout","time":1502.062985125,"data":"evict_question     1.0   1.000    1.0\n"}
+,{"stream_name":"stdout","time":1502.062988478,"data":"int4_token         0.0   0.000    0.0\n"}
+,{"stream_name":"stdout","time":1502.062991989,"data":"int4_kivi          1.0   1.000    1.0\n"}
+,{"stream_name":"stdout","time":1502.062995581,"data":"hybrid_q_int2      1.0   0.967    1.0\n"}
+,{"stream_name":"stdout","time":1502.062999219,"data":"\n"}
+,{"stream_name":"stdout","time":1502.063002744,"data":"== accuracy by distractor records (10 prompts per grid cell are descriptive only) ==\n"}
+,{"stream_name":"stdout","time":1502.063006647,"data":"nd                     0      2      8\n"}
+,{"stream_name":"stdout","time":1502.063010297,"data":"method                                \n"}
+,{"stream_name":"stdout","time":1502.063013888,"data":"fp16               1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":1502.063017483,"data":"evict_sink_recent  0.333  0.333  0.333\n"}
+,{"stream_name":"stdout","time":1502.063020893,"data":"evict_question     1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":1502.063024451,"data":"int4_token         0.000  0.000  0.000\n"}
+,{"stream_name":"stdout","time":1502.063028176,"data":"int4_kivi          1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":1502.063031868,"data":"hybrid_q_int2      1.000  1.000  0.967\n"}
+,{"stream_name":"stdout","time":1502.06303558,"data":"\n"}
+,{"stream_name":"stdout","time":1502.063039045,"data":"== Paired bootstrap (2000 resamples of prompts), accuracy difference in percentage points ==\n"}
+,{"stream_name":"stdout","time":1502.063043028,"data":"                              pair  diff_pp   lo_pp   hi_pp   n\n"}
+,{"stream_name":"stdout","time":1502.063046954,"data":"          evict_sink_recent - fp16   -66.67  -73.33  -60.00 180\n"}
+,{"stream_name":"stdout","time":1502.063050642,"data":"             evict_question - fp16     0.00    0.00    0.00 180\n"}
+,{"stream_name":"stdout","time":1502.063054202,"data":"                 int4_token - fp16  -100.00 -100.00 -100.00 180\n"}
+,{"stream_name":"stdout","time":1502.063057998,"data":"                  int4_kivi - fp16     0.00    0.00    0.00 180\n"}
+,{"stream_name":"stdout","time":1502.063061544,"data":"              hybrid_q_int2 - fp16    -1.11   -2.78    0.00 180\n"}
+,{"stream_name":"stdout","time":1502.063065249,"data":"evict_question - evict_sink_recent    66.67   60.00   73.33 180\n"}
+,{"stream_name":"stdout","time":1502.063068896,"data":"            int4_kivi - int4_token   100.00  100.00  100.00 180\n"}
+,{"stream_name":"stdout","time":1502.063072707,"data":"    hybrid_q_int2 - evict_question    -1.11   -2.78    0.00 180\n"}
+,{"stream_name":"stdout","time":1502.063076445,"data":"         hybrid_q_int2 - int4_kivi    -1.11   -2.78    0.00 180\n"}
+,{"stream_name":"stdout","time":1503.341736499,"data":"\n"}
+,{"stream_name":"stdout","time":1503.341763831,"data":"== Aligned generations for the pre-fixed examples (case 00, 8 distractors) ==\n"}
+,{"stream_name":"stdout","time":1503.341780745,"data":"KV-2048-start-8-00 gold 67030 | fp16: '67030' | evict_sink_recent: '74262' (evidence kept 0%) | evict_question: '67030' (evidence kept 100%) | int4_token: 'None' | int4_kivi: '67030' | hybrid_q_int2: '67030' (evidence kept 100%)\n"}
+,{"stream_name":"stdout","time":1503.341788273,"data":"KV-2048-middle-8-00 gold 84561 | fp16: '84561' | evict_sink_recent: '20488' (evidence kept 0%) | evict_question: '84561' (evidence kept 100%) | int4_token: 'None' | int4_kivi: '84561' | hybrid_q_int2: '16458' (evidence kept 89%)\n"}
+,{"stream_name":"stdout","time":1503.341793283,"data":"KV-2048-end-8-00 gold 33634 | fp16: '33634' | evict_sink_recent: '33634' (evidence kept 100%) | evict_question: '33634' (evidence kept 100%) | int4_token: 'None' | int4_kivi: '33634' | hybrid_q_int2: '33634' (evidence kept 100%)\n"}
+,{"stream_name":"stdout","time":1503.341798956,"data":"KV-4096-start-8-00 gold 21406 | fp16: '21406' | evict_sink_recent: '15576' (evidence kept 0%) | evict_question: '21406' (evidence kept 100%) | int4_token: 'None' | int4_kivi: '21406' | hybrid_q_int2: '21406' (evidence kept 100%)\n"}
+,{"stream_name":"stdout","time":1503.341803809,"data":"KV-4096-middle-8-00 gold 73510 | fp16: '73510' | evict_sink_recent: '62526' (evidence kept 0%) | evict_question: '73510' (evidence kept 100%) | int4_token: 'None' | int4_kivi: '73510' | hybrid_q_int2: '73510' (evidence kept 100%)\n"}
+,{"stream_name":"stdout","time":1503.341808488,"data":"KV-4096-end-8-00 gold 59145 | fp16: '59145' | evict_sink_recent: '59145' (evidence kept 100%) | evict_question: '59145' (evidence kept 100%) | int4_token: 'None' | int4_kivi: '59145' | hybrid_q_int2: '59145' (evidence kept 100%)\n"}
+,{"stream_name":"stdout","time":1503.341813364,"data":"\n"}
+,{"stream_name":"stdout","time":1503.341817125,"data":"== C5 actual packed INT4 (KIVI layout) cache: serialized bytes vs allocated memory and time ==\n"}
+,{"stream_name":"stdout","time":1503.341821319,"data":" B    L  fp16_bytes  serialized_bytes  formula_bytes  encode.mean_ms  decode_unpack.mean_ms  decode_step_fp16.mean_ms  decode_step_with_unpack.mean_ms  decode_step_fp16.peak_MB  decode_step_with_unpack.peak_MB  roundtrip_K_rel_err\n"}
+,{"stream_name":"stdout","time":1503.341825701,"data":" 1 2048    58720256          16515072       16515072           7.529                  4.437                    39.480                           44.360                  3308.628                         3456.824                 0.09\n"}
+,{"stream_name":"stdout","time":1503.341832015,"data":" 1 4096   117440512          33030144       33030144          15.215                  8.754                    46.296                           55.976                  3492.801                         3750.318                 0.09\n"}
+,{"stream_name":"stdout","time":1503.341837233,"data":" 8 2048   469762048         132120576      132120576          60.328                 34.596                   110.416                          148.552                  4834.151                         5864.052                 0.09\n"}
+,{"stream_name":"stdout","time":1503.341842091,"data":" 8 4096   939524096         264241152      264241152         121.491                 69.043                   226.338                          303.378                  6625.332                         8685.233                 0.09\n"}
+,{"stream_name":"stdout","time":1503.34184693,"data":"Note: in the accuracy runs quantized values are dequantized back into an FP16 cache before ordinary SDPA, so ALLOCATED GPU memory is not reduced there; packed bytes are the serialized size.\n"}
+,{"stream_name":"stdout","time":1503.341851644,"data":"15/15 checks passed\n"}
+,{"stream_name":"stderr","time":1508.627497656,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1508.627555956,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1508.782403451,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1508.782431622,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1509.555320407,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1509.654648972,"data":"[NbConvertApp] Writing 461460 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1512.172008622,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1512.933718084,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1512.933740913,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1512.934066362,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1512.93436736,"data":"[NbConvertApp] Writing 623422 bytes to __results__.html\n"}
+]

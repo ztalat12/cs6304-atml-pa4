@@ -1,0 +1,122 @@
+[
+ {
+  "B": 1,
+  "L": 2048,
+  "serialized_bytes": 16515072,
+  "formula_bytes": 16515072,
+  "fp16_bytes": 58720256,
+  "roundtrip_K_rel_err": 0.08964311331510544,
+  "encode": {
+   "mean_ms": 7.529021499999544,
+   "std_ms": 0.15728621377430368,
+   "reps": 10
+  },
+  "decode_unpack": {
+   "mean_ms": 4.437277399983941,
+   "std_ms": 0.00869902940183912,
+   "reps": 10
+  },
+  "decode_step_fp16": {
+   "mean_ms": 39.48013680001168,
+   "std_ms": 1.0803586266140457,
+   "reps": 10,
+   "peak_MB": 3308.6279296875
+  },
+  "decode_step_with_unpack": {
+   "mean_ms": 44.35999179997907,
+   "std_ms": 1.5228123382258505,
+   "reps": 10,
+   "peak_MB": 3456.82421875
+  }
+ },
+ {
+  "B": 1,
+  "L": 4096,
+  "serialized_bytes": 33030144,
+  "formula_bytes": 33030144,
+  "fp16_bytes": 117440512,
+  "roundtrip_K_rel_err": 0.0896097794175148,
+  "encode": {
+   "mean_ms": 15.215474499973425,
+   "std_ms": 0.0668945644071914,
+   "reps": 10
+  },
+  "decode_unpack": {
+   "mean_ms": 8.754039299969918,
+   "std_ms": 0.009471067898656045,
+   "reps": 10
+  },
+  "decode_step_fp16": {
+   "mean_ms": 46.29636259999188,
+   "std_ms": 0.13843815175404248,
+   "reps": 10,
+   "peak_MB": 3492.80126953125
+  },
+  "decode_step_with_unpack": {
+   "mean_ms": 55.97558919998846,
+   "std_ms": 0.34581810928366835,
+   "reps": 10,
+   "peak_MB": 3750.318359375
+  }
+ },
+ {
+  "B": 8,
+  "L": 2048,
+  "serialized_bytes": 132120576,
+  "formula_bytes": 132120576,
+  "fp16_bytes": 469762048,
+  "roundtrip_K_rel_err": 0.08962128311395645,
+  "encode": {
+   "mean_ms": 60.328410799957055,
+   "std_ms": 0.1562522034260992,
+   "reps": 10
+  },
+  "decode_unpack": {
+   "mean_ms": 34.59618489996501,
+   "std_ms": 0.013855548387079995,
+   "reps": 10
+  },
+  "decode_step_fp16": {
+   "mean_ms": 110.41602540005897,
+   "std_ms": 0.08865691862372857,
+   "reps": 10,
+   "peak_MB": 4834.15087890625
+  },
+  "decode_step_with_unpack": {
+   "mean_ms": 148.55174820004322,
+   "std_ms": 0.16331452196692053,
+   "reps": 10,
+   "peak_MB": 5864.0517578125
+  }
+ },
+ {
+  "B": 8,
+  "L": 4096,
+  "serialized_bytes": 264241152,
+  "formula_bytes": 264241152,
+  "fp16_bytes": 939524096,
+  "roundtrip_K_rel_err": 0.08962148427963257,
+  "encode": {
+   "mean_ms": 121.49099549997118,
+   "std_ms": 0.2126618754413717,
+   "reps": 10
+  },
+  "decode_unpack": {
+   "mean_ms": 69.04260009996506,
+   "std_ms": 0.09000516731672849,
+   "reps": 10
+  },
+  "decode_step_fp16": {
+   "mean_ms": 226.33841420001772,
+   "std_ms": 0.1892913176602872,
+   "reps": 10,
+   "peak_MB": 6625.33154296875
+  },
+  "decode_step_with_unpack": {
+   "mean_ms": 303.3775337999259,
+   "std_ms": 0.1601617759624793,
+   "reps": 10,
+   "peak_MB": 8685.23291015625
+  }
+ }
+]
