@@ -1,0 +1,18 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/atml-pa4-task3a",
+  "title": "atml-pa4-task3a",
+  "code_file": "ATML_PA4_Task3A_Sampler_Distillation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "YOUR_KAGGLE_USERNAME/atml-pa4-0-data-setup"
+  ],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/atml-pa4-task3c",
+  "title": "atml-pa4-task3c",
+  "code_file": "ATML_PA4_Task3C_Speculative_Benchmark.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "YOUR_KAGGLE_USERNAME/atml-pa4-0-data-setup",
+    "YOUR_KAGGLE_USERNAME/atml-pa4-task3a"
+  ],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
