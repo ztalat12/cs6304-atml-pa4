@@ -1,0 +1,184 @@
+[{"stream_name":"stderr","time":8.305465507,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.305512202,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.305516545,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.305519152,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.908626324,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.908658287,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.9086621,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.908664632,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.157289953,"data":"Cloning into '/kaggle/working/atml-pa4-datasets'...\r\n"}
+,{"stream_name":"stdout","time":10.968773064,"data":"remote: Enumerating objects: 35, done.\u001b[K\r\n"}
+,{"stream_name":"stdout","time":10.968815221,"data":"remote: Counting objects:   2% (1/35)\u001b[K\rremote: Counting objects:   5% (2/35)\u001b[K\rremote: Counting objects:   8% (3/35)\u001b[K\rremote: Counting objects:  11% (4/35)\u001b[K\rremote: Counting objects:  14% (5/35)\u001b[K\rremote: Counting objects:  17% (6/35)\u001b[K\rremote: Counting objects:  20% (7/35)\u001b[K\rremote: Counting objects:  22% (8/35)\u001b[K\rremote: Counting objects:  25% (9/35)\u001b[K\rremote: Counting objects:  28% (10/35)\u001b[K\rremote: Counting objects:  31% (11/35)\u001b[K\rremote: Counting objects:  34% (12/35)\u001b[K\rremote: Counting objects:  37% (13/35)\u001b[K\rremote: Counting objects:  40% (14/35)\u001b[K\rremote: Counting objects:  42% (15/35)\u001b[K\rremote: Counting objects:  45% (16/35)\u001b[K\rremote: Counting objects:  48% (17/35)\u001b[K\rremote: Counting objects:  51% (18/35)\u001b[K\rremote: Counting objects:  54% (19/35)\u001b[K\rremote: Counting objects:  57% (20/35)\u001b[K\rremote: Counting objects:  60% (21/35)\u001b[K\rremote: Counting objects:  62% (22/35)\u001b[K\rremote: Counting objects:  65% (23/35)\u001b[K\rremote: Counting objects:  68% (24/35)\u001b[K\rremote: Counting objects:  71% (25/35)\u001b[K\rremote: Counting objects:  74% (26/35)\u001b[K\rremote: Counting objects:  77% (27/35)\u001b[K\rremote: Counting objects:  80% (28/35)\u001b[K\rremote: Counting objects:  82% (29/35)\u001b[K\rremote: Counting objects:  85% (30/35)\u001b[K\rremote: Counting objects:  88% (31/35)\u001b[K\rremote: Counting objects:  91% (32/35)\u001b[K\rremote: Counting objects:  94% (33/35)\u001b[K\rremote: Counting objects:  97% (34/35)\u001b[K\rremote: Counting objects: 100% (35/35)\u001b[K\rremote: Counting objects: 100% (35/35), done.\u001b[K\r\n"}
+,{"stream_name":"stdout","time":10.968833749,"data":"remote: Compressing objects:   2% (1/34)\u001b[K\rremote: Compressing objects:   5% (2/34)\u001b[K\rremote: Compressing objects:   8% (3/34)\u001b[K\rremote: Compressing objects:  11% (4/34)\u001b[K\rremote: Compressing objects:  14% (5/34)\u001b[K\rremote: Compressing objects:  17% (6/34)\u001b[K\rremote: Compressing objects:  20% (7/34)\u001b[K\rremote: Compressing objects:  23% (8/34)\u001b[K\rremote: Compressing objects:  26% (9/34)\u001b[K\rremote: Compressing objects:  29% (10/34)\u001b[K\rremote: Compressing objects:  32% (11/34)\u001b[K\rremote: Compressing objects:  35% (12/34)\u001b[K\rremote: Compressing objects:  38% (13/34)\u001b[K\rremote: Compressing objects:  41% (14/34)\u001b[K\rremote: Compressing objects:  44% (15/34)\u001b[K\rremote: Compressing objects:  47% (16/34)\u001b[K\rremote: Compressing objects:  50% (17/34)\u001b[K\rremote: Compressing objects:  52% (18/34)\u001b[K\rremote: Compressing objects:  55% (19/34)\u001b[K\rremote: Compressing objects:  58% (20/34)\u001b[K\rremote: Compressing objects:  61% (21/34)\u001b[K\rremote: Compressing objects:  64% (22/34)\u001b[K\rremote: Compressing objects:  67% (23/34)\u001b[K\rremote: Compressing objects:  70% (24/34)\u001b[K\rremote: Compressing objects:  73% (25/34)\u001b[K\rremote: Compressing objects:  76% (26/34)\u001b[K\rremote: Compressing objects:  79% (27/34)\u001b[K\rremote: Compressing objects:  82% (28/34)\u001b[K\rremote: Compressing objects:  85% (29/34)\u001b[K\rremote: Compressing objects:  88% (30/34)\u001b[K\rremote: Compressing objects:  91% (31/34)\u001b[K\rremote: Compressing objects:  94% (32/34)\u001b[K\rremote: Compressing objects:  97% (33/34)\u001b[K\rremote: Compressing objects: 100% (34/34)\u001b[K\rremote: Compressing objects: 100% (34/34), done.\u001b[K\r\n"}
+,{"stream_name":"stdout","time":11.173559352,"data":"Receiving objects:   2% (1/35)\rReceiving objects:   5% (2/35)\rReceiving objects:   8% (3/35)\rReceiving objects:  11% (4/35)\rReceiving objects:  14% (5/35)\rReceiving objects:  17% (6/35)\rReceiving objects:  20% (7/35)\rReceiving objects:  22% (8/35)\rReceiving objects:  25% (9/35)\rReceiving objects:  28% (10/35)\rReceiving objects:  31% (11/35)\rremote: Total 35 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)\u001b[K\r\n"}
+,{"stream_name":"stdout","time":11.173588856,"data":"Receiving objects:  34% (12/35)\rReceiving objects:  37% (13/35)\rReceiving objects:  40% (14/35)\rReceiving objects:  42% (15/35)\rReceiving objects:  45% (16/35)\rReceiving objects:  48% (17/35)\rReceiving objects:  51% (18/35)\rReceiving objects:  54% (19/35)\rReceiving objects:  57% (20/35)\rReceiving objects:  60% (21/35)\rReceiving objects:  62% (22/35)\rReceiving objects:  65% (23/35)\rReceiving objects:  68% (24/35)\rReceiving objects:  71% (25/35)\rReceiving objects:  74% (26/35)\rReceiving objects:  77% (27/35)\rReceiving objects:  80% (28/35)\rReceiving objects:  82% (29/35)\rReceiving objects:  85% (30/35)\rReceiving objects:  88% (31/35)\rReceiving objects:  91% (32/35)\rReceiving objects:  94% (33/35)\rReceiving objects:  97% (34/35)\rReceiving objects: 100% (35/35)\rReceiving objects: 100% (35/35), 4.08 MiB | 23.50 MiB/s, done.\r\n"}
+,{"stream_name":"stdout","time":11.314057806,"data":"repository commit 6a0a9ec9da7ef3d313ee3036cfec493886723644  (Delete scripts/check_release_STAFF_LEGACY.py)\r\n"}
+,{"stream_name":"stdout","time":27.399807063,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":27.399835189,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.399840309,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.39984424,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.399847951,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":42.354291486,"data":"\u001b[0mtransformers 4.57.1 | huggingface_hub 0.36.2 | datasets 4.8.5 | torch 2.11.0+cu130 | CUDA True\r\n"}
+,{"stream_name":"stdout","time":53.495187213,"data":"PASS MQAR: 9216 deterministic rows, 9 cells\r\n"}
+,{"stream_name":"stdout","time":53.540600661,"data":"PASS KV: 180 prompt cases, char spans (not tokenizer lengths)\r\n"}
+,{"stream_name":"stdout","time":53.540642174,"data":"PASS short: 300 60\r\n"}
+,{"stream_name":"stdout","time":53.540674373,"data":"PASS hellaswag_val_ids 2000\r\n"}
+,{"stream_name":"stdout","time":53.540679351,"data":"PASS gsm8k_train_ids 500\r\n"}
+,{"stream_name":"stdout","time":53.540683669,"data":"PASS gsm8k_test_ids 60\r\n"}
+,{"stream_name":"stdout","time":53.540687699,"data":"\r\n"}
+,{"stream_name":"stdout","time":53.540691495,"data":"PASS: available local assets structurally valid.\r\n"}
+,{"stream_name":"stdout","time":53.540695527,"data":"NOT CHECKED: dataset revision hashes, locked token windows, prefix banks, model retrieval accuracy.\r\n"}
+,{"stream_name":"stdout","time":53.801962117,"data":"test_mqar_determinism (test_datasets.DataTests.test_mqar_determinism) ... ok\r\n"}
+,{"stream_name":"stdout","time":53.801995277,"data":"test_retrieval_markers (test_datasets.DataTests.test_retrieval_markers) ... ok\r\n"}
+,{"stream_name":"stdout","time":53.802005887,"data":"test_short_test_disjoint (test_datasets.DataTests.test_short_test_disjoint) ... ok\r\n"}
+,{"stream_name":"stdout","time":53.802008744,"data":"\r\n"}
+,{"stream_name":"stdout","time":53.802011042,"data":"----------------------------------------------------------------------\r\n"}
+,{"stream_name":"stdout","time":53.802013818,"data":"Ran 3 tests in 0.020s\r\n"}
+,{"stream_name":"stdout","time":53.802016069,"data":"\r\n"}
+,{"stream_name":"stdout","time":53.802018202,"data":"OK\r\n"}
+,{"stream_name":"stdout","time":54.05843319,"data":"CHECKSUM FAILURES:\r\n"}
+,{"stream_name":"stdout","time":54.058462889,"data":" - scripts/check_release_STAFF_LEGACY.py\r\n"}
+,{"stream_name":"stdout","time":54.058467704,"data":"(see the next cell)\r\n"}
+,{"stream_name":"stdout","time":54.189902063,"data":"22/22 checksummed data/script files match; PASS\n"}
+,{"stream_name":"stdout","time":55.428441657,"data":"Locked upstream revisions in data/local_source_revisions.json\r\n"}
+,{"stream_name":"stdout","time":64.363156387,"data":"\rtokenizer_config.json: 0.00B [00:00, ?B/s]\rtokenizer_config.json: 7.23kB [00:00, 36.5MB/s]\r\n"}
+,{"stream_name":"stdout","time":64.615824907,"data":"\rvocab.json: 0.00B [00:00, ?B/s]\rvocab.json: 2.78MB [00:00, 85.9MB/s]\r\n"}
+,{"stream_name":"stdout","time":64.768261443,"data":"\rmerges.txt: 0.00B [00:00, ?B/s]\rmerges.txt: 1.67MB [00:00, 132MB/s]\r\n"}
+,{"stream_name":"stdout","time":64.869736058,"data":"\rtokenizer.json: 0.00B [00:00, ?B/s]\rtokenizer.json: 7.03MB [00:00, 191MB/s]\r\n"}
+,{"stream_name":"stdout","time":65.63095949,"data":"\rREADME.md: 0.00B [00:00, ?B/s]\rREADME.md: 7.02kB [00:00, 26.2MB/s]\r\n"}
+,{"stream_name":"stdout","time":67.908435775,"data":"\rdata/train-00000-of-00001.parquet:   0%|            | 0.00/24.4M [00:00\u003c?, ?B/s]\rdata/train-00000-of-00001.parquet: 100%|███| 24.4M/24.4M [00:01\u003c00:00, 23.3MB/s]\rdata/train-00000-of-00001.parquet: 100%|███| 24.4M/24.4M [00:01\u003c00:00, 21.7MB/s]\r\n"}
+,{"stream_name":"stdout","time":68.464884373,"data":"\rdata/test-00000-of-00001.parquet:   0%|             | 0.00/6.11M [00:00\u003c?, ?B/s]\rdata/test-00000-of-00001.parquet: 100%|████| 6.11M/6.11M [00:00\u003c00:00, 23.1MB/s]\rdata/test-00000-of-00001.parquet: 100%|████| 6.11M/6.11M [00:00\u003c00:00, 18.0MB/s]\r\n"}
+,{"stream_name":"stdout","time":69.072961166,"data":"\rdata/validation-00000-of-00001.parquet:   0%|       | 0.00/6.32M [00:00\u003c?, ?B/s]\rdata/validation-00000-of-00001.parquet: 100%|█| 6.32M/6.32M [00:00\u003c00:00, 24.2MB\rdata/validation-00000-of-00001.parquet: 100%|█| 6.32M/6.32M [00:00\u003c00:00, 14.5MB\r\n"}
+,{"stream_name":"stdout","time":69.27942586099999,"data":"\rGenerating train split:   0%|                  | 0/39905 [00:00\u003c?, ? examples/s]\rGenerating train split:   3%|▏    | 1000/39905 [00:00\u003c00:03, 9867.28 examples/s]\rGenerating train split:  98%|█▉| 39000/39905 [00:00\u003c00:00, 224905.82 examples/s]\rGenerating train split: 100%|██| 39905/39905 [00:00\u003c00:00, 191617.97 examples/s]\r\n"}
+,{"stream_name":"stdout","time":69.279463863,"data":"\rGenerating test split:   0%|                   | 0/10003 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|███| 10003/10003 [00:00\u003c00:00, 281281.20 examples/s]\r\n"}
+,{"stream_name":"stdout","time":69.330288171,"data":"\rGenerating validation split:   0%|             | 0/10042 [00:00\u003c?, ? examples/s]\rGenerating validation split: 100%|█| 10042/10042 [00:00\u003c00:00, 279757.70 example\r\n"}
+,{"stream_name":"stdout","time":70.089468507,"data":"Wrote data/public_locked/hellaswag_val_locked.jsonl.gz (755,571 bytes)\r\n"}
+,{"stream_name":"stdout","time":70.190727729,"data":"\rREADME.md: 0.00B [00:00, ?B/s]\rREADME.md: 7.93kB [00:00, 24.1MB/s]\r\n"}
+,{"stream_name":"stdout","time":71.559158813,"data":"\rmain/train-00000-of-00001.parquet:   0%|            | 0.00/2.31M [00:00\u003c?, ?B/s]\rmain/train-00000-of-00001.parquet:  15%|▌   | 342k/2.31M [00:00\u003c00:01, 1.32MB/s]\rmain/train-00000-of-00001.parquet: 100%|███| 2.31M/2.31M [00:00\u003c00:00, 5.18MB/s]\rmain/train-00000-of-00001.parquet: 100%|███| 2.31M/2.31M [00:00\u003c00:00, 3.98MB/s]\r\n"}
+,{"stream_name":"stdout","time":71.966852817,"data":"\rmain/test-00000-of-00001.parquet:   0%|              | 0.00/419k [00:00\u003c?, ?B/s]\rmain/test-00000-of-00001.parquet: 100%|██████| 419k/419k [00:00\u003c00:00, 2.21MB/s]\rmain/test-00000-of-00001.parquet: 100%|██████| 419k/419k [00:00\u003c00:00, 1.59MB/s]\r\n"}
+,{"stream_name":"stdout","time":71.966878553,"data":"\rGenerating train split:   0%|                   | 0/7473 [00:00\u003c?, ? examples/s]\rGenerating train split: 100%|████| 7473/7473 [00:00\u003c00:00, 462991.09 examples/s]\r\n"}
+,{"stream_name":"stdout","time":72.014566948,"data":"\rGenerating test split:   0%|                    | 0/1319 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|█████| 1319/1319 [00:00\u003c00:00, 338905.11 examples/s]\r\n"}
+,{"stream_name":"stdout","time":72.066341272,"data":"Wrote data/public_locked/gsm8k_train_locked.jsonl.gz (119,802 bytes)\r\n"}
+,{"stream_name":"stdout","time":72.42080862,"data":"Wrote data/public_locked/gsm8k_test_locked.jsonl.gz (15,053 bytes)\r\n"}
+,{"stream_name":"stdout","time":72.522358528,"data":"\rREADME.md: 0.00B [00:00, ?B/s]\rREADME.md: 41.1kB [00:00, 120MB/s]\r\n"}
+,{"stream_name":"stdout","time":73.536733977,"data":"\rResolving data files:   0%|                            | 0/1024 [00:00\u003c?, ?it/s]\rResolving data files: 100%|██████████████| 1024/1024 [00:00\u003c00:00, 31455.74it/s]\r\n"}
+,{"stream_name":"stdout","time":73.739134069,"data":"\rResolving data files:   0%|                            | 0/1024 [00:00\u003c?, ?it/s]\rResolving data files: 100%|██████████████| 1024/1024 [00:00\u003c00:00, 36495.45it/s]\r\n"}
+,{"stream_name":"stdout","time":77.082514393,"data":"Wrote data/public_locked/c4_calibration_locked.jsonl.gz (122,529 bytes)\r\n"}
+,{"stream_name":"stdout","time":77.133229914,"data":"Wrote data/public_locked/c4_development_locked.jsonl.gz (31,376 bytes)\r\n"}
+,{"stream_name":"stdout","time":77.539723838,"data":"\rResolving data files:   0%|                            | 0/1024 [00:00\u003c?, ?it/s]\rResolving data files: 100%|██████████████| 1024/1024 [00:00\u003c00:00, 30213.91it/s]\r\n"}
+,{"stream_name":"stdout","time":77.742757293,"data":"\rResolving data files:   0%|                            | 0/1024 [00:00\u003c?, ?it/s]\rResolving data files: 100%|██████████████| 1024/1024 [00:00\u003c00:00, 38615.13it/s]\r\n"}
+,{"stream_name":"stdout","time":78.605150268,"data":"Wrote data/public_locked/c4_validation_windows_locked.jsonl.gz (97,845 bytes)\r\n"}
+,{"stream_name":"stdout","time":78.707029146,"data":"\rREADME.md: 0.00B [00:00, ?B/s]\rREADME.md: 10.5kB [00:00, 38.7MB/s]\r\n"}
+,{"stream_name":"stdout","time":80.024986568,"data":"\rwikitext-2-raw-v1/test-00000-of-00001.pa(…):   0%|   | 0.00/733k [00:00\u003c?, ?B/s]\rwikitext-2-raw-v1/test-00000-of-00001.pa(…): 100%|█| 733k/733k [00:00\u003c00:00, 2.4\rwikitext-2-raw-v1/test-00000-of-00001.pa(…): 100%|█| 733k/733k [00:00\u003c00:00, 1.9\r\n"}
+,{"stream_name":"stdout","time":80.685798067,"data":"\rwikitext-2-raw-v1/train-00000-of-00001.p(…):   0%|  | 0.00/6.36M [00:00\u003c?, ?B/s]\rwikitext-2-raw-v1/train-00000-of-00001.p(…): 100%|█| 6.36M/6.36M [00:00\u003c00:00, 1\rwikitext-2-raw-v1/train-00000-of-00001.p(…): 100%|█| 6.36M/6.36M [00:00\u003c00:00, 1\r\n"}
+,{"stream_name":"stdout","time":81.093020086,"data":"\rwikitext-2-raw-v1/validation-00000-of-00(…):   0%|   | 0.00/657k [00:00\u003c?, ?B/s]\rwikitext-2-raw-v1/validation-00000-of-00(…): 100%|█| 657k/657k [00:00\u003c00:00, 3.6\rwikitext-2-raw-v1/validation-00000-of-00(…): 100%|█| 657k/657k [00:00\u003c00:00, 2.5\r\n"}
+,{"stream_name":"stdout","time":81.144459391,"data":"\rGenerating test split:   0%|                    | 0/4358 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|█████| 4358/4358 [00:00\u003c00:00, 672458.86 examples/s]\r\n"}
+,{"stream_name":"stdout","time":81.195777097,"data":"\rGenerating train split:   0%|                  | 0/36718 [00:00\u003c?, ? examples/s]\rGenerating train split: 100%|██| 36718/36718 [00:00\u003c00:00, 856014.66 examples/s]\r\n"}
+,{"stream_name":"stdout","time":81.195838656,"data":"\rGenerating validation split:   0%|              | 0/3760 [00:00\u003c?, ? examples/s]\rGenerating validation split: 100%|█| 3760/3760 [00:00\u003c00:00, 492077.23 examples/\r\n"}
+,{"stream_name":"stdout","time":81.551130454,"data":"Wrote data/public_locked/wikitext2_test_windows_locked.jsonl.gz (99,381 bytes)\r\n"}
+,{"stream_name":"stdout","time":81.551167026,"data":"Public data available locally. Preserve data/local_source_revisions.json for reproducibility.\r\n"}
+,{"stream_name":"stdout","time":83.153459231,"data":"OK C4 calibration 128\r\n"}
+,{"stream_name":"stdout","time":83.153487533,"data":"OK C4 development 32\r\n"}
+,{"stream_name":"stdout","time":83.1534931,"data":"OK C4 validation windows 177\r\n"}
+,{"stream_name":"stdout","time":83.15349702,"data":"OK WikiText-2 test windows 437\r\n"}
+,{"stream_name":"stdout","time":83.190933197,"data":"OK HellaSwag examples 2000\r\n"}
+,{"stream_name":"stdout","time":83.190957953,"data":"OK GSM8K train 500\r\n"}
+,{"stream_name":"stdout","time":83.190962318,"data":"OK GSM8K test 60\r\n"}
+,{"stream_name":"stdout","time":83.19096586,"data":"OPTIONAL NOT GENERATED prefix banks\r\n"}
+,{"stream_name":"stdout","time":83.190969265,"data":"OK source snapshot lock\r\n"}
+,{"stream_name":"stdout","time":83.190972684,"data":"PASS: public assets prepared locally. Model correctness checks remain your experiment responsibility.\r\n"}
+,{"stream_name":"stdout","time":89.108189602,"data":"\rtokenizer_config.json: 0.00B [00:00, ?B/s]\rtokenizer_config.json: 7.30kB [00:00, 30.8MB/s]\r\n"}
+,{"stream_name":"stdout","time":89.361387556,"data":"\rvocab.json: 0.00B [00:00, ?B/s]\rvocab.json: 2.78MB [00:00, 71.5MB/s]\r\n"}
+,{"stream_name":"stdout","time":89.463228521,"data":"\rmerges.txt: 0.00B [00:00, ?B/s]\rmerges.txt: 1.67MB [00:00, 149MB/s]\r\n"}
+,{"stream_name":"stdout","time":89.615338345,"data":"\rtokenizer.json: 0.00B [00:00, ?B/s]\rtokenizer.json: 7.03MB [00:00, 190MB/s]\r\n"}
+,{"stream_name":"stdout","time":90.27530512,"data":"\rtokenizer_config.json: 0.00B [00:00, ?B/s]\rtokenizer_config.json: 7.30kB [00:00, 34.3MB/s]\r\n"}
+,{"stream_name":"stdout","time":90.478635448,"data":"\rvocab.json: 0.00B [00:00, ?B/s]\rvocab.json: 2.78MB [00:00, 150MB/s]\r\n"}
+,{"stream_name":"stdout","time":90.580467302,"data":"\rmerges.txt: 0.00B [00:00, ?B/s]\rmerges.txt: 1.67MB [00:00, 134MB/s]\r\n"}
+,{"stream_name":"stdout","time":90.732839526,"data":"\rtokenizer.json: 0.00B [00:00, ?B/s]\rtokenizer.json: 7.03MB [00:00, 195MB/s]\r\n"}
+,{"stream_name":"stdout","time":92.102035539,"data":"Loading teacher\r\n"}
+,{"stream_name":"stdout","time":92.203481586,"data":"\rconfig.json:   0%|                                    | 0.00/660 [00:00\u003c?, ?B/s]\rconfig.json: 100%|█████████████████████████████| 660/660 [00:00\u003c00:00, 5.02MB/s]\r\n"}
+,{"stream_name":"stdout","time":92.304813381,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\r\n"}
+,{"stream_name":"stdout","time":108.269597809,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\r\n"}
+,{"stream_name":"stdout","time":108.269655291,"data":"I0000 00:00:1795919735.448339     163 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\r\n"}
+,{"stream_name":"stdout","time":121.428596447,"data":"\rmodel.safetensors:   0%|                            | 0.00/3.09G [00:00\u003c?, ?B/s]\rmodel.safetensors:   0%|                | 43.4k/3.09G [00:00\u003c15:11:56, 56.4kB/s]\rmodel.safetensors:   0%|                   | 10.6M/3.09G [00:01\u003c05:01, 10.2MB/s]\rmodel.safetensors:   2%|▎                  | 53.9M/3.09G [00:01\u003c00:58, 52.0MB/s]\rmodel.safetensors:   2%|▍                  | 74.0M/3.09G [00:01\u003c00:50, 59.5MB/s]\rmodel.safetensors:   5%|▉                   | 151M/3.09G [00:02\u003c00:35, 82.6MB/s]\rmodel.safetensors:   7%|█▍                  | 213M/3.09G [00:03\u003c00:34, 82.7MB/s]\rmodel.safetensors:  11%|██▎                  | 343M/3.09G [00:03\u003c00:17, 157MB/s]\rmodel.safetensors:  12%|██▍                  | 367M/3.09G [00:03\u003c00:18, 145MB/s]\rmodel.safetensors:  13%|██▋                  | 394M/3.09G [00:04\u003c00:19, 137MB/s]\rmodel.safetensors:  15%|███▎                 | 478M/3.09G [00:04\u003c00:14, 185MB/s]\rmodel.safetensors:  20%|████▏                | 607M/3.09G [00:04\u003c00:09, 268MB/s]\rmodel.safetensors:  22%|████▌                | 674M/3.09G [00:04\u003c00:08, 269MB/s]\rmodel.safetensors:  31%|██████▍              | 942M/3.09G [00:05\u003c00:04, 489MB/s]\rmodel.safetensors:  37%|███████▍            | 1.14G/3.09G [00:05\u003c00:04, 452MB/s]\rmodel.safetensors:  48%|█████████▋          | 1.49G/3.09G [00:06\u003c00:02, 546MB/s]\rmodel.safetensors:  52%|██████████▍         | 1.61G/3.09G [00:06\u003c00:02, 533MB/s]\rmodel.safetensors:  59%|███████████▋        | 1.81G/3.09G [00:06\u003c00:02, 595MB/s]\rmodel.safetensors:  61%|████████████▏       | 1.88G/3.09G [00:06\u003c00:02, 515MB/s]\rmodel.safetensors:  67%|█████████████▍      | 2.08G/3.09G [00:07\u003c00:01, 589MB/s]\rmodel.safetensors:  70%|█████████████▉      | 2.15G/3.09G [00:07\u003c00:01, 507MB/s]\rmodel.safetensors:  78%|███████████████▋    | 2.42G/3.09G [00:07\u003c00:01, 518MB/s]\rmodel.safetensors:  85%|████████████████▉   | 2.62G/3.09G [00:08\u003c00:00, 588MB/s]\rmodel.safetensors: 100%|████████████████████| 3.09G/3.09G [00:08\u003c00:00, 915MB/s]\rmodel.safetensors: 100%|████████████████████| 3.09G/3.09G [00:08\u003c00:00, 364MB/s]\r\n"}
+,{"stream_name":"stdout","time":136.519241461,"data":"\rgeneration_config.json:   0%|                         | 0.00/242 [00:00\u003c?, ?B/s]\rgeneration_config.json: 100%|██████████████████| 242/242 [00:00\u003c00:00, 2.07MB/s]\r\n"}
+,{"stream_name":"stdout","time":137.6368575,"data":"Traceback (most recent call last):\r\n"}
+,{"stream_name":"stdout","time":137.63689351,"data":"  File \u001b[35m\"/kaggle/working/atml-pa4-datasets/scripts/setup_data.py\"\u001b[0m, line \u001b[35m163\u001b[0m, in \u001b[35m\u003cmodule\u003e\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636915056,"data":"    if __name__=='__main__':\u001b[31mmain\u001b[0m\u001b[1;31m()\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636920472,"data":"                            \u001b[31m~~~~\u001b[0m\u001b[1;31m^^\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636925546,"data":"  File \u001b[35m\"/kaggle/working/atml-pa4-datasets/scripts/setup_data.py\"\u001b[0m, line \u001b[35m162\u001b[0m, in \u001b[35mmain\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636930873,"data":"    if args.prefix_banks or args.all:\u001b[31mprefix_banks\u001b[0m\u001b[1;31m(rev,args.force,args.limit_prefix_prompts)\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636936324,"data":"                                     \u001b[31m~~~~~~~~~~~~\u001b[0m\u001b[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636941343,"data":"  File \u001b[35m\"/kaggle/working/atml-pa4-datasets/scripts/setup_data.py\"\u001b[0m, line \u001b[35m136\u001b[0m, in \u001b[35mprefix_banks\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636945923,"data":"    seq=\u001b[31mmodel.generate\u001b[0m\u001b[1;31m(ids,max_new_tokens=192,do_sample=True,temperature=1.0,top_p=1.0,top_k=0,\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636950334,"data":"        \u001b[31m~~~~~~~~~~~~~~\u001b[0m\u001b[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636954561,"data":"         \u001b[1;31mgenerator=gen,pad_token_id=tok.eos_token_id)\u001b[0m[0,ids.shape[1]:].tolist()\r\n"}
+,{"stream_name":"stdout","time":137.636958769,"data":"         \u001b[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636962885,"data":"  File \u001b[35m\"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\"\u001b[0m, line \u001b[35m124\u001b[0m, in \u001b[35mdecorate_context\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636967604,"data":"    return func(*args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":137.636971443,"data":"  File \u001b[35m\"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\"\u001b[0m, line \u001b[35m2388\u001b[0m, in \u001b[35mgenerate\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636976142,"data":"    \u001b[31mself._validate_model_kwargs\u001b[0m\u001b[1;31m(model_kwargs.copy())\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636980274,"data":"    \u001b[31m~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001b[0m\u001b[1;31m^^^^^^^^^^^^^^^^^^^^^\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.63698452,"data":"  File \u001b[35m\"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\"\u001b[0m, line \u001b[35m1599\u001b[0m, in \u001b[35m_validate_model_kwargs\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":137.636995609,"data":"    raise ValueError(\r\n"}
+,{"stream_name":"stdout","time":137.636998595,"data":"    ...\u003c2 lines\u003e...\r\n"}
+,{"stream_name":"stdout","time":137.63700135,"data":"    )\r\n"}
+,{"stream_name":"stdout","time":137.637004974,"data":"\u001b[1;35mValueError\u001b[0m: \u001b[35mThe following `model_kwargs` are not used by the model: ['generator'] (note: typos in the generate arguments will also show up in this list)\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":140.398987875,"data":"OK C4 calibration 128\r\n"}
+,{"stream_name":"stdout","time":140.399024928,"data":"OK C4 development 32\r\n"}
+,{"stream_name":"stdout","time":140.399030258,"data":"OK C4 validation windows 177\r\n"}
+,{"stream_name":"stdout","time":140.399034615,"data":"OK WikiText-2 test windows 437\r\n"}
+,{"stream_name":"stdout","time":140.435224093,"data":"OK HellaSwag examples 2000\r\n"}
+,{"stream_name":"stdout","time":140.43526178,"data":"OK GSM8K train 500\r\n"}
+,{"stream_name":"stdout","time":140.435267654,"data":"OK GSM8K test 60\r\n"}
+,{"stream_name":"stdout","time":140.43527207099999,"data":"OPTIONAL NOT GENERATED prefix banks\r\n"}
+,{"stream_name":"stdout","time":140.435276441,"data":"OK source snapshot lock\r\n"}
+,{"stream_name":"stdout","time":140.435280673,"data":"PASS: public assets prepared locally. Model correctness checks remain your experiment responsibility.\r\n"}
+,{"stream_name":"stdout","time":140.560324707,"data":"LOCKED SOURCE REVISIONS (report these):\n"}
+,{"stream_name":"stdout","time":140.560352634,"data":"{\n"}
+,{"stream_name":"stdout","time":140.56035815,"data":" \"repos\": {\n"}
+,{"stream_name":"stdout","time":140.560362923,"data":"  \"c4\": \"allenai/c4\",\n"}
+,{"stream_name":"stdout","time":140.560367408,"data":"  \"wikitext\": \"Salesforce/wikitext\",\n"}
+,{"stream_name":"stdout","time":140.560372025,"data":"  \"hellaswag\": \"Rowan/hellaswag\",\n"}
+,{"stream_name":"stdout","time":140.560376919,"data":"  \"gsm8k\": \"openai/gsm8k\",\n"}
+,{"stream_name":"stdout","time":140.560381318,"data":"  \"model_base\": \"Qwen/Qwen2.5-1.5B\",\n"}
+,{"stream_name":"stdout","time":140.560385858,"data":"  \"model_target\": \"Qwen/Qwen2.5-1.5B-Instruct\",\n"}
+,{"stream_name":"stdout","time":140.560390819,"data":"  \"model_draft\": \"Qwen/Qwen2.5-0.5B-Instruct\"\n"}
+,{"stream_name":"stdout","time":140.560395657,"data":" },\n"}
+,{"stream_name":"stdout","time":140.560400028,"data":" \"revisions\": {\n"}
+,{"stream_name":"stdout","time":140.560404526,"data":"  \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":140.560409426,"data":"  \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":140.560414152,"data":"  \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":140.560418645,"data":"  \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":140.560423762,"data":"  \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":140.560428774,"data":"  \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":140.560433799,"data":"  \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":140.560439036,"data":" }\n"}
+,{"stream_name":"stdout","time":140.560447811,"data":"}\n"}
+,{"stream_name":"stdout","time":140.560452296,"data":"data/kv_retrieval/kv_retrieval_cases.jsonl.gz                         0.24 MB\n"}
+,{"stream_name":"stdout","time":140.560457257,"data":"data/local_source_revisions.json                                      0.00 MB\n"}
+,{"stream_name":"stdout","time":140.560462692,"data":"data/mqar/mqar_development.jsonl.gz                                   0.76 MB\n"}
+,{"stream_name":"stdout","time":140.560467661,"data":"data/mqar/mqar_test.jsonl.gz                                          3.01 MB\n"}
+,{"stream_name":"stdout","time":140.560472537,"data":"data/public_locked/c4_calibration_locked.jsonl.gz                     0.12 MB\n"}
+,{"stream_name":"stdout","time":140.56048882,"data":"data/public_locked/c4_development_locked.jsonl.gz                     0.03 MB\n"}
+,{"stream_name":"stdout","time":140.560492616,"data":"data/public_locked/c4_validation_windows_locked.jsonl.gz              0.09 MB\n"}
+,{"stream_name":"stdout","time":140.560496178,"data":"data/public_locked/gsm8k_test_locked.jsonl.gz                         0.01 MB\n"}
+,{"stream_name":"stdout","time":140.560499721,"data":"data/public_locked/gsm8k_train_locked.jsonl.gz                        0.11 MB\n"}
+,{"stream_name":"stdout","time":140.5605033,"data":"data/public_locked/hellaswag_val_locked.jsonl.gz                      0.72 MB\n"}
+,{"stream_name":"stdout","time":140.560506924,"data":"data/public_locked/wikitext2_test_windows_locked.jsonl.gz             0.09 MB\n"}
+,{"stream_name":"stdout","time":140.560510488,"data":"data/public_manifests/c4_candidate_rows.jsonl                         0.36 MB\n"}
+,{"stream_name":"stdout","time":140.560514086,"data":"data/public_manifests/gsm8k_test_ids.jsonl                            0.00 MB\n"}
+,{"stream_name":"stdout","time":140.560517635,"data":"data/public_manifests/gsm8k_train_ids.jsonl                           0.02 MB\n"}
+,{"stream_name":"stdout","time":140.560521122,"data":"data/public_manifests/hellaswag_val_ids.jsonl                         0.07 MB\n"}
+,{"stream_name":"stdout","time":140.560524712,"data":"data/public_manifests/public_corpus_materialization_spec.json         0.00 MB\n"}
+,{"stream_name":"stdout","time":140.56053158,"data":"data/short_form/short_test.jsonl                                      0.01 MB\n"}
+,{"stream_name":"stdout","time":140.560539692,"data":"data/short_form/short_train.jsonl                                     0.05 MB\n"}
+,{"stream_name":"stderr","time":143.265100904,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":143.265149817,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":143.409712621,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":143.40974276,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":144.162477433,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":144.249398568,"data":"[NbConvertApp] Writing 24376 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":146.770227565,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":147.275164854,"data":"[NbConvertApp] Writing 301364 bytes to __results__.html\n"}
+]

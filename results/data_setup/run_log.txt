@@ -1,0 +1,307 @@
+Cloning into '/kaggle/working/atml-pa4-datasets'...
+
+
+
+
+
+
+repository commit 6a0a9ec9da7ef3d313ee3036cfec493886723644  (Delete scripts/check_release_STAFF_LEGACY.py)
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+transformers 4.57.1 | huggingface_hub 0.36.2 | datasets 4.8.5 | torch 2.11.0+cu130 | CUDA True
+
+PASS MQAR: 9216 deterministic rows, 9 cells
+
+PASS KV: 180 prompt cases, char spans (not tokenizer lengths)
+
+PASS short: 300 60
+
+PASS hellaswag_val_ids 2000
+
+PASS gsm8k_train_ids 500
+
+PASS gsm8k_test_ids 60
+
+
+
+PASS: available local assets structurally valid.
+
+NOT CHECKED: dataset revision hashes, locked token windows, prefix banks, model retrieval accuracy.
+
+test_mqar_determinism (test_datasets.DataTests.test_mqar_determinism) ... ok
+
+test_retrieval_markers (test_datasets.DataTests.test_retrieval_markers) ... ok
+
+test_short_test_disjoint (test_datasets.DataTests.test_short_test_disjoint) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 3 tests in 0.020s
+
+
+
+OK
+
+CHECKSUM FAILURES:
+
+ - scripts/check_release_STAFF_LEGACY.py
+
+(see the next cell)
+
+22/22 checksummed data/script files match; PASS
+Locked upstream revisions in data/local_source_revisions.json
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+data/validation-00000-of-00001.parquet: 100%|█| 6.32M/6.32M [00:00<00:00, 24.2MB
+data/validation-00000-of-00001.parquet: 100%|█| 6.32M/6.32M [00:00<00:00, 14.5MB
+
+
+
+
+
+
+Generating validation split: 100%|█| 10042/10042 [00:00<00:00, 279757.70 example
+
+Wrote data/public_locked/hellaswag_val_locked.jsonl.gz (755,571 bytes)
+
+
+
+
+
+
+
+
+
+
+
+Wrote data/public_locked/gsm8k_train_locked.jsonl.gz (119,802 bytes)
+
+Wrote data/public_locked/gsm8k_test_locked.jsonl.gz (15,053 bytes)
+
+
+
+
+
+
+
+Wrote data/public_locked/c4_calibration_locked.jsonl.gz (122,529 bytes)
+
+Wrote data/public_locked/c4_development_locked.jsonl.gz (31,376 bytes)
+
+
+
+
+
+Wrote data/public_locked/c4_validation_windows_locked.jsonl.gz (97,845 bytes)
+
+
+
+
+wikitext-2-raw-v1/test-00000-of-00001.pa(…): 100%|█| 733k/733k [00:00<00:00, 2.4
+wikitext-2-raw-v1/test-00000-of-00001.pa(…): 100%|█| 733k/733k [00:00<00:00, 1.9
+
+
+wikitext-2-raw-v1/train-00000-of-00001.p(…): 100%|█| 6.36M/6.36M [00:00<00:00, 1
+wikitext-2-raw-v1/train-00000-of-00001.p(…): 100%|█| 6.36M/6.36M [00:00<00:00, 1
+
+
+wikitext-2-raw-v1/validation-00000-of-00(…): 100%|█| 657k/657k [00:00<00:00, 3.6
+wikitext-2-raw-v1/validation-00000-of-00(…): 100%|█| 657k/657k [00:00<00:00, 2.5
+
+
+
+
+
+
+Generating validation split: 100%|█| 3760/3760 [00:00<00:00, 492077.23 examples/
+
+Wrote data/public_locked/wikitext2_test_windows_locked.jsonl.gz (99,381 bytes)
+
+Public data available locally. Preserve data/local_source_revisions.json for reproducibility.
+
+OK C4 calibration 128
+
+OK C4 development 32
+
+OK C4 validation windows 177
+
+OK WikiText-2 test windows 437
+
+OK HellaSwag examples 2000
+
+OK GSM8K train 500
+
+OK GSM8K test 60
+
+OPTIONAL NOT GENERATED prefix banks
+
+OK source snapshot lock
+
+PASS: public assets prepared locally. Model correctness checks remain your experiment responsibility.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Loading teacher
+
+
+
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1795919735.448339     163 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+
+
+
+
+Traceback (most recent call last):
+
+  File "/kaggle/working/atml-pa4-datasets/scripts/setup_data.py", line 163, in <module>
+
+    if __name__=='__main__':main()
+
+                            ~~~~^^
+
+  File "/kaggle/working/atml-pa4-datasets/scripts/setup_data.py", line 162, in main
+
+    if args.prefix_banks or args.all:prefix_banks(rev,args.force,args.limit_prefix_prompts)
+
+                                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "/kaggle/working/atml-pa4-datasets/scripts/setup_data.py", line 136, in prefix_banks
+
+    seq=model.generate(ids,max_new_tokens=192,do_sample=True,temperature=1.0,top_p=1.0,top_k=0,
+
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+         generator=gen,pad_token_id=tok.eos_token_id)[0,ids.shape[1]:].tolist()
+
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+
+    return func(*args, **kwargs)
+
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 2388, in generate
+
+    self._validate_model_kwargs(model_kwargs.copy())
+
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 1599, in _validate_model_kwargs
+
+    raise ValueError(
+
+    ...<2 lines>...
+
+    )
+
+ValueError: The following `model_kwargs` are not used by the model: ['generator'] (note: typos in the generate arguments will also show up in this list)
+
+OK C4 calibration 128
+
+OK C4 development 32
+
+OK C4 validation windows 177
+
+OK WikiText-2 test windows 437
+
+OK HellaSwag examples 2000
+
+OK GSM8K train 500
+
+OK GSM8K test 60
+
+OPTIONAL NOT GENERATED prefix banks
+
+OK source snapshot lock
+
+PASS: public assets prepared locally. Model correctness checks remain your experiment responsibility.
+
+LOCKED SOURCE REVISIONS (report these):
+{
+ "repos": {
+  "c4": "allenai/c4",
+  "wikitext": "Salesforce/wikitext",
+  "hellaswag": "Rowan/hellaswag",
+  "gsm8k": "openai/gsm8k",
+  "model_base": "Qwen/Qwen2.5-1.5B",
+  "model_target": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_draft": "Qwen/Qwen2.5-0.5B-Instruct"
+ },
+ "revisions": {
+  "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+  "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+  "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+  "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+ }
+}
+data/kv_retrieval/kv_retrieval_cases.jsonl.gz                         0.24 MB
+data/local_source_revisions.json                                      0.00 MB
+data/mqar/mqar_development.jsonl.gz                                   0.76 MB
+data/mqar/mqar_test.jsonl.gz                                          3.01 MB
+data/public_locked/c4_calibration_locked.jsonl.gz                     0.12 MB
+data/public_locked/c4_development_locked.jsonl.gz                     0.03 MB
+data/public_locked/c4_validation_windows_locked.jsonl.gz              0.09 MB
+data/public_locked/gsm8k_test_locked.jsonl.gz                         0.01 MB
+data/public_locked/gsm8k_train_locked.jsonl.gz                        0.11 MB
+data/public_locked/hellaswag_val_locked.jsonl.gz                      0.72 MB
+data/public_locked/wikitext2_test_windows_locked.jsonl.gz             0.09 MB
+data/public_manifests/c4_candidate_rows.jsonl                         0.36 MB
+data/public_manifests/gsm8k_test_ids.jsonl                            0.00 MB
+data/public_manifests/gsm8k_train_ids.jsonl                           0.02 MB
+data/public_manifests/hellaswag_val_ids.jsonl                         0.07 MB
+data/public_manifests/public_corpus_materialization_spec.json         0.00 MB
+data/short_form/short_test.jsonl                                      0.01 MB
+data/short_form/short_train.jsonl                                     0.05 MB
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 24376 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 301364 bytes to __results__.html
