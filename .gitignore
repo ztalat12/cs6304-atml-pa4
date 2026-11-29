@@ -13,6 +13,9 @@ atml-pa4-datasets/
 # Model weights. The small MQAR checkpoints (results/task2ab/runs/*.pt) and
 # results/task1/awq_search.pt are intentionally NOT ignored.
 *.safetensors
+# Exception: the four Task 3 LoRA adapters (4.35 MB each), the trained students. Base and merged
+# checkpoints stay ignored; merging an adapter into the base model at the locked revision rebuilds them.
+!results/task3a/adapters/*/adapter_model.safetensors
 *.bin
 *.gguf
 *.ckpt
