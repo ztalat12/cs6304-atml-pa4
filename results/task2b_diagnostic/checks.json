@@ -1,0 +1,62 @@
+[
+ {
+  "label": "every frozen test/dev record passes the supplied generator's invariant checks",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "frozen test = 9,216 records (1,024 per K x regime)",
+  "intended": "9216",
+  "actual": "9216",
+  "ok": true
+ },
+ {
+  "label": "frozen development = 2,304 records (256 per K x regime)",
+  "intended": "2304",
+  "actual": "2304",
+  "ok": true
+ },
+ {
+  "label": "frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "every (K, regime) cell: 1,024 test and 256 dev sequences",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "chunked causal linear attention == masked quadratic reference",
+  "intended": "max diff < 1e-4",
+  "actual": "2.4e-07",
+  "ok": true
+ },
+ {
+  "label": "D1 dilated heads 0,1: offsets {0..63} (causal) for every query",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "D1 dilated heads 2,3: offsets {0,4,...,252} (causal) for every query",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "D1 window: offsets {0..63} (causal) for every query",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "D1 dilated heads 2,3 at the last query: 64 accessible positions",
+  "intended": "64",
+  "actual": "64",
+  "ok": true
+ }
+]

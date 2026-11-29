@@ -1,0 +1,91 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets
+locked upstream revisions: {
+ "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+ "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+ "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+ "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+ "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+ "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+}
+[PASS] every frozen test/dev record passes the supplied generator's invariant checks
+        intended: 0
+        actual:   0
+[PASS] frozen test = 9,216 records (1,024 per K x regime)
+        intended: 9216
+        actual:   9216
+[PASS] frozen development = 2,304 records (256 per K x regime)
+        intended: 2304
+        actual:   2304
+[PASS] frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)
+        intended: 0
+        actual:   0
+[PASS] every (K, regime) cell: 1,024 test and 256 dev sequences
+        intended: True
+        actual:   True
+   far  K=4: distances 128..250, distinct 123, share not divisible by 4 = 0.75
+   near K=4: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+   far  K=8: distances 128..250, distinct 123, share not divisible by 4 = 0.75
+   near K=8: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+   far  K=16: distances 128..250, distinct 123, share not divisible by 4 = 0.74
+   near K=16: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+example test-mixed-K4-00000 : first 12 tokens [80, 143, 78, 155, 95, 141, 118, 165, 7, 32, 19, 39] | query positions [145, 209, 223, 246] | source positions [6, 4, 0, 2] | distances [139, 205, 223, 244] | answer value IDs [165, 141, 143, 155]
+chance: label space 1/64 = 0.0156; random choice among the K values present: 1/4=0.25, 1/8=0.125, 1/16=0.0625
+[PASS] chunked causal linear attention == masked quadratic reference
+        intended: max diff < 1e-4
+        actual:   2.4e-07
+trainable parameters (identical: only the attention operator differs): {'dense': 437824, 'window': 437824, 'dilated': 437824, 'linear': 437824}
+[PASS] D1 dilated heads 0,1: offsets {0..63} (causal) for every query
+        intended: 0
+        actual:   0
+[PASS] D1 dilated heads 2,3: offsets {0,4,...,252} (causal) for every query
+        intended: 0
+        actual:   0
+[PASS] D1 window: offsets {0..63} (causal) for every query
+        intended: 0
+        actual:   0
+[PASS] D1 dilated heads 2,3 at the last query: 64 accessible positions
+        intended: 64
+        actual:   64
+/tmp/ipykernel_22/239339930.py:34: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  curve.append((step, float(loss), float(gn), lr_at(step)))
+
+/tmp/ipykernel_22/239339930.py:34: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  curve.append((step, float(loss), float(gn), lr_at(step)))
+   dilated_K16_near_s6304 step  500: train loss 3.623 | dev acc 0.089
+   dilated_K16_near_s6304 step 1000: train loss 0.008 | dev acc 1.000
+   dilated_K16_near_s6304 step 1500: train loss 0.009 | dev acc 0.999
+   dilated_K16_near_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   dilated_K16_near_s6304 step 3000: train loss 0.000 | dev acc 1.000
+   dilated_K16_near_s6304 step 4500: train loss 0.000 | dev acc 1.000
+dilated_K16_near_s6304 {'K16_near': 1.0, 'K16_mixed': 0.226, 'K16_far': 0.016}
+   dilated_K4_near_s6304 step  500: train loss 2.084 | dev acc 0.291
+   dilated_K4_near_s6304 step 1000: train loss 0.006 | dev acc 0.999
+   dilated_K4_near_s6304 step 1500: train loss 0.002 | dev acc 1.000
+   dilated_K4_near_s6304 step 2000: train loss 0.001 | dev acc 0.998
+   dilated_K4_near_s6304 step 3000: train loss 0.001 | dev acc 1.000
+   dilated_K4_near_s6304 step 4500: train loss 0.000 | dev acc 1.000
+dilated_K4_near_s6304 {'K4_near': 1.0, 'K4_mixed': 0.264, 'K4_far': 0.016}
+dense checkpoints found: 9
+dense_K16_mixed_s6304 no mask: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0} | test-time dilated mask: {'K16_near': 0.12, 'K16_far': 0.065, 'K16_mixed': 0.075}
+dense_K16_mixed_s6305 no mask: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0} | test-time dilated mask: {'K16_near': 0.9, 'K16_far': 0.059, 'K16_mixed': 0.238}
+dense_K16_mixed_s6306 no mask: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0} | test-time dilated mask: {'K16_near': 0.08, 'K16_far': 0.054, 'K16_mixed': 0.061}
+dense_K4_mixed_s6304 no mask: {'K4_near': 1.0, 'K4_far': 1.0, 'K4_mixed': 1.0} | test-time dilated mask: {'K4_near': 0.548, 'K4_far': 0.23, 'K4_mixed': 0.312}
+dense_K4_mixed_s6305 no mask: {'K4_near': 1.0, 'K4_far': 1.0, 'K4_mixed': 1.0} | test-time dilated mask: {'K4_near': 0.683, 'K4_far': 0.209, 'K4_mixed': 0.331}
+dense_K4_mixed_s6306 no mask: {'K4_near': 1.0, 'K4_far': 1.0, 'K4_mixed': 1.0} | test-time dilated mask: {'K4_near': 0.795, 'K4_far': 0.227, 'K4_mixed': 0.373}
+dense_K8_mixed_s6304 no mask: {'K8_near': 1.0, 'K8_far': 1.0, 'K8_mixed': 1.0} | test-time dilated mask: {'K8_near': 0.227, 'K8_far': 0.124, 'K8_mixed': 0.155}
+dense_K8_mixed_s6305 no mask: {'K8_near': 1.0, 'K8_far': 1.0, 'K8_mixed': 1.0} | test-time dilated mask: {'K8_near': 0.37, 'K8_far': 0.146, 'K8_mixed': 0.199}
+dense_K8_mixed_s6306 no mask: {'K8_near': 1.0, 'K8_far': 1.0, 'K8_mixed': 1.0} | test-time dilated mask: {'K8_near': 0.774, 'K8_far': 0.201, 'K8_mixed': 0.335}
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 46086 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 446724 bytes to __results__.html

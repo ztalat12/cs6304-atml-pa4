@@ -1,0 +1,100 @@
+[{"stream_name":"stderr","time":7.974994784,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.975066158,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.953721807,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.953755817,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.953759579,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.953762282,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.568579597,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.568651032,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.568656985,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.568661478,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.294058686,"data":"course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets\n"}
+,{"stream_name":"stdout","time":18.294097939,"data":"locked upstream revisions: {\n"}
+,{"stream_name":"stdout","time":18.294102581,"data":" \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":18.294106315,"data":" \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":18.294109901,"data":" \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":18.294113393,"data":" \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":18.294116815,"data":" \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":18.294120391,"data":" \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":18.294123744,"data":" \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":18.294127128,"data":"}\n"}
+,{"stream_name":"stdout","time":19.86505955,"data":"[PASS] every frozen test/dev record passes the supplied generator's invariant checks\n"}
+,{"stream_name":"stdout","time":19.865108612,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":19.865112517,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":19.865115282,"data":"[PASS] frozen test = 9,216 records (1,024 per K x regime)\n"}
+,{"stream_name":"stdout","time":19.865117941,"data":"        intended: 9216\n"}
+,{"stream_name":"stdout","time":19.865120635,"data":"        actual:   9216\n"}
+,{"stream_name":"stdout","time":19.86512313,"data":"[PASS] frozen development = 2,304 records (256 per K x regime)\n"}
+,{"stream_name":"stdout","time":19.865125649,"data":"        intended: 2304\n"}
+,{"stream_name":"stdout","time":19.86512807,"data":"        actual:   2304\n"}
+,{"stream_name":"stdout","time":19.865130614,"data":"[PASS] frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)\n"}
+,{"stream_name":"stdout","time":19.865145649,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":19.865148494,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":20.161030659,"data":"[PASS] every (K, regime) cell: 1,024 test and 256 dev sequences\n"}
+,{"stream_name":"stdout","time":20.161072744,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":20.161076979,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":20.161080481,"data":"   far  K=4: distances 128..250, distinct 123, share not divisible by 4 = 0.75\n"}
+,{"stream_name":"stdout","time":20.161084064,"data":"   near K=4: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)\n"}
+,{"stream_name":"stdout","time":20.161087485,"data":"   far  K=8: distances 128..250, distinct 123, share not divisible by 4 = 0.75\n"}
+,{"stream_name":"stdout","time":20.161090892,"data":"   near K=8: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)\n"}
+,{"stream_name":"stdout","time":20.161094095,"data":"   far  K=16: distances 128..250, distinct 123, share not divisible by 4 = 0.74\n"}
+,{"stream_name":"stdout","time":20.161099096,"data":"   near K=16: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)\n"}
+,{"stream_name":"stdout","time":20.373569822,"data":"example test-mixed-K4-00000 : first 12 tokens [80, 143, 78, 155, 95, 141, 118, 165, 7, 32, 19, 39] | query positions [145, 209, 223, 246] | source positions [6, 4, 0, 2] | distances [139, 205, 223, 244] | answer value IDs [165, 141, 143, 155]\n"}
+,{"stream_name":"stdout","time":20.373604348,"data":"chance: label space 1/64 = 0.0156; random choice among the K values present: 1/4=0.25, 1/8=0.125, 1/16=0.0625\n"}
+,{"stream_name":"stdout","time":20.936952558,"data":"[PASS] chunked causal linear attention == masked quadratic reference\n"}
+,{"stream_name":"stdout","time":20.936983529,"data":"        intended: max diff \u003c 1e-4\n"}
+,{"stream_name":"stdout","time":20.936988758,"data":"        actual:   2.4e-07\n"}
+,{"stream_name":"stdout","time":20.936992429,"data":"trainable parameters (identical: only the attention operator differs): {'dense': 437824, 'window': 437824, 'dilated': 437824, 'linear': 437824}\n"}
+,{"stream_name":"stdout","time":21.346379841,"data":"[PASS] D1 dilated heads 0,1: offsets {0..63} (causal) for every query\n"}
+,{"stream_name":"stdout","time":21.346403826,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":21.346407858,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":21.346412965,"data":"[PASS] D1 dilated heads 2,3: offsets {0,4,...,252} (causal) for every query\n"}
+,{"stream_name":"stdout","time":21.346420501,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":21.346422648,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":21.346424795,"data":"[PASS] D1 window: offsets {0..63} (causal) for every query\n"}
+,{"stream_name":"stdout","time":21.346427592,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":21.346443832,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":21.346447543,"data":"[PASS] D1 dilated heads 2,3 at the last query: 64 accessible positions\n"}
+,{"stream_name":"stdout","time":21.346451487,"data":"        intended: 64\n"}
+,{"stream_name":"stdout","time":21.346455176,"data":"        actual:   64\n"}
+,{"stream_name":"stderr","time":29.088746432,"data":"/tmp/ipykernel_22/239339930.py:34: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":29.088781218,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":29.08880447,"data":"  curve.append((step, float(loss), float(gn), lr_at(step)))\n"}
+,{"stream_name":"stderr","time":29.088808427,"data":"\n"}
+,{"stream_name":"stderr","time":29.088821644,"data":"/tmp/ipykernel_22/239339930.py:34: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":29.088825518,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":29.088829173,"data":"  curve.append((step, float(loss), float(gn), lr_at(step)))\n"}
+,{"stream_name":"stdout","time":36.987548311,"data":"   dilated_K16_near_s6304 step  500: train loss 3.623 | dev acc 0.089\n"}
+,{"stream_name":"stdout","time":45.231865913,"data":"   dilated_K16_near_s6304 step 1000: train loss 0.008 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":53.536800459,"data":"   dilated_K16_near_s6304 step 1500: train loss 0.009 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":61.840543234,"data":"   dilated_K16_near_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":78.543674747,"data":"   dilated_K16_near_s6304 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":103.87009618,"data":"   dilated_K16_near_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":105.967664476,"data":"dilated_K16_near_s6304 {'K16_near': 1.0, 'K16_mixed': 0.226, 'K16_far': 0.016}\n"}
+,{"stream_name":"stdout","time":114.696254715,"data":"   dilated_K4_near_s6304 step  500: train loss 2.084 | dev acc 0.291\n"}
+,{"stream_name":"stdout","time":123.051513615,"data":"   dilated_K4_near_s6304 step 1000: train loss 0.006 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":131.457277754,"data":"   dilated_K4_near_s6304 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":139.923214748,"data":"   dilated_K4_near_s6304 step 2000: train loss 0.001 | dev acc 0.998\n"}
+,{"stream_name":"stdout","time":156.757659079,"data":"   dilated_K4_near_s6304 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":181.5911929,"data":"   dilated_K4_near_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":183.964131263,"data":"dilated_K4_near_s6304 {'K4_near': 1.0, 'K4_mixed': 0.264, 'K4_far': 0.016}\n"}
+,{"stream_name":"stdout","time":185.121960778,"data":"dense checkpoints found: 9\n"}
+,{"stream_name":"stdout","time":186.503531008,"data":"dense_K16_mixed_s6304 no mask: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0} | test-time dilated mask: {'K16_near': 0.12, 'K16_far': 0.065, 'K16_mixed': 0.075}\n"}
+,{"stream_name":"stdout","time":188.114738258,"data":"dense_K16_mixed_s6305 no mask: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0} | test-time dilated mask: {'K16_near': 0.9, 'K16_far': 0.059, 'K16_mixed': 0.238}\n"}
+,{"stream_name":"stdout","time":189.700342448,"data":"dense_K16_mixed_s6306 no mask: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0} | test-time dilated mask: {'K16_near': 0.08, 'K16_far': 0.054, 'K16_mixed': 0.061}\n"}
+,{"stream_name":"stdout","time":191.287983029,"data":"dense_K4_mixed_s6304 no mask: {'K4_near': 1.0, 'K4_far': 1.0, 'K4_mixed': 1.0} | test-time dilated mask: {'K4_near': 0.548, 'K4_far': 0.23, 'K4_mixed': 0.312}\n"}
+,{"stream_name":"stdout","time":192.873569256,"data":"dense_K4_mixed_s6305 no mask: {'K4_near': 1.0, 'K4_far': 1.0, 'K4_mixed': 1.0} | test-time dilated mask: {'K4_near': 0.683, 'K4_far': 0.209, 'K4_mixed': 0.331}\n"}
+,{"stream_name":"stdout","time":194.465955904,"data":"dense_K4_mixed_s6306 no mask: {'K4_near': 1.0, 'K4_far': 1.0, 'K4_mixed': 1.0} | test-time dilated mask: {'K4_near': 0.795, 'K4_far': 0.227, 'K4_mixed': 0.373}\n"}
+,{"stream_name":"stdout","time":196.040975542,"data":"dense_K8_mixed_s6304 no mask: {'K8_near': 1.0, 'K8_far': 1.0, 'K8_mixed': 1.0} | test-time dilated mask: {'K8_near': 0.227, 'K8_far': 0.124, 'K8_mixed': 0.155}\n"}
+,{"stream_name":"stdout","time":197.583966007,"data":"dense_K8_mixed_s6305 no mask: {'K8_near': 1.0, 'K8_far': 1.0, 'K8_mixed': 1.0} | test-time dilated mask: {'K8_near': 0.37, 'K8_far': 0.146, 'K8_mixed': 0.199}\n"}
+,{"stream_name":"stdout","time":199.198283311,"data":"dense_K8_mixed_s6306 no mask: {'K8_near': 1.0, 'K8_far': 1.0, 'K8_mixed': 1.0} | test-time dilated mask: {'K8_near': 0.774, 'K8_far': 0.201, 'K8_mixed': 0.335}\n"}
+,{"stream_name":"stdout","time":199.198311415,"data":"DONE\n"}
+,{"stream_name":"stderr","time":204.50735481,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":204.507380782,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":204.662719885,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":204.662743194,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":205.41453653,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":205.498096274,"data":"[NbConvertApp] Writing 46086 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":208.017327048,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":208.672555792,"data":"[NbConvertApp] Writing 446724 bytes to __results__.html\n"}
+]
