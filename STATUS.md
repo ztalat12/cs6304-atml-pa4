@@ -39,8 +39,23 @@ Generated from the files in this repository by a script; every row below was che
 | task 2 A+B | `partB_all_test_results.csv` | **present** |  |
 | task 2 A+B | `partB_mask_control.csv` | **present** |  |
 | task 2 A+B | `runs/` B1+B2: 13 configurations × seeds 6304/6305/6306 (JSON + final `.pt`) | **present** | 39/39 JSON, 39/39 checkpoints; checkpoints 66 MB in total, largest 1.7 MB |
-| task 2 A+B | `runs/` B3 intervention (K=16 × 3 seeds) | **not done** | not done yet (separate notebook, chosen after B1/B2) |
+| task 2 A+B | B1/B2 failures to learn (window mixed K=16; dilated mixed K=4/16) | **reported** | reported as failures to learn under the fixed protocol; not a code bug (see the diagnostic rows below) |
 | task 2 A+B | 4 figures | **present** | A_latency_memory.png, B_distance_load_heatmap.png, B_inference_sweep.png, B_learning_curves.png |
+| task 2 B diagnostic | `checks.json` | **present** | 10/10 checks ok |
+| task 2 B diagnostic | `dilated_K16_near_s6304` (same code, trained on near-only data) | **present** | test accuracy near 1.000, mixed 0.226, far 0.016 |
+| task 2 B diagnostic | `dilated_K4_near_s6304` (same code, trained on near-only data) | **present** | test accuracy near 1.000, mixed 0.264, far 0.016 |
+| task 2 B diagnostic | dense models with a test-time dilated mask | **present** | 9/9 checkpoints evaluated |
+| task 2 B3 | `environment.json` | **present** |  |
+| task 2 B3 | `checks.json` | **present** | 13/13 checks ok |
+| task 2 B3 | `b3_prediction.json` (written before training) | **present** | 2026-11-29T15:23:43+00:00 |
+| task 2 B3 | `runs/`: window and dilated × seeds 6304/6305/6306 (JSON + final `.pt`) | **present** | 6/6 JSON, 6/6 checkpoints |
+| task 2 B3 | `b3_per_seed.csv` | **present** |  |
+| task 2 B3 | `b3_summary.csv` | **present** |  |
+| task 2 B3 | `b3_acc_by_dist_mod4.csv` | **present** |  |
+| task 2 B3 | `b3_prediction_outcome.json` | **present** |  |
+| task 2 B3 | `b3_resources.json` | **present** |  |
+| task 2 B3 | prediction outcome (checked by the notebook) | **reported** | window: near held, far held, mixed did not hold; dilated: near held, far did not hold, mixed held |
+| task 2 B3 | figure | **present** | B3_learning_curves.png |
 | task 2 C | `environment.json` | **present** |  |
 | task 2 C | `checks.json` | **present** | 15/15 checks ok |
 | task 2 C | `prompt_lengths.json` | **present** |  |

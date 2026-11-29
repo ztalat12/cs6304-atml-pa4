@@ -1,0 +1,26 @@
+{
+ "prediction": {
+  "window": {
+   "near": "test accuracy >= 0.95 for every seed (B1 mixed baseline 0.05-0.07)",
+   "far": "stays at chance (< 0.03 for every seed): far queries are outside the 2(W-1) = 126 receptive field",
+   "mixed": "between 0.18 and 0.30, i.e. about the share of mixed queries within 64 positions (0.21)"
+  },
+  "dilated": {
+   "near": "test accuracy >= 0.95 for every seed (B2 mixed baseline about 0.07)",
+   "far": "above the 1/K = 0.0625 random-choice baseline for at least 2 of 3 seeds, but below 0.5: only one source-query offset in four is aligned with the dilation stride",
+   "mixed": "above the B2 mixed baseline for every seed"
+  }
+ },
+ "held": {
+  "window": {
+   "near": true,
+   "far": true,
+   "mixed": false
+  },
+  "dilated": {
+   "near": true,
+   "far": false,
+   "mixed": true
+  }
+ }
+}

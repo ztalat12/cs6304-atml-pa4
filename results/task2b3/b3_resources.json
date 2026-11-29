@@ -1,0 +1,15 @@
+{
+ "window": {
+  "attended_positions_per_query": 64,
+  "state_bytes_per_layer_at_T256": 32768,
+  "extra_persistent_state_bytes": 0,
+  "trainable_params": 437824
+ },
+ "dilated": {
+  "attended_positions_per_query": "64 per head (2 local heads: offsets 0..63; 2 dilated heads: offsets 0,4,...,252)",
+  "state_bytes_per_layer_at_T256": 81920,
+  "extra_persistent_state_bytes": 0,
+  "trainable_params": 437824
+ },
+ "note": "The curriculum changes only which supplied training examples are used; it adds no parameters, buffers or state. Window/dilated attention is still an explicit dense boolean mask (a correctness implementation, not a sparse kernel)."
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "label": "every frozen test/dev record passes the supplied generator's invariant checks",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "frozen test = 9,216 records (1,024 per K x regime)",
+  "intended": "9216",
+  "actual": "9216",
+  "ok": true
+ },
+ {
+  "label": "frozen development = 2,304 records (256 per K x regime)",
+  "intended": "2304",
+  "actual": "2304",
+  "ok": true
+ },
+ {
+  "label": "frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "every (K, regime) cell: 1,024 test and 256 dev sequences",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "chunked causal linear attention == masked quadratic reference",
+  "intended": "max diff < 1e-4",
+  "actual": "2.4e-07",
+  "ok": true
+ },
+ {
+  "label": "B3 stream: updates 1-1000 are near-only",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "B3 stream: updates 2001-4500 are mixed-only",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "B3 stream: 4,500 updates x 32 sequences in total",
+  "intended": "144000",
+  "actual": "144000",
+  "ok": true
+ },
+ {
+  "label": "B3 stream: after the ramp, examples equal the B1/B2 baseline's mixed examples at the same index",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "B3 window: trainable parameters within 5% of the baseline",
+  "intended": "ratio in [0.95, 1.05]",
+  "actual": "437824 / 437824 = 1.0000",
+  "ok": true
+ },
+ {
+  "label": "B3 dilated: trainable parameters within 5% of the baseline",
+  "intended": "ratio in [0.95, 1.05]",
+  "actual": "437824 / 437824 = 1.0000",
+  "ok": true
+ },
+ {
+  "label": "B3 prediction was written before every curriculum run started",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ }
+]

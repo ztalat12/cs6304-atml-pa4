@@ -1,0 +1,121 @@
+arch,condition,seed,test,dist_mod,acc,n
+window,B1 baseline (mixed),6304,mixed,mod4_0,0.04215976331360947,4056
+window,B1 baseline (mixed),6304,mixed,mod4_1,0.041567128523650264,4186
+window,B1 baseline (mixed),6304,mixed,mod4_2,0.04088286932530725,3987
+window,B1 baseline (mixed),6304,mixed,mod4_3,0.046690734055354996,4155
+window,B1 baseline (mixed),6304,far,mod4_0,0.012404580152671756,4192
+window,B1 baseline (mixed),6304,far,mod4_1,0.016073194856577645,4044
+window,B1 baseline (mixed),6304,far,mod4_2,0.010760577158229395,4089
+window,B1 baseline (mixed),6304,far,mod4_3,0.014781966001478197,4059
+window,B1 baseline (mixed),6305,mixed,mod4_0,0.04314595660749507,4056
+window,B1 baseline (mixed),6305,mixed,mod4_1,0.04300047778308648,4186
+window,B1 baseline (mixed),6305,mixed,mod4_2,0.0436418359668924,3987
+window,B1 baseline (mixed),6305,mixed,mod4_3,0.044524669073405534,4155
+window,B1 baseline (mixed),6305,far,mod4_0,0.013120229007633587,4192
+window,B1 baseline (mixed),6305,far,mod4_1,0.014589515331355093,4044
+window,B1 baseline (mixed),6305,far,mod4_2,0.015407190022010272,4089
+window,B1 baseline (mixed),6305,far,mod4_3,0.011579206701157922,4059
+window,B1 baseline (mixed),6306,mixed,mod4_0,0.03574950690335306,4056
+window,B1 baseline (mixed),6306,mixed,mod4_1,0.04228380315336837,4186
+window,B1 baseline (mixed),6306,mixed,mod4_2,0.04815650865312265,3987
+window,B1 baseline (mixed),6306,mixed,mod4_3,0.04404332129963899,4155
+window,B1 baseline (mixed),6306,far,mod4_0,0.012166030534351144,4192
+window,B1 baseline (mixed),6306,far,mod4_1,0.012363996043521267,4044
+window,B1 baseline (mixed),6306,far,mod4_2,0.012961604304230863,4089
+window,B1 baseline (mixed),6306,far,mod4_3,0.01675289480167529,4059
+window,B1 near-only reference,6304,mixed,mod4_0,0.23101577909270216,4056
+window,B1 near-only reference,6304,mixed,mod4_1,0.22312470138557094,4186
+window,B1 near-only reference,6304,mixed,mod4_2,0.21720591923752194,3987
+window,B1 near-only reference,6304,mixed,mod4_3,0.22936221419975933,4155
+window,B1 near-only reference,6304,far,mod4_0,0.018845419847328244,4192
+window,B1 near-only reference,6304,far,mod4_1,0.016320474777448073,4044
+window,B1 near-only reference,6304,far,mod4_2,0.012472487160674981,4089
+window,B1 near-only reference,6304,far,mod4_3,0.01527469820152747,4059
+window,B1 near-only reference,6305,mixed,mod4_0,0.23002958579881658,4056
+window,B1 near-only reference,6305,mixed,mod4_1,0.2259913999044434,4186
+window,B1 near-only reference,6305,mixed,mod4_2,0.21745673438675697,3987
+window,B1 near-only reference,6305,mixed,mod4_3,0.2233453670276775,4155
+window,B1 near-only reference,6305,far,mod4_0,0.014551526717557252,4192
+window,B1 near-only reference,6305,far,mod4_1,0.014094955489614243,4044
+window,B1 near-only reference,6305,far,mod4_2,0.01491807287845439,4089
+window,B1 near-only reference,6305,far,mod4_3,0.016260162601626018,4059
+window,B1 near-only reference,6306,mixed,mod4_0,0.22978303747534518,4056
+window,B1 near-only reference,6306,mixed,mod4_1,0.22312470138557094,4186
+window,B1 near-only reference,6306,mixed,mod4_2,0.21494858289440683,3987
+window,B1 near-only reference,6306,mixed,mod4_3,0.2233453670276775,4155
+window,B1 near-only reference,6306,far,mod4_0,0.016221374045801526,4192
+window,B1 near-only reference,6306,far,mod4_1,0.016073194856577645,4044
+window,B1 near-only reference,6306,far,mod4_2,0.017119100024455856,4089
+window,B1 near-only reference,6306,far,mod4_3,0.013303769401330377,4059
+dilated,B2 baseline (mixed),6304,mixed,mod4_0,0.05793885601577909,4056
+dilated,B2 baseline (mixed),6304,mixed,mod4_1,0.06282847587195413,4186
+dilated,B2 baseline (mixed),6304,mixed,mod4_2,0.0672184599949837,3987
+dilated,B2 baseline (mixed),6304,mixed,mod4_3,0.0592057761732852,4155
+dilated,B2 baseline (mixed),6304,far,mod4_0,0.058444656488549615,4192
+dilated,B2 baseline (mixed),6304,far,mod4_1,0.06206726013847676,4044
+dilated,B2 baseline (mixed),6304,far,mod4_2,0.0652971386647102,4089
+dilated,B2 baseline (mixed),6304,far,mod4_3,0.06306972160630697,4059
+dilated,B2 baseline (mixed),6305,mixed,mod4_0,0.0613905325443787,4056
+dilated,B2 baseline (mixed),6305,mixed,mod4_1,0.06497849976110846,4186
+dilated,B2 baseline (mixed),6305,mixed,mod4_2,0.0634562327564585,3987
+dilated,B2 baseline (mixed),6305,mixed,mod4_3,0.06113116726835138,4155
+dilated,B2 baseline (mixed),6305,far,mod4_0,0.060114503816793896,4192
+dilated,B2 baseline (mixed),6305,far,mod4_1,0.06800197823936696,4044
+dilated,B2 baseline (mixed),6305,far,mod4_2,0.05942773294203962,4089
+dilated,B2 baseline (mixed),6305,far,mod4_3,0.06208425720620843,4059
+dilated,B2 baseline (mixed),6306,mixed,mod4_0,0.059664694280078895,4056
+dilated,B2 baseline (mixed),6306,mixed,mod4_1,0.06402293358815098,4186
+dilated,B2 baseline (mixed),6306,mixed,mod4_2,0.05869074492099323,3987
+dilated,B2 baseline (mixed),6306,mixed,mod4_3,0.06040914560770157,4155
+dilated,B2 baseline (mixed),6306,far,mod4_0,0.06130725190839695,4192
+dilated,B2 baseline (mixed),6306,far,mod4_1,0.06132542037586548,4044
+dilated,B2 baseline (mixed),6306,far,mod4_2,0.06065052580092932,4089
+dilated,B2 baseline (mixed),6306,far,mod4_3,0.06405518600640552,4059
+window,B3 curriculum,6304,mixed,mod4_0,0.4854536489151874,4056
+window,B3 curriculum,6304,mixed,mod4_1,0.5031055900621118,4186
+window,B3 curriculum,6304,mixed,mod4_2,0.5134186104840732,3987
+window,B3 curriculum,6304,mixed,mod4_3,0.5008423586040914,4155
+window,B3 curriculum,6304,far,mod4_0,0.016221374045801526,4192
+window,B3 curriculum,6304,far,mod4_1,0.016320474777448073,4044
+window,B3 curriculum,6304,far,mod4_2,0.01785277573978968,4089
+window,B3 curriculum,6304,far,mod4_3,0.01379650160137965,4059
+window,B3 curriculum,6305,mixed,mod4_0,0.483974358974359,4056
+window,B3 curriculum,6305,mixed,mod4_1,0.5050167224080268,4186
+window,B3 curriculum,6305,mixed,mod4_2,0.5119137195886632,3987
+window,B3 curriculum,6305,mixed,mod4_3,0.5006016847172082,4155
+window,B3 curriculum,6305,far,mod4_0,0.016698473282442748,4192
+window,B3 curriculum,6305,far,mod4_1,0.015578635014836795,4044
+window,B3 curriculum,6305,far,mod4_2,0.012717045732452923,4089
+window,B3 curriculum,6305,far,mod4_3,0.016260162601626018,4059
+window,B3 curriculum,6306,mixed,mod4_0,0.4834812623274162,4056
+window,B3 curriculum,6306,mixed,mod4_1,0.5040611562350693,4186
+window,B3 curriculum,6306,mixed,mod4_2,0.5129169801856032,3987
+window,B3 curriculum,6306,mixed,mod4_3,0.5042117930204573,4155
+window,B3 curriculum,6306,far,mod4_0,0.012643129770992367,4192
+window,B3 curriculum,6306,far,mod4_1,0.015578635014836795,4044
+window,B3 curriculum,6306,far,mod4_2,0.016385424309122036,4089
+window,B3 curriculum,6306,far,mod4_3,0.01675289480167529,4059
+dilated,B3 curriculum,6304,mixed,mod4_0,0.6035502958579881,4056
+dilated,B3 curriculum,6304,mixed,mod4_1,0.9995222169135213,4186
+dilated,B3 curriculum,6304,mixed,mod4_2,0.9177326310509155,3987
+dilated,B3 curriculum,6304,mixed,mod4_3,0.9860409145607701,4155
+dilated,B3 curriculum,6304,far,mod4_0,0.2411736641221374,4192
+dilated,B3 curriculum,6304,far,mod4_1,0.9990108803165183,4044
+dilated,B3 curriculum,6304,far,mod4_2,0.8442161897774517,4089
+dilated,B3 curriculum,6304,far,mod4_3,0.9815225424981523,4059
+dilated,B3 curriculum,6305,mixed,mod4_0,0.6452169625246549,4056
+dilated,B3 curriculum,6305,mixed,mod4_1,1.0,4186
+dilated,B3 curriculum,6305,mixed,mod4_2,0.9927263606721846,3987
+dilated,B3 curriculum,6305,mixed,mod4_3,0.9963898916967509,4155
+dilated,B3 curriculum,6305,far,mod4_0,0.3198950381679389,4192
+dilated,B3 curriculum,6305,far,mod4_1,0.9995054401582592,4044
+dilated,B3 curriculum,6305,far,mod4_2,0.9946197114208853,4089
+dilated,B3 curriculum,6305,far,mod4_3,0.9980290711998029,4059
+dilated,B3 curriculum,6306,mixed,mod4_0,0.6819526627218935,4056
+dilated,B3 curriculum,6306,mixed,mod4_1,1.0,4186
+dilated,B3 curriculum,6306,mixed,mod4_2,0.9897165788813644,3987
+dilated,B3 curriculum,6306,mixed,mod4_3,0.9927797833935018,4155
+dilated,B3 curriculum,6306,far,mod4_0,0.39241412213740456,4192
+dilated,B3 curriculum,6306,far,mod4_1,0.9997527200791295,4044
+dilated,B3 curriculum,6306,far,mod4_2,0.9880166299828809,4089
+dilated,B3 curriculum,6306,far,mod4_3,0.9950726779995073,4059

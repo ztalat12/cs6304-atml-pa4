@@ -1,0 +1,19 @@
+{
+ "written_utc": "2026-11-29T15:23:43+00:00",
+ "intervention": "reachable-first curriculum: near-only examples for updates 1-1000, linear ramp of the mixed share to 1 by update 2000, mixed-only examples for updates 2001-4500",
+ "comparators": "B1 window_K16_mixed and B2 dilated_K16_mixed (same seeds, same mixed examples after update 2000); B1 window_K16_near as the near-only reference",
+ "predictions": {
+  "window": {
+   "near": "test accuracy >= 0.95 for every seed (B1 mixed baseline 0.05-0.07)",
+   "far": "stays at chance (< 0.03 for every seed): far queries are outside the 2(W-1) = 126 receptive field",
+   "mixed": "between 0.18 and 0.30, i.e. about the share of mixed queries within 64 positions (0.21)"
+  },
+  "dilated": {
+   "near": "test accuracy >= 0.95 for every seed (B2 mixed baseline about 0.07)",
+   "far": "above the 1/K = 0.0625 random-choice baseline for at least 2 of 3 seeds, but below 0.5: only one source-query offset in four is aligned with the dilation stride",
+   "mixed": "above the B2 mixed baseline for every seed"
+  }
+ },
+ "selection_rule": "No hyperparameter search. The schedule was fixed before training from the B1 development curves (all three near-trained W=64 K=16 models reached development accuracy 1.00 by update 1000). The reported model is the final checkpoint at update 4500, as for B1/B2; development accuracy at the manual's checkpoints is recorded, not used to choose a checkpoint. Final-test sets are unchanged.",
+ "extra_persistent_state": "none (a training schedule; no parameters, buffers or state are added)"
+}

@@ -1,0 +1,148 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets
+locked upstream revisions: {
+ "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+ "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+ "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+ "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+ "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+ "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+}
+[PASS] every frozen test/dev record passes the supplied generator's invariant checks
+        intended: 0
+        actual:   0
+[PASS] frozen test = 9,216 records (1,024 per K x regime)
+        intended: 9216
+        actual:   9216
+[PASS] frozen development = 2,304 records (256 per K x regime)
+        intended: 2304
+        actual:   2304
+[PASS] frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)
+        intended: 0
+        actual:   0
+[PASS] every (K, regime) cell: 1,024 test and 256 dev sequences
+        intended: True
+        actual:   True
+   far  K=4: distances 128..250, distinct 123, share not divisible by 4 = 0.75
+   near K=4: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+   far  K=8: distances 128..250, distinct 123, share not divisible by 4 = 0.75
+   near K=8: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+   far  K=16: distances 128..250, distinct 123, share not divisible by 4 = 0.74
+   near K=16: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+example test-mixed-K4-00000 : first 12 tokens [80, 143, 78, 155, 95, 141, 118, 165, 7, 32, 19, 39] | query positions [145, 209, 223, 246] | source positions [6, 4, 0, 2] | distances [139, 205, 223, 244] | answer value IDs [165, 141, 143, 155]
+chance: label space 1/64 = 0.0156; random choice among the K values present: 1/4=0.25, 1/8=0.125, 1/16=0.0625
+[PASS] chunked causal linear attention == masked quadratic reference
+        intended: max diff < 1e-4
+        actual:   2.4e-07
+trainable parameters (identical: only the attention operator differs): {'dense': 437824, 'window': 437824, 'dilated': 437824, 'linear': 437824}
+B1/B2 baseline runs: /kaggle/input/notebooks/zylah628/atml-pa4-task2-ab/t2ab_outputs/runs | 39 run records
+{
+ "written_utc": "2026-11-29T15:23:43+00:00",
+ "intervention": "reachable-first curriculum: near-only examples for updates 1-1000, linear ramp of the mixed share to 1 by update 2000, mixed-only examples for updates 2001-4500",
+ "comparators": "B1 window_K16_mixed and B2 dilated_K16_mixed (same seeds, same mixed examples after update 2000); B1 window_K16_near as the near-only reference",
+ "predictions": {
+  "window": {
+   "near": "test accuracy >= 0.95 for every seed (B1 mixed baseline 0.05-0.07)",
+   "far": "stays at chance (< 0.03 for every seed): far queries are outside the 2(W-1) = 126 receptive field",
+   "mixed": "between 0.18 and 0.30, i.e. about the share of mixed queries within 64 positions (0.21)"
+  },
+  "dilated": {
+   "near": "test accuracy >= 0.95 for every seed (B2 mixed baseline about 0.07)",
+   "far": "above the 1/K = 0.0625 random-choice baseline for at least 2 of 3 seeds, but below 0.5: only one source-query offset in four is aligned with the dilation stride",
+   "mixed": "above the B2 mixed baseline for every seed"
+  }
+ },
+ "selection_rule": "No hyperparameter search. The schedule was fixed before training from the B1 development curves (all three near-trained W=64 K=16 models reached development accuracy 1.00 by update 1000). The reported model is the final checkpoint at update 4500, as for B1/B2; development accuracy at the manual's checkpoints is recorded, not used to choose a checkpoint. Final-test sets are unchanged.",
+ "extra_persistent_state": "none (a training schedule; no parameters, buffers or state are added)"
+}
+[PASS] B3 stream: updates 1-1000 are near-only
+        intended: True
+        actual:   True
+[PASS] B3 stream: updates 2001-4500 are mixed-only
+        intended: True
+        actual:   True
+[PASS] B3 stream: 4,500 updates x 32 sequences in total
+        intended: 144000
+        actual:   144000
+[PASS] B3 stream: after the ramp, examples equal the B1/B2 baseline's mixed examples at the same index
+        intended: True
+        actual:   True
+[PASS] B3 window: trainable parameters within 5% of the baseline
+        intended: ratio in [0.95, 1.05]
+        actual:   437824 / 437824 = 1.0000
+[PASS] B3 dilated: trainable parameters within 5% of the baseline
+        intended: ratio in [0.95, 1.05]
+        actual:   437824 / 437824 = 1.0000
+/tmp/ipykernel_23/634880570.py:75: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  curve.append((step, float(loss), float(gn), lr_at(step), mixed_share(step)))
+
+/tmp/ipykernel_23/634880570.py:75: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  curve.append((step, float(loss), float(gn), lr_at(step), mixed_share(step)))
+   window_K16_curriculum_s6304 step  500 (mixed share 0.00): train loss 3.398 | dev acc near 0.086 far 0.015 mixed 0.030
+   window_K16_curriculum_s6304 step 1000 (mixed share 0.00): train loss 0.004 | dev acc near 1.000 far 0.015 mixed 0.229
+   window_K16_curriculum_s6304 step 1500 (mixed share 0.50): train loss 1.674 | dev acc near 1.000 far 0.016 mixed 0.233
+   window_K16_curriculum_s6304 step 2000 (mixed share 1.00): train loss 3.277 | dev acc near 1.000 far 0.013 mixed 0.243
+   window_K16_curriculum_s6304 step 3000 (mixed share 1.00): train loss 1.964 | dev acc near 1.000 far 0.017 mixed 0.492
+   window_K16_curriculum_s6304 step 4500 (mixed share 1.00): train loss 2.119 | dev acc near 1.000 far 0.014 mixed 0.491
+     window_K16_curriculum_s6304: test acc near 1.000 | mixed 0.501 | far 0.016 | 25.0 ms/update
+   window_K16_curriculum_s6305 step  500 (mixed share 0.00): train loss 3.387 | dev acc near 0.091 far 0.018 mixed 0.028
+   window_K16_curriculum_s6305 step 1000 (mixed share 0.00): train loss 0.005 | dev acc near 0.999 far 0.014 mixed 0.232
+   window_K16_curriculum_s6305 step 1500 (mixed share 0.50): train loss 1.694 | dev acc near 1.000 far 0.013 mixed 0.233
+   window_K16_curriculum_s6305 step 2000 (mixed share 1.00): train loss 3.271 | dev acc near 0.999 far 0.011 mixed 0.260
+   window_K16_curriculum_s6305 step 3000 (mixed share 1.00): train loss 2.089 | dev acc near 1.000 far 0.017 mixed 0.492
+   window_K16_curriculum_s6305 step 4500 (mixed share 1.00): train loss 2.288 | dev acc near 1.000 far 0.020 mixed 0.493
+     window_K16_curriculum_s6305: test acc near 1.000 | mixed 0.500 | far 0.015 | 24.5 ms/update
+   window_K16_curriculum_s6306 step  500 (mixed share 0.00): train loss 3.309 | dev acc near 0.088 far 0.016 mixed 0.034
+   window_K16_curriculum_s6306 step 1000 (mixed share 0.00): train loss 0.003 | dev acc near 1.000 far 0.016 mixed 0.229
+   window_K16_curriculum_s6306 step 1500 (mixed share 0.50): train loss 1.622 | dev acc near 1.000 far 0.013 mixed 0.233
+   window_K16_curriculum_s6306 step 2000 (mixed share 1.00): train loss 3.179 | dev acc near 0.999 far 0.016 mixed 0.249
+   window_K16_curriculum_s6306 step 3000 (mixed share 1.00): train loss 2.036 | dev acc near 1.000 far 0.012 mixed 0.492
+   window_K16_curriculum_s6306 step 4500 (mixed share 1.00): train loss 2.144 | dev acc near 1.000 far 0.016 mixed 0.488
+     window_K16_curriculum_s6306: test acc near 1.000 | mixed 0.501 | far 0.015 | 24.5 ms/update
+   dilated_K16_curriculum_s6304 step  500 (mixed share 0.00): train loss 3.623 | dev acc near 0.089 far 0.020 mixed 0.035
+   dilated_K16_curriculum_s6304 step 1000 (mixed share 0.00): train loss 0.008 | dev acc near 1.000 far 0.015 mixed 0.232
+   dilated_K16_curriculum_s6304 step 1500 (mixed share 0.50): train loss 1.270 | dev acc near 1.000 far 0.270 mixed 0.438
+   dilated_K16_curriculum_s6304 step 2000 (mixed share 1.00): train loss 2.179 | dev acc near 1.000 far 0.296 mixed 0.458
+   dilated_K16_curriculum_s6304 step 3000 (mixed share 1.00): train loss 0.761 | dev acc near 0.998 far 0.598 mixed 0.796
+   dilated_K16_curriculum_s6304 step 4500 (mixed share 1.00): train loss 0.453 | dev acc near 0.998 far 0.773 mixed 0.877
+    dilated_K16_curriculum_s6304: test acc near 0.999 | mixed 0.878 | far 0.762 | 25.1 ms/update
+   dilated_K16_curriculum_s6305 step  500 (mixed share 0.00): train loss 3.723 | dev acc near 0.087 far 0.027 mixed 0.036
+   dilated_K16_curriculum_s6305 step 1000 (mixed share 0.00): train loss 0.008 | dev acc near 0.999 far 0.016 mixed 0.231
+   dilated_K16_curriculum_s6305 step 1500 (mixed share 0.50): train loss 1.185 | dev acc near 1.000 far 0.274 mixed 0.448
+   dilated_K16_curriculum_s6305 step 2000 (mixed share 1.00): train loss 1.551 | dev acc near 0.997 far 0.535 mixed 0.669
+   dilated_K16_curriculum_s6305 step 3000 (mixed share 1.00): train loss 0.460 | dev acc near 0.999 far 0.786 mixed 0.889
+   dilated_K16_curriculum_s6305 step 4500 (mixed share 1.00): train loss 0.431 | dev acc near 1.000 far 0.826 mixed 0.913
+    dilated_K16_curriculum_s6305: test acc near 0.999 | mixed 0.909 | far 0.824 | 25.7 ms/update
+   dilated_K16_curriculum_s6306 step  500 (mixed share 0.00): train loss 3.521 | dev acc near 0.090 far 0.024 mixed 0.040
+   dilated_K16_curriculum_s6306 step 1000 (mixed share 0.00): train loss 0.004 | dev acc near 1.000 far 0.015 mixed 0.230
+   dilated_K16_curriculum_s6306 step 1500 (mixed share 0.50): train loss 1.215 | dev acc near 1.000 far 0.267 mixed 0.438
+   dilated_K16_curriculum_s6306 step 2000 (mixed share 1.00): train loss 2.013 | dev acc near 1.000 far 0.347 mixed 0.506
+   dilated_K16_curriculum_s6306 step 3000 (mixed share 1.00): train loss 0.495 | dev acc near 0.999 far 0.760 mixed 0.868
+   dilated_K16_curriculum_s6306 step 4500 (mixed share 1.00): train loss 0.343 | dev acc near 0.999 far 0.844 mixed 0.916
+    dilated_K16_curriculum_s6306: test acc near 1.000 | mixed 0.917 | far 0.840 | 26.0 ms/update
+                                 near                       mixed                         far                     
+                                 mean    std    min    max   mean    std    min    max   mean    std    min    max
+arch    condition                                                                                                 
+dilated B2 baseline (mixed)     0.066  0.001  0.065  0.068  0.062  0.001  0.061  0.063  0.062  0.000  0.062  0.062
+        B3 curriculum           0.999  0.000  0.999  1.000  0.902  0.021  0.878  0.917  0.809  0.041  0.762  0.840
+window  B1 baseline (mixed)     0.070  0.001  0.069  0.071  0.043  0.001  0.043  0.044  0.014  0.000  0.013  0.014
+        B1 near-only reference  1.000  0.000  1.000  1.000  0.224  0.001  0.223  0.225  0.015  0.000  0.015  0.016
+        B3 curriculum           1.000  0.000  1.000  1.000  0.501  0.000  0.500  0.501  0.016  0.000  0.015  0.016
+[PASS] B3 prediction was written before every curriculum run started
+        intended: True
+        actual:   True
+prediction held? {"window": {"near": true, "far": true, "mixed": false}, "dilated": {"near": true, "far": false, "mixed": true}}
+checks: 13/13 ok
+Saved: ['b3_acc_by_dist_mod4.csv', 'b3_per_seed.csv', 'b3_prediction.json', 'b3_prediction_outcome.json', 'b3_resources.json', 'b3_summary.csv', 'checks.json', 'environment.json', 'figures', 'mqar_sets.json', 'runs']
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 65296 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 481338 bytes to __results__.html
