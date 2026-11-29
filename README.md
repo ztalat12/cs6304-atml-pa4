@@ -5,7 +5,7 @@ supplied by the course data repository, prepared with that repository's own scri
 
 | Status | |
 |---|---|
-| Task 1 — pruning and quantization of Qwen2.5-1.5B | **running on Kaggle; results not collected yet** |
+| Task 1 — pruning and quantization of Qwen2.5-1.5B | run |
 | Task 2 A — exact attention operators | run |
 | Task 2 B — associative recall (B1, B2) | run |
 | Task 2 B3 — controlled intervention | **not done yet** (chosen after looking at the B1/B2 results; separate notebook) |
@@ -81,7 +81,7 @@ Runs that produced the committed results:
 |---|---|---|---|---|
 | Notebook 0 — data setup (`--public`) | `atml-pa4-0-data-setup` | 1 | 2 min | `results/data_setup/` |
 | Notebook 0 — data setup (`--prefix-banks`) | `atml-pa4-0-data-setup` | 2 | 22 min | `results/data_setup/` |
-| Task 1 — compression | `atml-pa4-task1` | 5 | not collected yet | `results/task1/` |
+| Task 1 — compression | `atml-pa4-task1` | 5 | 3.8 h | `results/task1/` |
 | Task 2 A+B — attention operators, MQAR | `atml-pa4-task2-ab` | 1 | 69 min | `results/task2ab/` |
 | Task 2 C — KV cache | `atml-pa4-task2-c` | 2 | 25 min | `results/task2c/` |
 
@@ -121,6 +121,10 @@ Each change is a separate commit on this branch.
   commit `6a0a9ec` ("Delete scripts/check_release_STAFF_LEGACY.py"). All other 22 checksummed files matched.
 * The Task 2 A+B notebook's header mentions "14 configurations"; B1 + B2 are 13 configurations × 3 seeds = 39 runs. The
   14th configuration is the B3 intervention, which is not done yet.
+* Task 1 runs every pruned and quantized model with dense FP16 kernels (masked or de-quantized weights); no sparse or low-bit
+  kernels are used. Storage is therefore the packed / sparse-format size, while latency and peak memory stay at the FP16
+  baseline level (prefill-2048 730–779 ms, decode 34.8–36.5 ms/token; peak memory within
+  3.0 MB of the baseline, from `results/task1/summary_all_conditions.csv` and `checks.json`). These are not measured speedups.
 
 ## Attribution
 
