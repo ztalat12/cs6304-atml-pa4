@@ -1,0 +1,150 @@
+[{"stream_name":"stderr","time":7.736011663,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.736056188,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.736061484,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.736066636,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.318143965,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.318174389,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.318179403,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.31818355,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.426557069,"data":"Cloning into '/kaggle/working/atml-pa4-datasets'...\n"}
+,{"stream_name":"stdout","time":9.609181488,"data":"$ git clone --depth 1 https://github.com/AbDu11aHHH/atml-pa4-datasets /kaggle/working/atml-pa4-datasets\n"}
+,{"stream_name":"stderr","time":9.62850023,"data":"Cloning into '/kaggle/working/atml-pa4-datasets'...\n"}
+,{"stream_name":"stderr","time":9.62853109,"data":"\n"}
+,{"stream_name":"stderr","time":9.628535824,"data":"Cloning into '/kaggle/working/atml-pa4-datasets'...\n"}
+,{"stream_name":"stdout","time":10.337099202,"data":"repository commit 6a0a9ec9da7ef3d313ee3036cfec493886723644  (Delete scripts/check_release_STAFF_LEGACY.py)\n"}
+,{"stream_name":"stdout","time":10.342228686,"data":"$ git -C /kaggle/working/atml-pa4-datasets log -1 --format='repository commit %H  (%s)'\n"}
+,{"stream_name":"stdout","time":10.342252409,"data":"repository commit 6a0a9ec9da7ef3d313ee3036cfec493886723644  (Delete scripts/check_release_STAFF_LEGACY.py)\n"}
+,{"stream_name":"stdout","time":25.813781139,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":25.813806876,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.813812284,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.813816371,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.813820329,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":38.510640832,"data":"\u001b[0mtransformers 4.57.1 | huggingface_hub 0.36.2 | datasets 4.8.5 | torch 2.11.0+cu130 | CUDA True\r\n"}
+,{"stream_name":"stdout","time":42.573703715,"data":"reusing the earlier output at /kaggle/input/atml-pa4-0-data-setup/atml-pa4-datasets/data\n"}
+,{"stream_name":"stdout","time":42.88503197,"data":"reused: ['data/local_source_revisions.json', 'data/public_locked/c4_calibration_locked.jsonl.gz', 'data/public_locked/c4_development_locked.jsonl.gz', 'data/public_locked/c4_validation_windows_locked.jsonl.gz', 'data/public_locked/gsm8k_test_locked.jsonl.gz', 'data/public_locked/gsm8k_train_locked.jsonl.gz', 'data/public_locked/hellaswag_val_locked.jsonl.gz', 'data/public_locked/wikitext2_test_windows_locked.jsonl.gz']\n"}
+,{"stream_name":"stdout","time":49.548134045,"data":"PASS MQAR: 9216 deterministic rows, 9 cells\r\n"}
+,{"stream_name":"stdout","time":49.548164958,"data":"PASS KV: 180 prompt cases, char spans (not tokenizer lengths)\r\n"}
+,{"stream_name":"stdout","time":49.54816926,"data":"PASS short: 300 60\r\n"}
+,{"stream_name":"stdout","time":49.569261982,"data":"PASS hellaswag_val_ids 2000\r\n"}
+,{"stream_name":"stdout","time":49.569281022,"data":"PASS gsm8k_train_ids 500\r\n"}
+,{"stream_name":"stdout","time":49.569284742,"data":"PASS gsm8k_test_ids 60\r\n"}
+,{"stream_name":"stdout","time":49.569287525,"data":"\r\n"}
+,{"stream_name":"stdout","time":49.569290262,"data":"PASS: available local assets structurally valid.\r\n"}
+,{"stream_name":"stdout","time":49.569293154,"data":"NOT CHECKED: dataset revision hashes, locked token windows, prefix banks, model retrieval accuracy.\r\n"}
+,{"stream_name":"stdout","time":49.827364795,"data":"test_mqar_determinism (test_datasets.DataTests.test_mqar_determinism) ... ok\r\n"}
+,{"stream_name":"stdout","time":49.827402904,"data":"test_retrieval_markers (test_datasets.DataTests.test_retrieval_markers) ... ok\r\n"}
+,{"stream_name":"stdout","time":49.827409884,"data":"test_short_test_disjoint (test_datasets.DataTests.test_short_test_disjoint) ... ok\r\n"}
+,{"stream_name":"stdout","time":49.827416899,"data":"\r\n"}
+,{"stream_name":"stdout","time":49.827419772,"data":"----------------------------------------------------------------------\r\n"}
+,{"stream_name":"stdout","time":49.827422262,"data":"Ran 3 tests in 0.020s\r\n"}
+,{"stream_name":"stdout","time":49.82742479,"data":"\r\n"}
+,{"stream_name":"stdout","time":49.827426996,"data":"OK\r\n"}
+,{"stream_name":"stdout","time":50.072503658,"data":"CHECKSUM FAILURES:\r\n"}
+,{"stream_name":"stdout","time":50.072534806,"data":" - scripts/check_release_STAFF_LEGACY.py\r\n"}
+,{"stream_name":"stdout","time":50.072538462,"data":"(see the next cell)\r\n"}
+,{"stream_name":"stdout","time":50.203991556,"data":"22/22 checksummed data/script files match; PASS\n"}
+,{"stream_name":"stdout","time":58.741163145,"data":"\rtokenizer_config.json: 0.00B [00:00, ?B/s]\rtokenizer_config.json: 7.23kB [00:00, 22.5MB/s]\r\n"}
+,{"stream_name":"stdout","time":58.943997103,"data":"\rvocab.json: 0.00B [00:00, ?B/s]\rvocab.json: 2.78MB [00:00, 45.3MB/s]\r\n"}
+,{"stream_name":"stdout","time":59.045067849,"data":"\rmerges.txt: 0.00B [00:00, ?B/s]\rmerges.txt: 1.67MB [00:00, 126MB/s]\r\n"}
+,{"stream_name":"stdout","time":59.146309113,"data":"\rtokenizer.json: 0.00B [00:00, ?B/s]\rtokenizer.json: 7.03MB [00:00, 203MB/s]\r\n"}
+,{"stream_name":"stdout","time":59.602464274,"data":"Public data available locally. Preserve data/local_source_revisions.json for reproducibility.\r\n"}
+,{"stream_name":"stdout","time":60.844866061,"data":"OK C4 calibration 128\r\n"}
+,{"stream_name":"stdout","time":60.844886184,"data":"OK C4 development 32\r\n"}
+,{"stream_name":"stdout","time":60.894680751,"data":"OK C4 validation windows 177\r\n"}
+,{"stream_name":"stdout","time":60.894701559,"data":"OK WikiText-2 test windows 437\r\n"}
+,{"stream_name":"stdout","time":60.894706217,"data":"OK HellaSwag examples 2000\r\n"}
+,{"stream_name":"stdout","time":60.918021496,"data":"OK GSM8K train 500\r\n"}
+,{"stream_name":"stdout","time":60.918043702,"data":"OK GSM8K test 60\r\n"}
+,{"stream_name":"stdout","time":60.91804778,"data":"OPTIONAL NOT GENERATED prefix banks\r\n"}
+,{"stream_name":"stdout","time":60.918051346,"data":"OK source snapshot lock\r\n"}
+,{"stream_name":"stdout","time":60.91805473,"data":"PASS: public assets prepared locally. Model correctness checks remain your experiment responsibility.\r\n"}
+,{"stream_name":"stdout","time":70.516412347,"data":"Loading teacher\n"}
+,{"stream_name":"stderr","time":70.659441337,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":70.659461535,"data":"\n"}
+,{"stream_name":"stderr","time":70.659464596,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":85.239612573,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":85.23965098,"data":"I0000 00:00:1795924466.268828      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":85.442528847,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":85.4425559,"data":"I0000 00:00:1795924466.268828      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":85.442561919,"data":"\n"}
+,{"stream_name":"stderr","time":85.442566654,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":85.442571219,"data":"I0000 00:00:1795924466.268828      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":416.787337617,"data":"The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.\n"}
+,{"stream_name":"stderr","time":416.787442533,"data":"\n"}
+,{"stream_name":"stderr","time":416.787449897,"data":"The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.\n"}
+,{"stream_name":"stdout","time":546.367177422,"data":"teacher 20 / 120\n"}
+,{"stream_name":"stdout","time":664.492893271,"data":"teacher 40 / 120\n"}
+,{"stream_name":"stdout","time":792.151943303,"data":"teacher 60 / 120\n"}
+,{"stream_name":"stdout","time":819.015339987,"data":"teacher 80 / 120\n"}
+,{"stream_name":"stdout","time":842.504925735,"data":"teacher 100 / 120\n"}
+,{"stream_name":"stdout","time":857.203360222,"data":"teacher 120 / 120\n"}
+,{"stream_name":"stdout","time":857.681735416,"data":"Loading original_draft\n"}
+,{"stream_name":"stdout","time":984.138899635,"data":"original_draft 20 / 120\n"}
+,{"stream_name":"stdout","time":1094.820065564,"data":"original_draft 40 / 120\n"}
+,{"stream_name":"stdout","time":1205.932338927,"data":"original_draft 60 / 120\n"}
+,{"stream_name":"stdout","time":1247.521820432,"data":"original_draft 80 / 120\n"}
+,{"stream_name":"stdout","time":1278.172200756,"data":"original_draft 100 / 120\n"}
+,{"stream_name":"stdout","time":1290.056847535,"data":"original_draft 120 / 120\n"}
+,{"stream_name":"stdout","time":1290.73013454,"data":"Wrote data/prefix_banks/prefix_banks_locked.jsonl.gz (144,872 bytes)\n"}
+,{"stream_name":"stdout","time":1290.932888537,"data":"Model-generated prefixes are fixed for this local lock. Students generate speculative-policy prefixes with their own sampler.\n"}
+,{"stream_name":"stdout","time":1291.021176577,"data":"prefix_banks_locked.jsonl.gz: 7,649 prefixes; {'teacher': 3728, 'original_draft': 3921} | prompts per bank: {'teacher': 120, 'original_draft': 120}\n"}
+,{"stream_name":"stdout","time":1291.230288757,"data":"OK C4 calibration 128\r\n"}
+,{"stream_name":"stdout","time":1291.230334047,"data":"OK C4 development 32\r\n"}
+,{"stream_name":"stdout","time":1291.230339037,"data":"OK C4 validation windows 177\r\n"}
+,{"stream_name":"stdout","time":1291.230342551,"data":"OK WikiText-2 test windows 437\r\n"}
+,{"stream_name":"stdout","time":1291.271163447,"data":"OK HellaSwag examples 2000\r\n"}
+,{"stream_name":"stdout","time":1291.27119342,"data":"OK GSM8K train 500\r\n"}
+,{"stream_name":"stdout","time":1291.271197608,"data":"OK GSM8K test 60\r\n"}
+,{"stream_name":"stdout","time":1291.271201025,"data":"OK prefix banks\r\n"}
+,{"stream_name":"stdout","time":1291.271204327,"data":"OK source snapshot lock\r\n"}
+,{"stream_name":"stdout","time":1291.271207811,"data":"PASS: public assets prepared locally. Model correctness checks remain your experiment responsibility.\r\n"}
+,{"stream_name":"stdout","time":1291.414697429,"data":"LOCKED SOURCE REVISIONS (report these):\n"}
+,{"stream_name":"stdout","time":1291.41472386,"data":"{\n"}
+,{"stream_name":"stdout","time":1291.414728441,"data":" \"repos\": {\n"}
+,{"stream_name":"stdout","time":1291.414732514,"data":"  \"c4\": \"allenai/c4\",\n"}
+,{"stream_name":"stdout","time":1291.414736447,"data":"  \"wikitext\": \"Salesforce/wikitext\",\n"}
+,{"stream_name":"stdout","time":1291.414740036,"data":"  \"hellaswag\": \"Rowan/hellaswag\",\n"}
+,{"stream_name":"stdout","time":1291.414744004,"data":"  \"gsm8k\": \"openai/gsm8k\",\n"}
+,{"stream_name":"stdout","time":1291.414748087,"data":"  \"model_base\": \"Qwen/Qwen2.5-1.5B\",\n"}
+,{"stream_name":"stdout","time":1291.414751989,"data":"  \"model_target\": \"Qwen/Qwen2.5-1.5B-Instruct\",\n"}
+,{"stream_name":"stdout","time":1291.414755899,"data":"  \"model_draft\": \"Qwen/Qwen2.5-0.5B-Instruct\"\n"}
+,{"stream_name":"stdout","time":1291.414759347,"data":" },\n"}
+,{"stream_name":"stdout","time":1291.414762437,"data":" \"revisions\": {\n"}
+,{"stream_name":"stdout","time":1291.414765759,"data":"  \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":1291.414769121,"data":"  \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":1291.414772617,"data":"  \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":1291.414776131,"data":"  \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":1291.414780056,"data":"  \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":1291.414783652,"data":"  \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":1291.414787079,"data":"  \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":1291.414790469,"data":" }\n"}
+,{"stream_name":"stdout","time":1291.41479359,"data":"}\n"}
+,{"stream_name":"stdout","time":1291.414796714,"data":"data/kv_retrieval/kv_retrieval_cases.jsonl.gz                         0.24 MB\n"}
+,{"stream_name":"stdout","time":1291.414800142,"data":"data/local_source_revisions.json                                      0.00 MB\n"}
+,{"stream_name":"stdout","time":1291.414803314,"data":"data/mqar/mqar_development.jsonl.gz                                   0.76 MB\n"}
+,{"stream_name":"stdout","time":1291.414806455,"data":"data/mqar/mqar_test.jsonl.gz                                          3.01 MB\n"}
+,{"stream_name":"stdout","time":1291.414814937,"data":"data/prefix_banks/prefix_banks_locked.jsonl.gz                        0.14 MB\n"}
+,{"stream_name":"stdout","time":1291.414817422,"data":"data/public_locked/c4_calibration_locked.jsonl.gz                     0.12 MB\n"}
+,{"stream_name":"stdout","time":1291.414827767,"data":"data/public_locked/c4_development_locked.jsonl.gz                     0.03 MB\n"}
+,{"stream_name":"stdout","time":1291.414830104,"data":"data/public_locked/c4_validation_windows_locked.jsonl.gz              0.09 MB\n"}
+,{"stream_name":"stdout","time":1291.414832409,"data":"data/public_locked/gsm8k_test_locked.jsonl.gz                         0.01 MB\n"}
+,{"stream_name":"stdout","time":1291.414834659,"data":"data/public_locked/gsm8k_train_locked.jsonl.gz                        0.11 MB\n"}
+,{"stream_name":"stdout","time":1291.414836882,"data":"data/public_locked/hellaswag_val_locked.jsonl.gz                      0.72 MB\n"}
+,{"stream_name":"stdout","time":1291.41483919,"data":"data/public_locked/wikitext2_test_windows_locked.jsonl.gz             0.09 MB\n"}
+,{"stream_name":"stdout","time":1291.414841438,"data":"data/public_manifests/c4_candidate_rows.jsonl                         0.36 MB\n"}
+,{"stream_name":"stdout","time":1291.414848672,"data":"data/public_manifests/gsm8k_test_ids.jsonl                            0.00 MB\n"}
+,{"stream_name":"stdout","time":1291.414851046,"data":"data/public_manifests/gsm8k_train_ids.jsonl                           0.02 MB\n"}
+,{"stream_name":"stdout","time":1291.414853349,"data":"data/public_manifests/hellaswag_val_ids.jsonl                         0.07 MB\n"}
+,{"stream_name":"stdout","time":1291.414872894,"data":"data/public_manifests/public_corpus_materialization_spec.json         0.00 MB\n"}
+,{"stream_name":"stdout","time":1291.414877205,"data":"data/short_form/short_test.jsonl                                      0.01 MB\n"}
+,{"stream_name":"stdout","time":1291.414881015,"data":"data/short_form/short_train.jsonl                                     0.05 MB\n"}
+,{"stream_name":"stdout","time":1291.414884485,"data":"SHA-256 of 19 data files -\u003e /kaggle/working/data_files_sha256.json\n"}
+,{"stream_name":"stderr","time":1297.60497166,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1297.604999709,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1297.76132162,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1297.761346304,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1298.545054577,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1298.651065091,"data":"[NbConvertApp] Writing 258907 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1301.238099039,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1301.805876412,"data":"[NbConvertApp] Writing 504440 bytes to __results__.html\n"}
+]

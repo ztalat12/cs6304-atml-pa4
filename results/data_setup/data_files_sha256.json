@@ -1,0 +1,34 @@
+{
+ "repository_commit": "6a0a9ec9da7ef3d313ee3036cfec493886723644",
+ "reused_from_earlier_output": [
+  "data/local_source_revisions.json",
+  "data/public_locked/c4_calibration_locked.jsonl.gz",
+  "data/public_locked/c4_development_locked.jsonl.gz",
+  "data/public_locked/c4_validation_windows_locked.jsonl.gz",
+  "data/public_locked/gsm8k_test_locked.jsonl.gz",
+  "data/public_locked/gsm8k_train_locked.jsonl.gz",
+  "data/public_locked/hellaswag_val_locked.jsonl.gz",
+  "data/public_locked/wikitext2_test_windows_locked.jsonl.gz"
+ ],
+ "sha256": {
+  "data/kv_retrieval/kv_retrieval_cases.jsonl.gz": "6e2c12dae84805ed54666ff647a06e51d9412adde65729635ce07a0caa64fc13",
+  "data/local_source_revisions.json": "edafd4b5508098d8366908538573ee42caaa3f7e7225c5e659bad0d031127b4c",
+  "data/mqar/mqar_development.jsonl.gz": "b960a5c503956afdb77edb43c9c89003ca5cbed07cca3ca65fbc71d50be5d9fd",
+  "data/mqar/mqar_test.jsonl.gz": "84925dc5f2b7a7e0b042fc354e5ec34435002b829a90b35813accd005ad4b549",
+  "data/prefix_banks/prefix_banks_locked.jsonl.gz": "ad2e629e543f87c4c90e31f0c66ba43a974713bf69cdcdafdef2db311a1f0eaa",
+  "data/public_locked/c4_calibration_locked.jsonl.gz": "753e5bd7cae0b587c8e8f3295da02c196f088a657998bea17f5b17443c51ba44",
+  "data/public_locked/c4_development_locked.jsonl.gz": "3e6848c6ed62dc1d1383d0c0961a1bfebb1e89250f3cdae7caa57f3c039493a9",
+  "data/public_locked/c4_validation_windows_locked.jsonl.gz": "cfe4e8fc0c7dea34cdb11ab099cbcd7928b8ae90a75d9f7813fff8854c0f460a",
+  "data/public_locked/gsm8k_test_locked.jsonl.gz": "48a07b0f29d7f99ff985cadd2b0b9b76c6659b8c8507acdf6d9097922c91f986",
+  "data/public_locked/gsm8k_train_locked.jsonl.gz": "43d1ade12c841ace4683ff25bc0d647177ff0b655845d53bb81d548e08cbcb96",
+  "data/public_locked/hellaswag_val_locked.jsonl.gz": "15001684ca1ebd3b91ae1e07fc302060e1c048af9f610277275cef3c7729a8ae",
+  "data/public_locked/wikitext2_test_windows_locked.jsonl.gz": "ba792ebf1e35a21c2bafc214fef18325d75e23484d9d8addc9001a048c2127fb",
+  "data/public_manifests/c4_candidate_rows.jsonl": "a10d5afcfb8346b8f7d7701ec5fe2dec1c8d087366d57ebc5de86984e21d2faf",
+  "data/public_manifests/gsm8k_test_ids.jsonl": "b0ad559360962ffe9445161d9e01d3f1f2ab75aa54cba1ad2d91346366b6dd55",
+  "data/public_manifests/gsm8k_train_ids.jsonl": "81d9f027fe14382d34dc2fc6a2f3cd19ba97d2a59dfec0a9f4fd1c56b4e8416d",
+  "data/public_manifests/hellaswag_val_ids.jsonl": "48ff44d67be4a93f19abf77aa4dbad071edcfa3a2254794e5782aa8cc94eca4f",
+  "data/public_manifests/public_corpus_materialization_spec.json": "3d52826b55b704a6c249e1356961a20a1ae0f4205fea4b47b827a39f4182d42a",
+  "data/short_form/short_test.jsonl": "2563b25d65f43b92a179a22dd2fd4621dfe209758927a6ee29022798ec4e6b5d",
+  "data/short_form/short_train.jsonl": "50eb7a8240bb1e8bd17eef6e4758d4309a0369d330608ef419df14cd8eda67e5"
+ }
+}
