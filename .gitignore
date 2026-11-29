@@ -1,3 +1,18 @@
 __pycache__/
 .ipynb_checkpoints/
+
+# Raw course data and any downloaded datasets: never commit (the manual asks not to).
+# Only data/local_source_revisions.json (copied to results/data_setup/) and the
+# per-task ID files (e.g. results/task1/manifests/data_used.json) are kept.
+atml-pa4-datasets/
+**/public_locked/
+**/prefix_banks/
+**/hf_cache/
+**/.cache/
+
+# Model weights. The small MQAR checkpoints (results/task2ab/runs/*.pt) and
+# results/task1/awq_search.pt are intentionally NOT ignored.
 *.safetensors
+*.bin
+*.gguf
+*.ckpt
