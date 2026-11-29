@@ -1,0 +1,22 @@
+{
+ "scales_for_2bit": {
+  "mean_token_KL": 1.644883923290763e-05,
+  "top1_agreement": 0.99560546875,
+  "max_abs_logit_diff": 0.228515625
+ },
+ "scales_for_3bit": {
+  "mean_token_KL": 1.6863079508766532e-05,
+  "top1_agreement": 0.99560546875,
+  "max_abs_logit_diff": 0.2578125
+ },
+ "scales_for_4bit": {
+  "mean_token_KL": 1.6681078705005348e-05,
+  "top1_agreement": 0.99609375,
+  "max_abs_logit_diff": 0.2001953125
+ },
+ "scales_for_8bit": {
+  "mean_token_KL": 1.6654303180985153e-05,
+  "top1_agreement": 0.9951171875,
+  "max_abs_logit_diff": 0.1953125
+ }
+}
