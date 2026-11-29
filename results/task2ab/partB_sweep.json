@@ -1,0 +1,146 @@
+[
+ {
+  "T": 256,
+  "op": "dense (SDPA causal)",
+  "mean_ms": 0.1364115998512716,
+  "std_ms": 0.007164018230354272,
+  "reps": 5,
+  "alloc_MB": 4329.1875,
+  "reserved_MB": 6358.0
+ },
+ {
+  "T": 256,
+  "op": "window (SDPA + dense bool mask)",
+  "mean_ms": 0.4375045997221605,
+  "std_ms": 0.1029056317223595,
+  "reps": 5,
+  "alloc_MB": 4329.5,
+  "reserved_MB": 6354.0
+ },
+ {
+  "T": 256,
+  "op": "dilated (SDPA + dense bool mask)",
+  "mean_ms": 0.5319701998814708,
+  "std_ms": 0.03870651404945646,
+  "reps": 5,
+  "alloc_MB": 4330.4375,
+  "reserved_MB": 6356.0
+ },
+ {
+  "T": 256,
+  "op": "linear (chunked state)",
+  "mean_ms": 1.8417082001178642,
+  "std_ms": 0.12422968329075681,
+  "reps": 5,
+  "alloc_MB": 4333.08984375,
+  "reserved_MB": 6358.0
+ },
+ {
+  "T": 1024,
+  "op": "dense (SDPA causal)",
+  "mean_ms": 1.035218400102167,
+  "std_ms": 0.018599911206565293,
+  "reps": 5,
+  "alloc_MB": 4341.1875,
+  "reserved_MB": 6354.0
+ },
+ {
+  "T": 1024,
+  "op": "window (SDPA + dense bool mask)",
+  "mean_ms": 2.148848199976783,
+  "std_ms": 0.022471838565394444,
+  "reps": 5,
+  "alloc_MB": 4346.1875,
+  "reserved_MB": 6354.0
+ },
+ {
+  "T": 1024,
+  "op": "dilated (SDPA + dense bool mask)",
+  "mean_ms": 2.507939400129544,
+  "std_ms": 0.009977467705207263,
+  "reps": 5,
+  "alloc_MB": 4361.1875,
+  "reserved_MB": 6354.0
+ },
+ {
+  "T": 1024,
+  "op": "linear (chunked state)",
+  "mean_ms": 6.200564600112557,
+  "std_ms": 0.3319215786796242,
+  "reps": 5,
+  "alloc_MB": 4354.08984375,
+  "reserved_MB": 6356.0
+ },
+ {
+  "T": 4096,
+  "op": "dense (SDPA causal)",
+  "mean_ms": 32.08032459988317,
+  "std_ms": 3.839076976948385,
+  "reps": 5,
+  "alloc_MB": 4389.1875,
+  "reserved_MB": 6352.0
+ },
+ {
+  "T": 4096,
+  "op": "window (SDPA + dense bool mask)",
+  "mean_ms": 42.26998439989984,
+  "std_ms": 0.5854242374666855,
+  "reps": 5,
+  "alloc_MB": 4469.1875,
+  "reserved_MB": 6352.0
+ },
+ {
+  "T": 4096,
+  "op": "dilated (SDPA + dense bool mask)",
+  "mean_ms": 48.57613759995729,
+  "std_ms": 0.7695639867058046,
+  "reps": 5,
+  "alloc_MB": 4709.1875,
+  "reserved_MB": 6352.0
+ },
+ {
+  "T": 4096,
+  "op": "linear (chunked state)",
+  "mean_ms": 23.955281599774025,
+  "std_ms": 0.8595751568651387,
+  "reps": 5,
+  "alloc_MB": 4438.08984375,
+  "reserved_MB": 6368.0
+ },
+ {
+  "T": 8192,
+  "op": "dense (SDPA causal)",
+  "mean_ms": 74.02962019987172,
+  "std_ms": 1.2778467610562907,
+  "reps": 5,
+  "alloc_MB": 4453.1875,
+  "reserved_MB": 6352.0
+ },
+ {
+  "T": 8192,
+  "op": "window (SDPA + dense bool mask)",
+  "mean_ms": 171.34953719960322,
+  "std_ms": 0.2925829474546865,
+  "reps": 5,
+  "alloc_MB": 4773.1875,
+  "reserved_MB": 6352.0
+ },
+ {
+  "T": 8192,
+  "op": "dilated (SDPA + dense bool mask)",
+  "mean_ms": 195.04134100006922,
+  "std_ms": 0.32086915689471557,
+  "reps": 5,
+  "alloc_MB": 5733.1875,
+  "reserved_MB": 7376.0
+ },
+ {
+  "T": 8192,
+  "op": "linear (chunked state)",
+  "mean_ms": 47.62037379987305,
+  "std_ms": 1.3663427338299805,
+  "reps": 5,
+  "alloc_MB": 4550.08984375,
+  "reserved_MB": 6384.0
+ }
+]

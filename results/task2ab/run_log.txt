@@ -1,0 +1,590 @@
+course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets
+locked upstream revisions: {
+ "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+ "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+ "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+ "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+ "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+ "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+}
+{'torch': '2.11.0+cu130', 'cuda': '13.0', 'python': '3.13.16', 'gpu': 'Tesla T4', 'seed': 6304}
+[PASS] A1 causality (dense): outputs at positions <= 100 unchanged when the future is perturbed
+        intended: max diff < 1e-5
+        actual:   0.00e+00
+[PASS] A1 causality (tiled): outputs at positions <= 100 unchanged when the future is perturbed
+        intended: max diff < 1e-5
+        actual:   0.00e+00
+[PASS] A1 causality (sdpa): outputs at positions <= 100 unchanged when the future is perturbed
+        intended: max diff < 1e-5
+        actual:   0.00e+00
+[PASS] A1 edge: a fully-blocked row returns zeros, not NaN
+        intended: row 10 == 0 and all finite
+        actual:   row10 max |.| = 0.0e+00, finite = True
+Extreme-score cases (queries multiplied by 1e2 / 1e4; reference = dense FP64):
+         scale100_float32_dense: {'max_abs': 8.955331732588001e-05, 'rel_fro': 2.8789736068856675e-06, 'finite': True}
+         scale100_float32_tiled: {'max_abs': 8.953841616468616e-05, 'rel_fro': 2.8786948828982635e-06, 'finite': True}
+          scale100_float32_sdpa: {'max_abs': 8.825691630201526e-05, 'rel_fro': 2.964632190818222e-06, 'finite': True}
+         scale100_float16_dense: {'max_abs': 0.19461420066805252, 'rel_fro': 0.005042997952929614, 'finite': True}
+         scale100_float16_tiled: {'max_abs': 0.09633010152999022, 'rel_fro': 0.0029766412353713317, 'finite': True}
+          scale100_float16_sdpa: {'max_abs': 0.09633010152999022, 'rel_fro': 0.002975826348108394, 'finite': True}
+       scale10000_float32_dense: {'max_abs': 0.006176276955781601, 'rel_fro': 6.14401670251344e-05, 'finite': True}
+       scale10000_float32_tiled: {'max_abs': 0.006176276955781601, 'rel_fro': 6.144029704813055e-05, 'finite': True}
+        scale10000_float32_sdpa: {'max_abs': 0.006334229264436386, 'rel_fro': 6.22661422704248e-05, 'finite': True}
+       scale10000_float16_dense: {'max_abs': nan, 'rel_fro': nan, 'finite': False}
+       scale10000_float16_tiled: {'max_abs': 1.167825146470247, 'rel_fro': 0.011941954822395988, 'finite': True}
+        scale10000_float16_sdpa: {'max_abs': 1.1668943603374344, 'rel_fro': 0.011934904875091, 'finite': True}
+[PASS] A2 tiled == dense FP32 reference for tiles [32, 64, 128, 256] (float16)
+        intended: max err < 0.005
+        actual:   ['9.5e-04', '9.5e-04', '9.5e-04', '9.5e-04']
+[PASS] A2 tiled == dense FP32 reference for tiles [32, 64, 128, 256] (float32)
+        intended: max err < 0.0001
+        actual:   ['5.4e-07', '4.8e-07', '6.6e-07', '7.2e-07']
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:99: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  return dict(max_abs=float(d.abs().max()), rel_fro=float(d.norm() / ref.norm().clamp(min=1e-30)),
+
+/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/tmp/ipykernel_24/481702086.py:99: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  return dict(max_abs=float(d.abs().max()), rel_fro=float(d.norm() / ref.norm().clamp(min=1e-30)),
+   L=  256  float16  dense: fwd     0.55 ms (peak      26 MB) | fwd+bwd     1.79 ms (peak      30 MB) | out err 2.0e-03 
+   L=  256  float16  tiled: fwd     1.90 ms (peak      25 MB) | fwd+bwd     6.35 ms (peak      31 MB) | out err 2.0e-03 
+   L=  256  float16   sdpa: fwd     0.09 ms (peak      23 MB) | fwd+bwd     0.61 ms (peak      25 MB) | out err 2.0e-03 
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+
+/tmp/ipykernel_24/481702086.py:53: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+   L=  256  float32  dense: fwd     0.55 ms (peak      31 MB) | fwd+bwd     2.00 ms (peak      40 MB) | out err 0.0e+00 
+   L=  256  float32  tiled: fwd     1.72 ms (peak      28 MB) | fwd+bwd     5.65 ms (peak      32 MB) | out err 5.4e-07 
+   L=  256  float32   sdpa: fwd     0.18 ms (peak      25 MB) | fwd+bwd     0.70 ms (peak      28 MB) | out err 6.6e-07 
+   L=  512  float16  dense: fwd     0.67 ms (peak      39 MB) | fwd+bwd     2.28 ms (peak      56 MB) | out err 2.1e-03 
+   L=  512  float16  tiled: fwd     4.91 ms (peak      30 MB) | fwd+bwd    16.43 ms (peak      48 MB) | out err 1.7e-03 
+   L=  512  float16   sdpa: fwd     0.16 ms (peak      27 MB) | fwd+bwd     0.64 ms (peak      31 MB) | out err 1.7e-03 
+   L=  512  float32  dense: fwd     1.08 ms (peak      55 MB) | fwd+bwd     3.56 ms (peak      89 MB) | out err 0.0e+00 
+   L=  512  float32  tiled: fwd     4.21 ms (peak      34 MB) | fwd+bwd    14.99 ms (peak      49 MB) | out err 6.6e-07 
+   L=  512  float32   sdpa: fwd     0.44 ms (peak      32 MB) | fwd+bwd     1.66 ms (peak      38 MB) | out err 7.7e-07 
+   L= 1024  float16  dense: fwd     1.92 ms (peak      84 MB) | fwd+bwd     6.84 ms (peak     150 MB) | out err 2.0e-03 
+   L= 1024  float16  tiled: fwd    15.64 ms (peak      38 MB) | fwd+bwd    55.38 ms (peak     105 MB) | out err 1.4e-03 
+   L= 1024  float16   sdpa: fwd     0.22 ms (peak      36 MB) | fwd+bwd     0.96 ms (peak      42 MB) | out err 1.4e-03 
+   L= 1024  float32  dense: fwd     3.28 ms (peak     140 MB) | fwd+bwd    10.16 ms (peak     272 MB) | out err 0.0e+00 
+   L= 1024  float32  tiled: fwd    13.05 ms (peak      48 MB) | fwd+bwd    50.49 ms (peak     100 MB) | out err 5.7e-07 
+   L= 1024  float32   sdpa: fwd     0.83 ms (peak      45 MB) | fwd+bwd     3.62 ms (peak      55 MB) | out err 5.7e-07 
+   L= 2048  float16  dense: fwd     6.83 ms (peak     247 MB) | fwd+bwd    20.59 ms (peak     507 MB) | out err 1.7e-03 
+   L= 2048  float16  tiled: fwd    51.30 ms (peak      56 MB) | fwd+bwd   208.59 ms (peak     306 MB) | out err 1.6e-03 
+   L= 2048  float16   sdpa: fwd     0.75 ms (peak      53 MB) | fwd+bwd     3.15 ms (peak      65 MB) | out err 1.6e-03 
+   L= 2048  float32  dense: fwd    10.89 ms (peak     455 MB) | fwd+bwd    34.63 ms (peak     975 MB) | out err 0.0e+00 
+   L= 2048  float32  tiled: fwd    44.79 ms (peak      76 MB) | fwd+bwd   184.76 ms (peak     263 MB) | out err 7.2e-07 
+   L= 2048  float32   sdpa: fwd     2.03 ms (peak      71 MB) | fwd+bwd     8.85 ms (peak      91 MB) | out err 7.7e-07 
+   L= 4096  float16  dense: fwd    21.14 ms (peak     867 MB) | fwd+bwd    78.88 ms (peak    1899 MB) | out err 3.1e-03 
+   L= 4096  float16  tiled: fwd   192.20 ms (peak      92 MB) | fwd+bwd   780.33 ms (peak    1047 MB) | out err 1.4e-03 
+   L= 4096  float16   sdpa: fwd     1.79 ms (peak      87 MB) | fwd+bwd     8.54 ms (peak     111 MB) | out err 1.4e-03 
+   L= 4096  float32  dense: fwd    40.10 ms (peak    1667 MB) | fwd+bwd   136.25 ms (peak    3731 MB) | out err 0.0e+00 
+   L= 4096  float32  tiled: fwd   162.52 ms (peak     132 MB) | fwd+bwd   709.79 ms (peak     831 MB) | out err 7.7e-07 
+   L= 4096  float32   sdpa: fwd     6.01 ms (peak     123 MB) | fwd+bwd    26.66 ms (peak     163 MB) | out err 7.9e-07 
+   L=8192 float16: dense FP32 reference does not fit (OOM) — errors not computed
+   L= 8192  float16  dense: fwd    85.93 ms (peak    7460 MB) | fwd+bwd      nan ms (peak       0 MB) | out err nan OOM
+   L= 8192  float16  tiled: fwd   723.95 ms (peak    4341 MB) | fwd+bwd  3033.25 ms (peak    8060 MB) | out err nan 
+   L= 8192  float16   sdpa: fwd     5.10 ms (peak    4331 MB) | fwd+bwd    26.32 ms (peak    4380 MB) | out err nan 
+   L=8192 float32: dense FP32 reference does not fit (OOM) — errors not computed
+   L= 8192  float32  dense: fwd      nan ms (peak       0 MB) | fwd+bwd      nan ms (peak       0 MB) | out err nan OOM
+   L= 8192  float32  tiled: fwd   620.04 ms (peak    4421 MB) | fwd+bwd  2770.16 ms (peak    7117 MB) | out err nan 
+   L= 8192  float32   sdpa: fwd    26.60 ms (peak    4403 MB) | fwd+bwd   108.54 ms (peak    4484 MB) | out err nan 
+SDPA backend actually dispatched (from profiler operator names):
+    256_float16: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+    256_float32: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+    512_float16: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+    512_float32: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   1024_float16: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   1024_float32: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   2048_float16: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   2048_float32: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   4096_float16: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   4096_float32: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   8192_float16: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+   8192_float32: efficient (mem-efficient)   forced -> {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}
+[PASS] every frozen test/dev record passes the supplied generator's invariant checks
+        intended: 0
+        actual:   0
+[PASS] frozen test = 9,216 records (1,024 per K x regime)
+        intended: 9216
+        actual:   9216
+[PASS] frozen development = 2,304 records (256 per K x regime)
+        intended: 2304
+        actual:   2304
+[PASS] frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)
+        intended: 0
+        actual:   0
+[PASS] every (K, regime) cell: 1,024 test and 256 dev sequences
+        intended: True
+        actual:   True
+   far  K=4: distances 128..250, distinct 123, share not divisible by 4 = 0.75
+   near K=4: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+   far  K=8: distances 128..250, distinct 123, share not divisible by 4 = 0.75
+   near K=8: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+   far  K=16: distances 128..250, distinct 123, share not divisible by 4 = 0.74
+   near K=16: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)
+example test-mixed-K4-00000 : first 12 tokens [80, 143, 78, 155, 95, 141, 118, 165, 7, 32, 19, 39] | query positions [145, 209, 223, 246] | source positions [6, 4, 0, 2] | distances [139, 205, 223, 244] | answer value IDs [165, 141, 143, 155]
+chance: label space 1/64 = 0.0156; random choice among the K values present: 1/4=0.25, 1/8=0.125, 1/16=0.0625
+[PASS] chunked causal linear attention == masked quadratic reference
+        intended: max diff < 1e-4
+        actual:   2.4e-07
+trainable parameters (identical: only the attention operator differs): {'dense': 437824, 'window': 437824, 'dilated': 437824, 'linear': 437824}
+13 configurations x 3 seeds = 39 runs
+   dense_K4_mixed_s6304 step  500: train loss 1.909 | dev acc 0.254
+   dense_K4_mixed_s6304 step 1000: train loss 0.025 | dev acc 0.993
+   dense_K4_mixed_s6304 step 1500: train loss 0.002 | dev acc 1.000
+   dense_K4_mixed_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K4_mixed_s6304 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K4_mixed_s6304 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K4_mixed_s6304: test acc on its own setting 1.000 | 15.2 ms/update
+   dense_K4_mixed_s6305 step  500: train loss 1.889 | dev acc 0.253
+   dense_K4_mixed_s6305 step 1000: train loss 0.024 | dev acc 0.995
+   dense_K4_mixed_s6305 step 1500: train loss 0.004 | dev acc 1.000
+   dense_K4_mixed_s6305 step 2000: train loss 0.002 | dev acc 1.000
+   dense_K4_mixed_s6305 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K4_mixed_s6305 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K4_mixed_s6305: test acc on its own setting 1.000 | 15.2 ms/update
+   dense_K4_mixed_s6306 step  500: train loss 1.951 | dev acc 0.250
+   dense_K4_mixed_s6306 step 1000: train loss 0.007 | dev acc 0.999
+   dense_K4_mixed_s6306 step 1500: train loss 0.002 | dev acc 1.000
+   dense_K4_mixed_s6306 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K4_mixed_s6306 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K4_mixed_s6306 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K4_mixed_s6306: test acc on its own setting 1.000 | 15.2 ms/update
+   dense_K8_mixed_s6304 step  500: train loss 2.969 | dev acc 0.133
+   dense_K8_mixed_s6304 step 1000: train loss 0.533 | dev acc 0.834
+   dense_K8_mixed_s6304 step 1500: train loss 0.002 | dev acc 1.000
+   dense_K8_mixed_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K8_mixed_s6304 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K8_mixed_s6304 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K8_mixed_s6304: test acc on its own setting 1.000 | 18.3 ms/update
+   dense_K8_mixed_s6305 step  500: train loss 3.024 | dev acc 0.125
+   dense_K8_mixed_s6305 step 1000: train loss 2.472 | dev acc 0.141
+   dense_K8_mixed_s6305 step 1500: train loss 0.004 | dev acc 1.000
+   dense_K8_mixed_s6305 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K8_mixed_s6305 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K8_mixed_s6305 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K8_mixed_s6305: test acc on its own setting 1.000 | 18.3 ms/update
+   dense_K8_mixed_s6306 step  500: train loss 2.883 | dev acc 0.128
+   dense_K8_mixed_s6306 step 1000: train loss 0.415 | dev acc 0.924
+   dense_K8_mixed_s6306 step 1500: train loss 0.004 | dev acc 1.000
+   dense_K8_mixed_s6306 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K8_mixed_s6306 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K8_mixed_s6306 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K8_mixed_s6306: test acc on its own setting 1.000 | 18.3 ms/update
+   dense_K16_mixed_s6304 step  500: train loss 3.880 | dev acc 0.061
+   dense_K16_mixed_s6304 step 1000: train loss 3.564 | dev acc 0.063
+   dense_K16_mixed_s6304 step 1500: train loss 3.076 | dev acc 0.191
+   dense_K16_mixed_s6304 step 2000: train loss 0.004 | dev acc 1.000
+   dense_K16_mixed_s6304 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K16_mixed_s6304 step 4500: train loss 0.000 | dev acc 1.000
+       dense_K16_mixed_s6304: test acc on its own setting 1.000 | 26.8 ms/update
+   dense_K16_mixed_s6305 step  500: train loss 3.777 | dev acc 0.062
+   dense_K16_mixed_s6305 step 1000: train loss 3.461 | dev acc 0.064
+   dense_K16_mixed_s6305 step 1500: train loss 3.239 | dev acc 0.067
+   dense_K16_mixed_s6305 step 2000: train loss 0.005 | dev acc 0.999
+   dense_K16_mixed_s6305 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K16_mixed_s6305 step 4500: train loss 0.000 | dev acc 1.000
+       dense_K16_mixed_s6305: test acc on its own setting 1.000 | 26.7 ms/update
+   dense_K16_mixed_s6306 step  500: train loss 3.737 | dev acc 0.065
+   dense_K16_mixed_s6306 step 1000: train loss 3.369 | dev acc 0.067
+   dense_K16_mixed_s6306 step 1500: train loss 3.088 | dev acc 0.084
+   dense_K16_mixed_s6306 step 2000: train loss 0.003 | dev acc 1.000
+   dense_K16_mixed_s6306 step 3000: train loss 0.001 | dev acc 1.000
+   dense_K16_mixed_s6306 step 4500: train loss 0.000 | dev acc 1.000
+       dense_K16_mixed_s6306: test acc on its own setting 1.000 | 26.8 ms/update
+   dense_K16_near_s6304 step  500: train loss 3.557 | dev acc 0.081
+   dense_K16_near_s6304 step 1000: train loss 0.006 | dev acc 1.000
+   dense_K16_near_s6304 step 1500: train loss 0.002 | dev acc 1.000
+   dense_K16_near_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K16_near_s6304 step 3000: train loss 0.000 | dev acc 1.000
+   dense_K16_near_s6304 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K16_near_s6304: test acc on its own setting 1.000 | 15.3 ms/update
+   dense_K16_near_s6305 step  500: train loss 3.565 | dev acc 0.078
+   dense_K16_near_s6305 step 1000: train loss 0.012 | dev acc 1.000
+   dense_K16_near_s6305 step 1500: train loss 0.004 | dev acc 1.000
+   dense_K16_near_s6305 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K16_near_s6305 step 3000: train loss 0.000 | dev acc 1.000
+   dense_K16_near_s6305 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K16_near_s6305: test acc on its own setting 1.000 | 15.3 ms/update
+   dense_K16_near_s6306 step  500: train loss 3.429 | dev acc 0.080
+   dense_K16_near_s6306 step 1000: train loss 0.006 | dev acc 1.000
+   dense_K16_near_s6306 step 1500: train loss 0.002 | dev acc 0.999
+   dense_K16_near_s6306 step 2000: train loss 0.001 | dev acc 1.000
+   dense_K16_near_s6306 step 3000: train loss 0.000 | dev acc 1.000
+   dense_K16_near_s6306 step 4500: train loss 0.000 | dev acc 1.000
+        dense_K16_near_s6306: test acc on its own setting 1.000 | 15.3 ms/update
+   window_K4_near_s6304 step  500: train loss 1.678 | dev acc 0.293
+   window_K4_near_s6304 step 1000: train loss 0.007 | dev acc 0.999
+   window_K4_near_s6304 step 1500: train loss 0.002 | dev acc 1.000
+   window_K4_near_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   window_K4_near_s6304 step 3000: train loss 0.000 | dev acc 1.000
+   window_K4_near_s6304 step 4500: train loss 0.000 | dev acc 1.000
+        window_K4_near_s6304: test acc on its own setting 1.000 | 16.9 ms/update
+   window_K4_near_s6305 step  500: train loss 1.807 | dev acc 0.266
+   window_K4_near_s6305 step 1000: train loss 0.005 | dev acc 1.000
+   window_K4_near_s6305 step 1500: train loss 0.002 | dev acc 0.998
+   window_K4_near_s6305 step 2000: train loss 0.001 | dev acc 1.000
+   window_K4_near_s6305 step 3000: train loss 0.001 | dev acc 1.000
+   window_K4_near_s6305 step 4500: train loss 0.000 | dev acc 1.000
+        window_K4_near_s6305: test acc on its own setting 1.000 | 16.9 ms/update
+   window_K4_near_s6306 step  500: train loss 1.756 | dev acc 0.313
+   window_K4_near_s6306 step 1000: train loss 0.004 | dev acc 1.000
+   window_K4_near_s6306 step 1500: train loss 0.002 | dev acc 1.000
+   window_K4_near_s6306 step 2000: train loss 0.001 | dev acc 1.000
+   window_K4_near_s6306 step 3000: train loss 0.001 | dev acc 1.000
+   window_K4_near_s6306 step 4500: train loss 0.000 | dev acc 1.000
+        window_K4_near_s6306: test acc on its own setting 1.000 | 16.9 ms/update
+   window_K8_near_s6304 step  500: train loss 2.741 | dev acc 0.146
+   window_K8_near_s6304 step 1000: train loss 0.004 | dev acc 1.000
+   window_K8_near_s6304 step 1500: train loss 0.001 | dev acc 1.000
+   window_K8_near_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   window_K8_near_s6304 step 3000: train loss 0.000 | dev acc 1.000
+   window_K8_near_s6304 step 4500: train loss 0.000 | dev acc 1.000
+        window_K8_near_s6304: test acc on its own setting 1.000 | 17.1 ms/update
+   window_K8_near_s6305 step  500: train loss 2.701 | dev acc 0.144
+   window_K8_near_s6305 step 1000: train loss 0.004 | dev acc 1.000
+   window_K8_near_s6305 step 1500: train loss 0.003 | dev acc 1.000
+   window_K8_near_s6305 step 2000: train loss 0.001 | dev acc 1.000
+   window_K8_near_s6305 step 3000: train loss 0.001 | dev acc 1.000
+   window_K8_near_s6305 step 4500: train loss 0.000 | dev acc 1.000
+        window_K8_near_s6305: test acc on its own setting 1.000 | 17.1 ms/update
+   window_K8_near_s6306 step  500: train loss 2.679 | dev acc 0.147
+   window_K8_near_s6306 step 1000: train loss 0.004 | dev acc 1.000
+   window_K8_near_s6306 step 1500: train loss 0.002 | dev acc 1.000
+   window_K8_near_s6306 step 2000: train loss 0.001 | dev acc 1.000
+   window_K8_near_s6306 step 3000: train loss 0.000 | dev acc 1.000
+   window_K8_near_s6306 step 4500: train loss 0.000 | dev acc 1.000
+        window_K8_near_s6306: test acc on its own setting 1.000 | 17.1 ms/update
+   window_K16_near_s6304 step  500: train loss 3.398 | dev acc 0.086
+   window_K16_near_s6304 step 1000: train loss 0.004 | dev acc 1.000
+   window_K16_near_s6304 step 1500: train loss 0.001 | dev acc 0.999
+   window_K16_near_s6304 step 2000: train loss 0.001 | dev acc 1.000
+   window_K16_near_s6304 step 3000: train loss 0.000 | dev acc 1.000
+   window_K16_near_s6304 step 4500: train loss 0.000 | dev acc 1.000
+       window_K16_near_s6304: test acc on its own setting 1.000 | 17.4 ms/update
+   window_K16_near_s6305 step  500: train loss 3.387 | dev acc 0.091
+   window_K16_near_s6305 step 1000: train loss 0.005 | dev acc 0.999
+   window_K16_near_s6305 step 1500: train loss 0.001 | dev acc 1.000
+   window_K16_near_s6305 step 2000: train loss 0.001 | dev acc 1.000
+   window_K16_near_s6305 step 3000: train loss 0.019 | dev acc 1.000
+   window_K16_near_s6305 step 4500: train loss 0.000 | dev acc 1.000
+       window_K16_near_s6305: test acc on its own setting 1.000 | 17.4 ms/update
+   window_K16_near_s6306 step  500: train loss 3.309 | dev acc 0.088
+   window_K16_near_s6306 step 1000: train loss 0.003 | dev acc 1.000
+   window_K16_near_s6306 step 1500: train loss 0.001 | dev acc 1.000
+   window_K16_near_s6306 step 2000: train loss 0.001 | dev acc 0.999
+   window_K16_near_s6306 step 3000: train loss 0.000 | dev acc 1.000
+   window_K16_near_s6306 step 4500: train loss 0.000 | dev acc 1.000
+       window_K16_near_s6306: test acc on its own setting 1.000 | 17.4 ms/update
+   window_K16_mixed_s6304 step  500: train loss 4.166 | dev acc 0.016
+   window_K16_mixed_s6304 step 1000: train loss 4.158 | dev acc 0.028
+   window_K16_mixed_s6304 step 1500: train loss 4.049 | dev acc 0.047
+   window_K16_mixed_s6304 step 2000: train loss 3.983 | dev acc 0.041
+   window_K16_mixed_s6304 step 3000: train loss 3.916 | dev acc 0.044
+   window_K16_mixed_s6304 step 4500: train loss 3.906 | dev acc 0.038
+      window_K16_mixed_s6304: test acc on its own setting 0.043 | 27.3 ms/update
+   window_K16_mixed_s6305 step  500: train loss 4.160 | dev acc 0.014
+   window_K16_mixed_s6305 step 1000: train loss 4.137 | dev acc 0.033
+   window_K16_mixed_s6305 step 1500: train loss 3.999 | dev acc 0.035
+   window_K16_mixed_s6305 step 2000: train loss 3.965 | dev acc 0.042
+   window_K16_mixed_s6305 step 3000: train loss 3.887 | dev acc 0.040
+   window_K16_mixed_s6305 step 4500: train loss 3.884 | dev acc 0.041
+      window_K16_mixed_s6305: test acc on its own setting 0.044 | 27.3 ms/update
+   window_K16_mixed_s6306 step  500: train loss 4.170 | dev acc 0.018
+   window_K16_mixed_s6306 step 1000: train loss 4.130 | dev acc 0.037
+   window_K16_mixed_s6306 step 1500: train loss 4.038 | dev acc 0.042
+   window_K16_mixed_s6306 step 2000: train loss 3.942 | dev acc 0.037
+   window_K16_mixed_s6306 step 3000: train loss 3.902 | dev acc 0.039
+   window_K16_mixed_s6306 step 4500: train loss 3.888 | dev acc 0.037
+      window_K16_mixed_s6306: test acc on its own setting 0.043 | 27.3 ms/update
+   linear_K4_mixed_s6304 step  500: train loss 2.744 | dev acc 0.239
+   linear_K4_mixed_s6304 step 1000: train loss 1.635 | dev acc 0.228
+   linear_K4_mixed_s6304 step 1500: train loss 1.560 | dev acc 0.250
+   linear_K4_mixed_s6304 step 2000: train loss 1.480 | dev acc 0.288
+   linear_K4_mixed_s6304 step 3000: train loss 0.018 | dev acc 0.991
+   linear_K4_mixed_s6304 step 4500: train loss 0.009 | dev acc 0.995
+       linear_K4_mixed_s6304: test acc on its own setting 0.997 | 23.1 ms/update
+   linear_K4_mixed_s6305 step  500: train loss 2.159 | dev acc 0.259
+   linear_K4_mixed_s6305 step 1000: train loss 1.568 | dev acc 0.242
+   linear_K4_mixed_s6305 step 1500: train loss 1.539 | dev acc 0.248
+   linear_K4_mixed_s6305 step 2000: train loss 1.482 | dev acc 0.272
+   linear_K4_mixed_s6305 step 3000: train loss 0.045 | dev acc 0.973
+   linear_K4_mixed_s6305 step 4500: train loss 0.004 | dev acc 0.993
+       linear_K4_mixed_s6305: test acc on its own setting 0.992 | 23.1 ms/update
+   linear_K4_mixed_s6306 step  500: train loss 2.235 | dev acc 0.250
+   linear_K4_mixed_s6306 step 1000: train loss 1.583 | dev acc 0.254
+   linear_K4_mixed_s6306 step 1500: train loss 1.409 | dev acc 0.319
+   linear_K4_mixed_s6306 step 2000: train loss 0.162 | dev acc 0.935
+   linear_K4_mixed_s6306 step 3000: train loss 0.034 | dev acc 0.988
+   linear_K4_mixed_s6306 step 4500: train loss 0.003 | dev acc 0.990
+       linear_K4_mixed_s6306: test acc on its own setting 0.994 | 23.3 ms/update
+   linear_K8_mixed_s6304 step  500: train loss 4.177 | dev acc 0.020
+   linear_K8_mixed_s6304 step 1000: train loss 2.500 | dev acc 0.118
+   linear_K8_mixed_s6304 step 1500: train loss 2.272 | dev acc 0.120
+   linear_K8_mixed_s6304 step 2000: train loss 2.193 | dev acc 0.118
+   linear_K8_mixed_s6304 step 3000: train loss 0.027 | dev acc 0.989
+   linear_K8_mixed_s6304 step 4500: train loss 0.010 | dev acc 0.998
+       linear_K8_mixed_s6304: test acc on its own setting 0.999 | 26.8 ms/update
+   linear_K8_mixed_s6305 step  500: train loss 4.153 | dev acc 0.011
+   linear_K8_mixed_s6305 step 1000: train loss 2.451 | dev acc 0.128
+   linear_K8_mixed_s6305 step 1500: train loss 2.249 | dev acc 0.124
+   linear_K8_mixed_s6305 step 2000: train loss 2.151 | dev acc 0.122
+   linear_K8_mixed_s6305 step 3000: train loss 0.224 | dev acc 0.929
+   linear_K8_mixed_s6305 step 4500: train loss 0.054 | dev acc 0.992
+       linear_K8_mixed_s6305: test acc on its own setting 0.989 | 26.8 ms/update
+   linear_K8_mixed_s6306 step  500: train loss 4.150 | dev acc 0.022
+   linear_K8_mixed_s6306 step 1000: train loss 2.472 | dev acc 0.127
+   linear_K8_mixed_s6306 step 1500: train loss 2.235 | dev acc 0.127
+   linear_K8_mixed_s6306 step 2000: train loss 2.173 | dev acc 0.135
+   linear_K8_mixed_s6306 step 3000: train loss 0.054 | dev acc 0.979
+   linear_K8_mixed_s6306 step 4500: train loss 0.028 | dev acc 0.990
+       linear_K8_mixed_s6306: test acc on its own setting 0.992 | 26.8 ms/update
+   linear_K16_mixed_s6304 step  500: train loss 4.166 | dev acc 0.015
+   linear_K16_mixed_s6304 step 1000: train loss 3.571 | dev acc 0.064
+   linear_K16_mixed_s6304 step 1500: train loss 3.120 | dev acc 0.066
+   linear_K16_mixed_s6304 step 2000: train loss 2.983 | dev acc 0.061
+   linear_K16_mixed_s6304 step 3000: train loss 2.834 | dev acc 0.069
+   linear_K16_mixed_s6304 step 4500: train loss 1.784 | dev acc 0.472
+      linear_K16_mixed_s6304: test acc on its own setting 0.468 | 31.3 ms/update
+   linear_K16_mixed_s6305 step  500: train loss 4.159 | dev acc 0.014
+   linear_K16_mixed_s6305 step 1000: train loss 3.433 | dev acc 0.061
+   linear_K16_mixed_s6305 step 1500: train loss 3.139 | dev acc 0.066
+   linear_K16_mixed_s6305 step 2000: train loss 2.987 | dev acc 0.061
+   linear_K16_mixed_s6305 step 3000: train loss 2.206 | dev acc 0.335
+   linear_K16_mixed_s6305 step 4500: train loss 0.015 | dev acc 0.994
+      linear_K16_mixed_s6305: test acc on its own setting 0.995 | 31.3 ms/update
+   linear_K16_mixed_s6306 step  500: train loss 4.170 | dev acc 0.018
+   linear_K16_mixed_s6306 step 1000: train loss 3.448 | dev acc 0.064
+   linear_K16_mixed_s6306 step 1500: train loss 3.165 | dev acc 0.060
+   linear_K16_mixed_s6306 step 2000: train loss 2.984 | dev acc 0.066
+   linear_K16_mixed_s6306 step 3000: train loss 2.839 | dev acc 0.068
+   linear_K16_mixed_s6306 step 4500: train loss 0.025 | dev acc 0.994
+      linear_K16_mixed_s6306: test acc on its own setting 0.993 | 31.5 ms/update
+   dilated_K4_mixed_s6304 step  500: train loss 3.366 | dev acc 0.216
+   dilated_K4_mixed_s6304 step 1000: train loss 2.204 | dev acc 0.251
+   dilated_K4_mixed_s6304 step 1500: train loss 1.803 | dev acc 0.242
+   dilated_K4_mixed_s6304 step 2000: train loss 1.695 | dev acc 0.254
+   dilated_K4_mixed_s6304 step 3000: train loss 1.663 | dev acc 0.284
+   dilated_K4_mixed_s6304 step 4500: train loss 1.433 | dev acc 0.312
+      dilated_K4_mixed_s6304: test acc on its own setting 0.321 | 17.6 ms/update
+   dilated_K4_mixed_s6305 step  500: train loss 2.949 | dev acc 0.228
+   dilated_K4_mixed_s6305 step 1000: train loss 1.999 | dev acc 0.259
+   dilated_K4_mixed_s6305 step 1500: train loss 1.884 | dev acc 0.271
+   dilated_K4_mixed_s6305 step 2000: train loss 1.697 | dev acc 0.269
+   dilated_K4_mixed_s6305 step 3000: train loss 1.575 | dev acc 0.279
+   dilated_K4_mixed_s6305 step 4500: train loss 1.506 | dev acc 0.280
+      dilated_K4_mixed_s6305: test acc on its own setting 0.308 | 17.6 ms/update
+   dilated_K4_mixed_s6306 step  500: train loss 3.127 | dev acc 0.248
+   dilated_K4_mixed_s6306 step 1000: train loss 2.014 | dev acc 0.257
+   dilated_K4_mixed_s6306 step 1500: train loss 1.873 | dev acc 0.277
+   dilated_K4_mixed_s6306 step 2000: train loss 1.649 | dev acc 0.253
+   dilated_K4_mixed_s6306 step 3000: train loss 1.552 | dev acc 0.294
+   dilated_K4_mixed_s6306 step 4500: train loss 1.226 | dev acc 0.441
+      dilated_K4_mixed_s6306: test acc on its own setting 0.470 | 17.6 ms/update
+   dilated_K16_mixed_s6304 step  500: train loss 4.165 | dev acc 0.016
+   dilated_K16_mixed_s6304 step 1000: train loss 3.903 | dev acc 0.069
+   dilated_K16_mixed_s6304 step 1500: train loss 3.778 | dev acc 0.070
+   dilated_K16_mixed_s6304 step 2000: train loss 3.641 | dev acc 0.065
+   dilated_K16_mixed_s6304 step 3000: train loss 3.458 | dev acc 0.062
+   dilated_K16_mixed_s6304 step 4500: train loss 3.327 | dev acc 0.059
+     dilated_K16_mixed_s6304: test acc on its own setting 0.062 | 27.3 ms/update
+   dilated_K16_mixed_s6305 step  500: train loss 4.159 | dev acc 0.015
+   dilated_K16_mixed_s6305 step 1000: train loss 3.871 | dev acc 0.069
+   dilated_K16_mixed_s6305 step 1500: train loss 3.682 | dev acc 0.059
+   dilated_K16_mixed_s6305 step 2000: train loss 3.515 | dev acc 0.057
+   dilated_K16_mixed_s6305 step 3000: train loss 3.348 | dev acc 0.057
+   dilated_K16_mixed_s6305 step 4500: train loss 3.185 | dev acc 0.064
+     dilated_K16_mixed_s6305: test acc on its own setting 0.063 | 27.3 ms/update
+   dilated_K16_mixed_s6306 step  500: train loss 4.170 | dev acc 0.018
+   dilated_K16_mixed_s6306 step 1000: train loss 3.931 | dev acc 0.063
+   dilated_K16_mixed_s6306 step 1500: train loss 3.720 | dev acc 0.064
+   dilated_K16_mixed_s6306 step 2000: train loss 3.496 | dev acc 0.069
+   dilated_K16_mixed_s6306 step 3000: train loss 3.309 | dev acc 0.060
+   dilated_K16_mixed_s6306 step 4500: train loss 3.155 | dev acc 0.062
+     dilated_K16_mixed_s6306: test acc on its own setting 0.061 | 27.3 ms/update
+{
+ "dense": {
+  "pairs_per_head": 32896,
+  "max_positions_per_query": 256,
+  "state_bytes_per_layer_at_T": 131072,
+  "state": "KV cache grows with T (FP16)"
+ },
+ "window": {
+  "pairs_per_head": 14368,
+  "max_positions_per_query": 64,
+  "state_bytes_per_layer_at_T": 32768,
+  "state": "last 64 K/V (FP16)"
+ },
+ "dilated": {
+  "pairs_per_head": 11344,
+  "max_positions_per_query": 64,
+  "state_bytes_per_layer_at_T": 81920,
+  "state": "local heads keep 64, dilated heads keep the last 253 to reach offset 252"
+ },
+ "linear": {
+  "pairs_per_head": null,
+  "max_positions_per_query": "all (compressed)",
+  "state_bytes_per_layer_at_T": 16896,
+  "state": "S (32x32) + z (32) per head, FP32"
+ }
+}
+   T=  256                dense (SDPA causal):      0.14 ms | peak alloc   4329.2 MB
+   T=  256    window (SDPA + dense bool mask):      0.44 ms | peak alloc   4329.5 MB
+   T=  256   dilated (SDPA + dense bool mask):      0.53 ms | peak alloc   4330.4 MB
+   T=  256             linear (chunked state):      1.84 ms | peak alloc   4333.1 MB
+   T= 1024                dense (SDPA causal):      1.04 ms | peak alloc   4341.2 MB
+   T= 1024    window (SDPA + dense bool mask):      2.15 ms | peak alloc   4346.2 MB
+   T= 1024   dilated (SDPA + dense bool mask):      2.51 ms | peak alloc   4361.2 MB
+   T= 1024             linear (chunked state):      6.20 ms | peak alloc   4354.1 MB
+   T= 4096                dense (SDPA causal):     32.08 ms | peak alloc   4389.2 MB
+   T= 4096    window (SDPA + dense bool mask):     42.27 ms | peak alloc   4469.2 MB
+   T= 4096   dilated (SDPA + dense bool mask):     48.58 ms | peak alloc   4709.2 MB
+   T= 4096             linear (chunked state):     23.96 ms | peak alloc   4438.1 MB
+   T= 8192                dense (SDPA causal):     74.03 ms | peak alloc   4453.2 MB
+   T= 8192    window (SDPA + dense bool mask):    171.35 ms | peak alloc   4773.2 MB
+   T= 8192   dilated (SDPA + dense bool mask):    195.04 ms | peak alloc   5733.2 MB
+   T= 8192             linear (chunked state):     47.62 ms | peak alloc   4550.1 MB
+Note: window/dilated here build an explicit T x T boolean mask (a correctness implementation, NOT an efficient sparse kernel).
+ impl   dtype    L  fwd.mean_ms  fwd.alloc_MB  fwd_bwd.mean_ms  fwd_bwd.alloc_MB  fwd_bwd.reserved_MB  out_err.max_abs  dq_err.max_abs  dk_err.max_abs  dv_err.max_abs status
+dense float16  256       0.5522       25.8867           1.7947           30.3867                 56.0           0.0020          0.0025          0.0026          0.0019    NaN
+tiled float16  256       1.9026       25.4551           6.3541           30.6484                 56.0           0.0020          0.0012          0.0017          0.0019    NaN
+ sdpa float16  256       0.0939       23.0625           0.6081           24.5786                 50.0           0.0020          0.0021          0.0021          0.0018    NaN
+dense float32  256       0.5531       30.8984           2.0021           39.8945                 52.0           0.0000          0.0000          0.0000          0.0000    NaN
+tiled float32  256       1.7171       27.5801           5.6497           31.6523                 58.0           0.0000          0.0000          0.0000          0.0000    NaN
+ sdpa float32  256       0.1786       25.3125           0.6984           27.8359                 54.0           0.0000          0.0000          0.0000          0.0000    NaN
+dense float16  512       0.6736       39.0859           2.2797           56.0859                 74.0           0.0021          0.0042          0.0031          0.0023    NaN
+tiled float16  512       4.9140       29.7051          16.4257           48.3008                 74.0           0.0017          0.0015          0.0015          0.0021    NaN
+ sdpa float16  512       0.1551       27.3125           0.6408           31.3438                 54.0           0.0017          0.0017          0.0015          0.0020    NaN
+dense float32  512       1.0796       55.1094           3.5647           89.1016                122.0           0.0000          0.0000          0.0000          0.0000    NaN
+tiled float32  512       4.2089       34.3262          14.9854           49.2695                 76.0           0.0000          0.0000          0.0000          0.0000    NaN
+ sdpa float32  512       0.4427       31.8125           1.6581           37.8438                 62.0           0.0000          0.0000          0.0000          0.0000    NaN
+dense float16 1024       1.9209       83.8594           6.8423          149.8594                232.0           0.0020          0.0038          0.0028          0.0022    NaN
+tiled float16 1024      15.6373       38.3262          55.3800          105.3789                124.0           0.0014          0.0019          0.0013          0.0025    NaN
+ sdpa float16 1024       0.2172       35.8125           0.9589           41.8770                 56.0           0.0014          0.0038          0.0022          0.0025    NaN
+dense float32 1024       3.2750      139.9062          10.1647          271.8906                366.0           0.0000          0.0000          0.0000          0.0000    NaN
+tiled float32 1024      13.0546       48.3262          50.4881          100.2539                128.0           0.0000          0.0000          0.0000          0.0000    NaN
+ sdpa float32 1024       0.8287       44.8125           3.6201           54.9062                 76.0           0.0000          0.0000          0.0000          0.0000    NaN
+dense float16 2048       6.8343      246.9062          20.5888          506.9062                844.0           0.0017          0.0025          0.0026          0.0023    NaN
+tiled float16 2048      51.2959       56.3262         208.5948          306.0977                456.0           0.0016          0.0015          0.0016          0.0030    NaN
+ sdpa float16 2048       0.7470       52.8125           3.1509           64.9414                204.0           0.0016          0.0017          0.0018          0.0023    NaN
+dense float32 2048      10.8920      455.0000          34.6267          974.9688               1356.0           0.0000          0.0000          0.0000          0.0000    NaN
+tiled float32 2048      44.7873       76.3262         184.7636          262.9727                388.0           0.0000          0.0000          0.0000          0.0000    NaN
+ sdpa float32 2048       2.0261       70.8125           8.8530           91.0000                204.0           0.0000          0.0000          0.0000          0.0000    NaN
+dense float16 4096      21.1410      867.0000          78.8807         1899.0000               3020.0           0.0031          0.0046          0.0033          0.0023    NaN
+tiled float16 4096     192.2032       92.3262         780.3314         1046.5352               1158.0           0.0014          0.0014          0.0022          0.0036    NaN
+ sdpa float16 4096       1.7933       86.8125           8.5355          111.0703                204.0           0.0014          0.0024          0.0018          0.0016    NaN
+dense float32 4096      40.1004     1667.1875         136.2499         3731.1250               4812.0           0.0000          0.0000          0.0000          0.0000    NaN
+tiled float32 4096     162.5205      132.3262         709.7920          831.4102                898.0           0.0000          0.0000          0.0000          0.0000    NaN
+ sdpa float32 4096       6.0072      122.8125          26.6648          163.1875                204.0           0.0000          0.0000          0.0000          0.0000    NaN
+dense float16 8192      85.9298     7459.8125              NaN               NaN                  NaN              NaN             NaN             NaN             NaN    OOM
+tiled float16 8192     723.9543     4340.9512        3033.2538         8060.0352              10062.0              NaN             NaN             NaN             NaN    NaN
+ sdpa float16 8192       5.1003     4331.4375          26.3194         4379.9531               6348.0              NaN             NaN             NaN             NaN    NaN
+dense float32 8192          NaN           NaN              NaN               NaN                  NaN              NaN             NaN             NaN             NaN    OOM
+tiled float32 8192     620.0354     4420.9512        2770.1625         7116.9102               9030.0              NaN             NaN             NaN             NaN    NaN
+ sdpa float32 8192      26.5962     4403.4375         108.5359         4484.1875               6350.0              NaN             NaN             NaN             NaN    NaN
+Test accuracy at the TRAINING load K (mean / std / min / max over 3 seeds):
+                              mean                  std                  min                  max              
+test_regime                    far  mixed   near    far  mixed   near    far  mixed   near    far  mixed   near
+arch    trainK train_regime                                                                                    
+dense   4      mixed         1.000  1.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  1.000  1.000  1.000
+        8      mixed         1.000  1.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  1.000  1.000  1.000
+        16     mixed         1.000  1.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  1.000  1.000  1.000
+               near          0.998  0.999  1.000  0.002  0.001  0.000  0.997  0.998  1.000  1.000  1.000  1.000
+dilated 4      mixed         0.356  0.366  0.387  0.089  0.090  0.116  0.295  0.308  0.312  0.458  0.470  0.521
+        16     mixed         0.062  0.062  0.066  0.000  0.001  0.001  0.062  0.061  0.065  0.062  0.063  0.068
+linear  4      mixed         0.995  0.994  0.995  0.002  0.002  0.003  0.994  0.992  0.992  0.997  0.997  0.998
+        8      mixed         0.993  0.993  0.993  0.005  0.005  0.004  0.989  0.989  0.990  0.998  0.999  0.998
+        16     mixed         0.821  0.819  0.815  0.300  0.304  0.307  0.474  0.468  0.460  0.995  0.995  0.994
+window  4      near          0.015  0.259  1.000  0.003  0.003  0.000  0.012  0.256  1.000  0.017  0.262  1.000
+        8      near          0.015  0.243  1.000  0.001  0.001  0.000  0.014  0.242  1.000  0.016  0.244  1.000
+        16     mixed         0.014  0.043  0.070  0.000  0.001  0.001  0.013  0.043  0.069  0.014  0.044  0.071
+               near          0.015  0.224  1.000  0.000  0.001  0.000  0.015  0.223  1.000  0.016  0.225  1.000
+
+Train-vs-test mask control (mean of seeds):
+                         dense  dense_with_test_time_window  window_trained
+K  trained_regime test                                                     
+4  mixed          far    1.000                        0.017             NaN
+                  mixed  1.000                        0.260             NaN
+                  near   1.000                        1.000             NaN
+   near           far      NaN                          NaN           0.015
+                  mixed    NaN                          NaN           0.259
+                  near     NaN                          NaN           1.000
+8  mixed          far    1.000                        0.015             NaN
+                  mixed  1.000                        0.242             NaN
+                  near   1.000                        1.000             NaN
+   near           far      NaN                          NaN           0.015
+                  mixed    NaN                          NaN           0.243
+                  near     NaN                          NaN           1.000
+16 mixed          far    1.000                        0.015           0.014
+                  mixed  1.000                        0.224           0.043
+                  near   1.000                        1.000           0.070
+   near           far    0.998                        0.016           0.015
+                  mixed  0.999                        0.225           0.224
+                  near   1.000                        1.000           1.000
+
+Dense K=16 mixed with test-time top-64 content selection: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0}
+
+Measured training cost (mean per architecture):
+         ms_per_update  train_peak_MB    params
+arch                                           
+dense             18.9         4534.9  437824.0
+dilated           22.5         4534.9  437824.0
+linear            27.1         4583.4  437824.0
+window            19.7         4534.9  437824.0
+12/12 checks passed
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 832173 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 607582 bytes to __results__.html

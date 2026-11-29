@@ -1,0 +1,1441 @@
+{
+ "rows": [
+  {
+   "impl": "dense",
+   "dtype": "float16",
+   "L": 256,
+   "out_err": {
+    "max_abs": 0.002016782760620117,
+    "rel_fro": 0.0005971165813005687,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0024590492248535156,
+    "rel_fro": 0.0009534969269696983,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.002566516399383545,
+    "rel_fro": 0.0009415145796487779,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0019137859344482422,
+    "rel_fro": 0.0005626230663939642,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.5522057999939989,
+    "std_ms": 0.016723635177103468,
+    "reps": 10,
+    "alloc_MB": 25.88671875,
+    "reserved_MB": 52.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 1.794679800002541,
+    "std_ms": 0.09096385019945817,
+    "reps": 10,
+    "alloc_MB": 30.38671875,
+    "reserved_MB": 56.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float16",
+   "L": 256,
+   "out_err": {
+    "max_abs": 0.002016782760620117,
+    "rel_fro": 0.0003780889076840602,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.001217484474182129,
+    "rel_fro": 0.00045029027603982744,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0017336606979370117,
+    "rel_fro": 0.0004923704357304927,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0018608570098876953,
+    "rel_fro": 0.0003810317905114868,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 1.9025534999997262,
+    "std_ms": 0.09910153065223679,
+    "reps": 10,
+    "alloc_MB": 25.455078125,
+    "reserved_MB": 50.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 6.354096400002618,
+    "std_ms": 0.4280035040973924,
+    "reps": 10,
+    "alloc_MB": 30.6484375,
+    "reserved_MB": 56.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float16",
+   "L": 256,
+   "out_err": {
+    "max_abs": 0.002016782760620117,
+    "rel_fro": 0.00040045628327015266,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.002097025513648987,
+    "rel_fro": 0.0005716877116319851,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0021129250526428223,
+    "rel_fro": 0.0005592487670386646,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0017809867858886719,
+    "rel_fro": 0.00038332519452497133,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.0938651999973672,
+    "std_ms": 0.02078377326493907,
+    "reps": 10,
+    "alloc_MB": 23.0625,
+    "reserved_MB": 50.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 0.6080725999993319,
+    "std_ms": 0.047268337162781116,
+    "reps": 10,
+    "alloc_MB": 24.57861328125,
+    "reserved_MB": 50.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float32",
+   "L": 256,
+   "out_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.5530842000041503,
+    "std_ms": 0.02570858525077228,
+    "reps": 10,
+    "alloc_MB": 30.8984375,
+    "reserved_MB": 50.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 2.002071200001865,
+    "std_ms": 0.103246642591997,
+    "reps": 10,
+    "alloc_MB": 39.89453125,
+    "reserved_MB": 52.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float32",
+   "L": 256,
+   "out_err": {
+    "max_abs": 5.364418029785156e-07,
+    "rel_fro": 1.8483508769750955e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 7.152557373046875e-07,
+    "rel_fro": 3.3595423928812393e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 1.9073486328125e-06,
+    "rel_fro": 4.3115348196226264e-07,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 2.6226043701171875e-06,
+    "rel_fro": 3.028426301382601e-07,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 1.7171102000020255,
+    "std_ms": 0.12704227378582983,
+    "reps": 10,
+    "alloc_MB": 27.580078125,
+    "reserved_MB": 52.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 5.649722199999019,
+    "std_ms": 0.5124986631680275,
+    "reps": 10,
+    "alloc_MB": 31.65234375,
+    "reserved_MB": 58.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float32",
+   "L": 256,
+   "out_err": {
+    "max_abs": 6.556510925292969e-07,
+    "rel_fro": 2.0901551303386062e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 8.344650268554688e-07,
+    "rel_fro": 3.182753328998968e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 2.1457672119140625e-06,
+    "rel_fro": 4.247751690159095e-07,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 2.86102294921875e-06,
+    "rel_fro": 3.9566848782053925e-07,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.1785830999949667,
+    "std_ms": 0.003270935045730336,
+    "reps": 10,
+    "alloc_MB": 25.3125,
+    "reserved_MB": 50.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 0.6983504999993784,
+    "std_ms": 0.011901966580120297,
+    "reps": 10,
+    "alloc_MB": 27.8359375,
+    "reserved_MB": 54.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float16",
+   "L": 512,
+   "out_err": {
+    "max_abs": 0.002075672149658203,
+    "rel_fro": 0.0006114360222017923,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.004227161407470703,
+    "rel_fro": 0.0010466887760733525,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.003144979476928711,
+    "rel_fro": 0.0010293349088226404,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0022521018981933594,
+    "rel_fro": 0.0005844469657286654,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.6735771999956341,
+    "std_ms": 0.0228810513893826,
+    "reps": 10,
+    "alloc_MB": 39.0859375,
+    "reserved_MB": 54.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 2.279687199998648,
+    "std_ms": 0.08495234145195009,
+    "reps": 10,
+    "alloc_MB": 56.0859375,
+    "reserved_MB": 74.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float16",
+   "L": 512,
+   "out_err": {
+    "max_abs": 0.0017192363739013672,
+    "rel_fro": 0.00038368250834356444,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0014567375183105469,
+    "rel_fro": 0.0004498105469206038,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.001508474349975586,
+    "rel_fro": 0.0005092045278458466,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.002086162567138672,
+    "rel_fro": 0.0004064057470637008,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 4.913968600004637,
+    "std_ms": 0.38771878802092596,
+    "reps": 10,
+    "alloc_MB": 29.705078125,
+    "reserved_MB": 54.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 16.42572160000384,
+    "std_ms": 0.3995215362479241,
+    "reps": 10,
+    "alloc_MB": 48.30078125,
+    "reserved_MB": 74.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float16",
+   "L": 512,
+   "out_err": {
+    "max_abs": 0.0017192363739013672,
+    "rel_fro": 0.0004111067248342633,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0017020702362060547,
+    "rel_fro": 0.0005443107943731469,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0014880895614624023,
+    "rel_fro": 0.0005418838201972863,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.002046823501586914,
+    "rel_fro": 0.00038833591312988135,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.15506560000062564,
+    "std_ms": 0.006414263438724899,
+    "reps": 10,
+    "alloc_MB": 27.3125,
+    "reserved_MB": 54.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 0.6408377000070686,
+    "std_ms": 0.043641145719083445,
+    "reps": 10,
+    "alloc_MB": 31.34375,
+    "reserved_MB": 54.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float32",
+   "L": 512,
+   "out_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 1.079634000001306,
+    "std_ms": 0.006762534863705586,
+    "reps": 10,
+    "alloc_MB": 55.109375,
+    "reserved_MB": 78.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 3.5647367999956714,
+    "std_ms": 0.006547182017966054,
+    "reps": 10,
+    "alloc_MB": 89.1015625,
+    "reserved_MB": 122.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float32",
+   "L": 512,
+   "out_err": {
+    "max_abs": 6.556510925292969e-07,
+    "rel_fro": 2.2777572066754897e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 8.344650268554688e-07,
+    "rel_fro": 3.7374612833320053e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 3.0994415283203125e-06,
+    "rel_fro": 5.801701113480473e-07,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 3.5762786865234375e-06,
+    "rel_fro": 4.789268498450055e-07,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 4.208888299996261,
+    "std_ms": 0.4777168073785807,
+    "reps": 10,
+    "alloc_MB": 34.326171875,
+    "reserved_MB": 60.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 14.98541060000207,
+    "std_ms": 0.2821478828751845,
+    "reps": 10,
+    "alloc_MB": 49.26953125,
+    "reserved_MB": 76.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float32",
+   "L": 512,
+   "out_err": {
+    "max_abs": 7.748603820800781e-07,
+    "rel_fro": 2.68858276642717e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 9.5367431640625e-07,
+    "rel_fro": 3.7129725991248584e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 2.86102294921875e-06,
+    "rel_fro": 5.637486223793554e-07,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 4.5299530029296875e-06,
+    "rel_fro": 5.441226144377549e-07,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.4427357999986725,
+    "std_ms": 0.0036682210073287935,
+    "reps": 10,
+    "alloc_MB": 31.8125,
+    "reserved_MB": 58.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 1.658095600006959,
+    "std_ms": 0.005628356243583822,
+    "reps": 10,
+    "alloc_MB": 37.84375,
+    "reserved_MB": 62.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float16",
+   "L": 1024,
+   "out_err": {
+    "max_abs": 0.0020351409912109375,
+    "rel_fro": 0.0006413013352964368,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0038306713104248047,
+    "rel_fro": 0.0011346993068923573,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.002762138843536377,
+    "rel_fro": 0.0011250534288694128,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.002239227294921875,
+    "rel_fro": 0.0006122758691588838,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 1.9208880000036288,
+    "std_ms": 0.00931179307171474,
+    "reps": 10,
+    "alloc_MB": 83.859375,
+    "reserved_MB": 102.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 6.8423178000017515,
+    "std_ms": 0.0099949952372055,
+    "reps": 10,
+    "alloc_MB": 149.859375,
+    "reserved_MB": 232.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float16",
+   "L": 1024,
+   "out_err": {
+    "max_abs": 0.0014171600341796875,
+    "rel_fro": 0.00039081504018727926,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0018775463104248047,
+    "rel_fro": 0.0004649166076575882,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0013484954833984375,
+    "rel_fro": 0.0005491565108435031,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.00252532958984375,
+    "rel_fro": 0.0004351200041517015,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 15.637279000003446,
+    "std_ms": 0.7867789220533856,
+    "reps": 10,
+    "alloc_MB": 38.326171875,
+    "reserved_MB": 56.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 55.37996220000139,
+    "std_ms": 0.9572742467799238,
+    "reps": 10,
+    "alloc_MB": 105.37890625,
+    "reserved_MB": 124.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float16",
+   "L": 1024,
+   "out_err": {
+    "max_abs": 0.001363992691040039,
+    "rel_fro": 0.0004153219719408622,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0038306713104248047,
+    "rel_fro": 0.000567113756732061,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.002249479293823242,
+    "rel_fro": 0.0005588858578367684,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.00252532958984375,
+    "rel_fro": 0.0003940456878746675,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.21719840000571367,
+    "std_ms": 0.011106278877055129,
+    "reps": 10,
+    "alloc_MB": 35.8125,
+    "reserved_MB": 52.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 0.9588664000034441,
+    "std_ms": 0.01735940505442765,
+    "reps": 10,
+    "alloc_MB": 41.876953125,
+    "reserved_MB": 56.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float32",
+   "L": 1024,
+   "out_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 3.2750172000078237,
+    "std_ms": 0.006255336425333626,
+    "reps": 10,
+    "alloc_MB": 139.90625,
+    "reserved_MB": 174.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 10.16468709999856,
+    "std_ms": 0.3794544679314889,
+    "reps": 10,
+    "alloc_MB": 271.890625,
+    "reserved_MB": 366.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float32",
+   "L": 1024,
+   "out_err": {
+    "max_abs": 5.662441253662109e-07,
+    "rel_fro": 2.8241896331631536e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 7.152557373046875e-07,
+    "rel_fro": 4.4375049800621526e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 4.76837158203125e-06,
+    "rel_fro": 7.87042800234579e-07,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 5.9604644775390625e-06,
+    "rel_fro": 7.232891712972633e-07,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 13.054619599998318,
+    "std_ms": 0.29055711573496557,
+    "reps": 10,
+    "alloc_MB": 48.326171875,
+    "reserved_MB": 80.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 50.48812370000064,
+    "std_ms": 0.6542900188863664,
+    "reps": 10,
+    "alloc_MB": 100.25390625,
+    "reserved_MB": 128.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float32",
+   "L": 1024,
+   "out_err": {
+    "max_abs": 5.662441253662109e-07,
+    "rel_fro": 3.491219358880772e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 1.6808210148155922e-06,
+    "rel_fro": 4.7584182960128023e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 5.9604644775390625e-06,
+    "rel_fro": 7.7725529642358e-07,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 6.198883056640625e-06,
+    "rel_fro": 7.715722110565416e-07,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.8286991000062471,
+    "std_ms": 0.01622093348951766,
+    "reps": 10,
+    "alloc_MB": 44.8125,
+    "reserved_MB": 76.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 3.6201083000037215,
+    "std_ms": 0.039541300286974085,
+    "reps": 10,
+    "alloc_MB": 54.90625,
+    "reserved_MB": 76.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float16",
+   "L": 2048,
+   "out_err": {
+    "max_abs": 0.0017282962799072266,
+    "rel_fro": 0.0006603475244634007,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0024508237838745117,
+    "rel_fro": 0.0014094205561975231,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0026259422302246094,
+    "rel_fro": 0.0013732867885850786,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0022509098052978516,
+    "rel_fro": 0.0006314323805304962,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 6.8342806000003975,
+    "std_ms": 0.01748276794232683,
+    "reps": 10,
+    "alloc_MB": 246.90625,
+    "reserved_MB": 332.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 20.588797400000658,
+    "std_ms": 0.18404018450427848,
+    "reps": 10,
+    "alloc_MB": 506.90625,
+    "reserved_MB": 844.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float16",
+   "L": 2048,
+   "out_err": {
+    "max_abs": 0.0016109943389892578,
+    "rel_fro": 0.00039179581238862443,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0015486478805541992,
+    "rel_fro": 0.0004694342815905986,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0016093254089355469,
+    "rel_fro": 0.0005806886018850508,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.003020763397216797,
+    "rel_fro": 0.0004688328043996405,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 51.295935100003476,
+    "std_ms": 0.45080873560899976,
+    "reps": 10,
+    "alloc_MB": 56.326171875,
+    "reserved_MB": 208.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 208.5948201000008,
+    "std_ms": 4.758904316545797,
+    "reps": 10,
+    "alloc_MB": 306.09765625,
+    "reserved_MB": 456.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float16",
+   "L": 2048,
+   "out_err": {
+    "max_abs": 0.0016109943389892578,
+    "rel_fro": 0.000421767474859329,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0017119646072387695,
+    "rel_fro": 0.0005631551382859531,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0017759203910827637,
+    "rel_fro": 0.0005534499345500212,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0022869110107421875,
+    "rel_fro": 0.00039362789074056347,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 0.7469666000048392,
+    "std_ms": 0.02545334028535629,
+    "reps": 10,
+    "alloc_MB": 52.8125,
+    "reserved_MB": 204.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 3.15090830000031,
+    "std_ms": 0.030593903550911006,
+    "reps": 10,
+    "alloc_MB": 64.94140625,
+    "reserved_MB": 204.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float32",
+   "L": 2048,
+   "out_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 10.892049800000336,
+    "std_ms": 0.6454893168119021,
+    "reps": 10,
+    "alloc_MB": 455.0,
+    "reserved_MB": 588.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 34.62674970000421,
+    "std_ms": 0.10359230899140556,
+    "reps": 10,
+    "alloc_MB": 974.96875,
+    "reserved_MB": 1356.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float32",
+   "L": 2048,
+   "out_err": {
+    "max_abs": 7.152557373046875e-07,
+    "rel_fro": 3.576077110498346e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 1.430511474609375e-06,
+    "rel_fro": 5.17423889047609e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 6.9141387939453125e-06,
+    "rel_fro": 1.0958512424186828e-06,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 1.1920928955078125e-05,
+    "rel_fro": 1.0268466140523186e-06,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 44.78728350000836,
+    "std_ms": 2.389843955155623,
+    "reps": 10,
+    "alloc_MB": 76.326171875,
+    "reserved_MB": 210.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 184.76362490000326,
+    "std_ms": 2.5051213919335455,
+    "reps": 10,
+    "alloc_MB": 262.97265625,
+    "reserved_MB": 388.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float32",
+   "L": 2048,
+   "out_err": {
+    "max_abs": 7.748603820800781e-07,
+    "rel_fro": 4.6116539903283537e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 1.0926336244665436e-06,
+    "rel_fro": 5.889886479789366e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 7.3909759521484375e-06,
+    "rel_fro": 1.0908710347957347e-06,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 1.0967254638671875e-05,
+    "rel_fro": 1.0639342043131244e-06,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 2.026132699998584,
+    "std_ms": 0.036951002549635195,
+    "reps": 10,
+    "alloc_MB": 70.8125,
+    "reserved_MB": 204.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 8.85297620000074,
+    "std_ms": 0.0878776603191387,
+    "reps": 10,
+    "alloc_MB": 91.0,
+    "reserved_MB": 204.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float16",
+   "L": 4096,
+   "out_err": {
+    "max_abs": 0.0031491518020629883,
+    "rel_fro": 0.0006698066106311204,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.004601217806339264,
+    "rel_fro": 0.0025405053504646523,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.003340963739901781,
+    "rel_fro": 0.002389904374467815,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0022673606872558594,
+    "rel_fro": 0.0006493849065897403,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 21.14102009999499,
+    "std_ms": 0.05059932505395971,
+    "reps": 10,
+    "alloc_MB": 867.0,
+    "reserved_MB": 972.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 78.88068859999748,
+    "std_ms": 0.3079725226378872,
+    "reps": 10,
+    "alloc_MB": 1899.0,
+    "reserved_MB": 3020.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float16",
+   "L": 4096,
+   "out_err": {
+    "max_abs": 0.0014319419860839844,
+    "rel_fro": 0.0003986316219468124,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.001423478126525879,
+    "rel_fro": 0.00046463616781471827,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.002155780792236328,
+    "rel_fro": 0.0006292092680719202,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0035948753356933594,
+    "rel_fro": 0.0005200425488692006,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 192.20317840000405,
+    "std_ms": 3.040893208345304,
+    "reps": 10,
+    "alloc_MB": 92.326171875,
+    "reserved_MB": 210.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 780.3313985999978,
+    "std_ms": 11.216418243169299,
+    "reps": 10,
+    "alloc_MB": 1046.53515625,
+    "reserved_MB": 1158.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float16",
+   "L": 4096,
+   "out_err": {
+    "max_abs": 0.0014319419860839844,
+    "rel_fro": 0.00042800194737096505,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.002400040626525879,
+    "rel_fro": 0.0005608708114698621,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0017980337142944336,
+    "rel_fro": 0.0005568964758565978,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0016467571258544922,
+    "rel_fro": 0.00040054867899913434,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 1.7932632999986708,
+    "std_ms": 0.02925330875839663,
+    "reps": 10,
+    "alloc_MB": 86.8125,
+    "reserved_MB": 204.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 8.535546899997826,
+    "std_ms": 0.07253556614029458,
+    "reps": 10,
+    "alloc_MB": 111.0703125,
+    "reserved_MB": 204.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float32",
+   "L": 4096,
+   "out_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 0.0,
+    "rel_fro": 0.0,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 40.1003645999964,
+    "std_ms": 0.033178945851661014,
+    "reps": 10,
+    "alloc_MB": 1667.1875,
+    "reserved_MB": 1740.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 136.2498778999992,
+    "std_ms": 0.4168875665807531,
+    "reps": 10,
+    "alloc_MB": 3731.125,
+    "reserved_MB": 4812.0
+   }
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float32",
+   "L": 4096,
+   "out_err": {
+    "max_abs": 7.748603820800781e-07,
+    "rel_fro": 4.6579204956204793e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 8.642673492431641e-07,
+    "rel_fro": 6.252945570891917e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 9.775161743164062e-06,
+    "rel_fro": 1.5317073644624441e-06,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 1.33514404296875e-05,
+    "rel_fro": 1.4940989064084394e-06,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 162.52052999999762,
+    "std_ms": 1.7688924584178323,
+    "reps": 10,
+    "alloc_MB": 132.326171875,
+    "reserved_MB": 214.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 709.7920320999976,
+    "std_ms": 15.81601369350285,
+    "reps": 10,
+    "alloc_MB": 831.41015625,
+    "reserved_MB": 898.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float32",
+   "L": 4096,
+   "out_err": {
+    "max_abs": 7.897615432739258e-07,
+    "rel_fro": 6.214735184780272e-07,
+    "finite": true
+   },
+   "dq_err": {
+    "max_abs": 1.1026859283447266e-06,
+    "rel_fro": 7.490931692316595e-07,
+    "finite": true
+   },
+   "dk_err": {
+    "max_abs": 1.049041748046875e-05,
+    "rel_fro": 1.5335315230814665e-06,
+    "finite": true
+   },
+   "dv_err": {
+    "max_abs": 1.239776611328125e-05,
+    "rel_fro": 1.5291591274308016e-06,
+    "finite": true
+   },
+   "fwd": {
+    "mean_ms": 6.007187299999828,
+    "std_ms": 0.6389558170063008,
+    "reps": 10,
+    "alloc_MB": 122.8125,
+    "reserved_MB": 204.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 26.664774399995395,
+    "std_ms": 0.5640142557851182,
+    "reps": 10,
+    "alloc_MB": 163.1875,
+    "reserved_MB": 204.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float16",
+   "L": 8192,
+   "fwd": {
+    "mean_ms": 85.92975549999551,
+    "std_ms": 0.6513147209898876,
+    "reps": 10,
+    "alloc_MB": 7459.8125,
+    "reserved_MB": 9420.0
+   },
+   "status": "OOM"
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float16",
+   "L": 8192,
+   "fwd": {
+    "mean_ms": 723.9543137000027,
+    "std_ms": 10.703148202658161,
+    "reps": 10,
+    "alloc_MB": 4340.951171875,
+    "reserved_MB": 6360.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 3033.253770400006,
+    "std_ms": 20.138637590611783,
+    "reps": 10,
+    "alloc_MB": 8060.03515625,
+    "reserved_MB": 10062.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float16",
+   "L": 8192,
+   "fwd": {
+    "mean_ms": 5.100301900000659,
+    "std_ms": 0.7752788377454098,
+    "reps": 10,
+    "alloc_MB": 4331.4375,
+    "reserved_MB": 6348.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 26.319369700007655,
+    "std_ms": 0.9280297686223283,
+    "reps": 10,
+    "alloc_MB": 4379.953125,
+    "reserved_MB": 6348.0
+   }
+  },
+  {
+   "impl": "dense",
+   "dtype": "float32",
+   "L": 8192,
+   "status": "OOM"
+  },
+  {
+   "impl": "tiled",
+   "dtype": "float32",
+   "L": 8192,
+   "fwd": {
+    "mean_ms": 620.0354172999938,
+    "std_ms": 10.529815525716126,
+    "reps": 10,
+    "alloc_MB": 4420.951171875,
+    "reserved_MB": 6368.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 2770.162456199984,
+    "std_ms": 47.219047830064845,
+    "reps": 10,
+    "alloc_MB": 7116.91015625,
+    "reserved_MB": 9030.0
+   }
+  },
+  {
+   "impl": "sdpa",
+   "dtype": "float32",
+   "L": 8192,
+   "fwd": {
+    "mean_ms": 26.59619569998881,
+    "std_ms": 0.9191435172180789,
+    "reps": 10,
+    "alloc_MB": 4403.4375,
+    "reserved_MB": 6350.0
+   },
+   "fwd_bwd": {
+    "mean_ms": 108.53591250001955,
+    "std_ms": 0.5890169657103655,
+    "reps": 10,
+    "alloc_MB": 4484.1875,
+    "reserved_MB": 6350.0
+   }
+  }
+ ],
+ "backends": {
+  "256_float16": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "256_float32": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "512_float16": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "512_float32": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "1024_float16": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "1024_float32": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "2048_float16": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "2048_float32": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "4096_float16": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "4096_float32": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "8192_float16": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  },
+  "8192_float32": {
+   "dispatched": "efficient (mem-efficient)",
+   "forced": {
+    "FLASH_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "EFFICIENT_ATTENTION": "supported",
+    "CUDNN_ATTENTION": "unsupported: No available kernel. Aborting execution.",
+    "MATH": "supported"
+   }
+  }
+ },
+ "edge": {
+  "scale100_float32_dense": {
+   "max_abs": 8.955331732588001e-05,
+   "rel_fro": 2.8789736068856675e-06,
+   "finite": true
+  },
+  "scale100_float32_tiled": {
+   "max_abs": 8.953841616468616e-05,
+   "rel_fro": 2.8786948828982635e-06,
+   "finite": true
+  },
+  "scale100_float32_sdpa": {
+   "max_abs": 8.825691630201526e-05,
+   "rel_fro": 2.964632190818222e-06,
+   "finite": true
+  },
+  "scale100_float16_dense": {
+   "max_abs": 0.19461420066805252,
+   "rel_fro": 0.005042997952929614,
+   "finite": true
+  },
+  "scale100_float16_tiled": {
+   "max_abs": 0.09633010152999022,
+   "rel_fro": 0.0029766412353713317,
+   "finite": true
+  },
+  "scale100_float16_sdpa": {
+   "max_abs": 0.09633010152999022,
+   "rel_fro": 0.002975826348108394,
+   "finite": true
+  },
+  "scale10000_float32_dense": {
+   "max_abs": 0.006176276955781601,
+   "rel_fro": 6.14401670251344e-05,
+   "finite": true
+  },
+  "scale10000_float32_tiled": {
+   "max_abs": 0.006176276955781601,
+   "rel_fro": 6.144029704813055e-05,
+   "finite": true
+  },
+  "scale10000_float32_sdpa": {
+   "max_abs": 0.006334229264436386,
+   "rel_fro": 6.22661422704248e-05,
+   "finite": true
+  },
+  "scale10000_float16_dense": {
+   "max_abs": NaN,
+   "rel_fro": NaN,
+   "finite": false
+  },
+  "scale10000_float16_tiled": {
+   "max_abs": 1.167825146470247,
+   "rel_fro": 0.011941954822395988,
+   "finite": true
+  },
+  "scale10000_float16_sdpa": {
+   "max_abs": 1.1668943603374344,
+   "rel_fro": 0.011934904875091,
+   "finite": true
+  }
+ }
+}

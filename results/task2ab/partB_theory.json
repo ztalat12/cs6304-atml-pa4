@@ -1,0 +1,26 @@
+{
+ "dense": {
+  "pairs_per_head": 32896,
+  "max_positions_per_query": 256,
+  "state_bytes_per_layer_at_T": 131072,
+  "state": "KV cache grows with T (FP16)"
+ },
+ "window": {
+  "pairs_per_head": 14368,
+  "max_positions_per_query": 64,
+  "state_bytes_per_layer_at_T": 32768,
+  "state": "last 64 K/V (FP16)"
+ },
+ "dilated": {
+  "pairs_per_head": 11344,
+  "max_positions_per_query": 64,
+  "state_bytes_per_layer_at_T": 81920,
+  "state": "local heads keep 64, dilated heads keep the last 253 to reach offset 252"
+ },
+ "linear": {
+  "pairs_per_head": null,
+  "max_positions_per_query": "all (compressed)",
+  "state_bytes_per_layer_at_T": 16896,
+  "state": "S (32x32) + z (32) per head, FP32"
+ }
+}

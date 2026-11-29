@@ -1,0 +1,74 @@
+[
+ {
+  "label": "A1 causality (dense): outputs at positions <= 100 unchanged when the future is perturbed",
+  "intended": "max diff < 1e-5",
+  "actual": "0.00e+00",
+  "ok": true
+ },
+ {
+  "label": "A1 causality (tiled): outputs at positions <= 100 unchanged when the future is perturbed",
+  "intended": "max diff < 1e-5",
+  "actual": "0.00e+00",
+  "ok": true
+ },
+ {
+  "label": "A1 causality (sdpa): outputs at positions <= 100 unchanged when the future is perturbed",
+  "intended": "max diff < 1e-5",
+  "actual": "0.00e+00",
+  "ok": true
+ },
+ {
+  "label": "A1 edge: a fully-blocked row returns zeros, not NaN",
+  "intended": "row 10 == 0 and all finite",
+  "actual": "row10 max |.| = 0.0e+00, finite = True",
+  "ok": true
+ },
+ {
+  "label": "A2 tiled == dense FP32 reference for tiles [32, 64, 128, 256] (float16)",
+  "intended": "max err < 0.005",
+  "actual": "['9.5e-04', '9.5e-04', '9.5e-04', '9.5e-04']",
+  "ok": true
+ },
+ {
+  "label": "A2 tiled == dense FP32 reference for tiles [32, 64, 128, 256] (float32)",
+  "intended": "max err < 0.0001",
+  "actual": "['5.4e-07', '4.8e-07', '6.6e-07', '7.2e-07']",
+  "ok": true
+ },
+ {
+  "label": "every frozen test/dev record passes the supplied generator's invariant checks",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "frozen test = 9,216 records (1,024 per K x regime)",
+  "intended": "9216",
+  "actual": "9216",
+  "ok": true
+ },
+ {
+  "label": "frozen development = 2,304 records (256 per K x regime)",
+  "intended": "2304",
+  "actual": "2304",
+  "ok": true
+ },
+ {
+  "label": "frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)",
+  "intended": "0",
+  "actual": "0",
+  "ok": true
+ },
+ {
+  "label": "every (K, regime) cell: 1,024 test and 256 dev sequences",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "chunked causal linear attention == masked quadratic reference",
+  "intended": "max diff < 1e-4",
+  "actual": "2.4e-07",
+  "ok": true
+ }
+]

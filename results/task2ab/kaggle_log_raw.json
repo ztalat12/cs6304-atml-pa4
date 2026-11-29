@@ -1,0 +1,599 @@
+[{"stream_name":"stderr","time":6.687650448,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.687701315,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.687705751,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.687708282,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.250896029,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.250923572,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.250929445,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.250936267,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.769549796,"data":"course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets\n"}
+,{"stream_name":"stdout","time":13.769583371,"data":"locked upstream revisions: {\n"}
+,{"stream_name":"stdout","time":13.769588111000001,"data":" \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":13.769591743,"data":" \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":13.769595733,"data":" \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":13.769599101,"data":" \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":13.769612644,"data":" \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":13.769615247,"data":" \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":13.769617683,"data":" \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":13.769620175,"data":"}\n"}
+,{"stream_name":"stdout","time":14.268468902,"data":"{'torch': '2.11.0+cu130', 'cuda': '13.0', 'python': '3.13.16', 'gpu': 'Tesla T4', 'seed': 6304}\n"}
+,{"stream_name":"stdout","time":14.909884795,"data":"[PASS] A1 causality (dense): outputs at positions \u003c= 100 unchanged when the future is perturbed\n"}
+,{"stream_name":"stdout","time":14.909920591,"data":"        intended: max diff \u003c 1e-5\n"}
+,{"stream_name":"stdout","time":14.909925506,"data":"        actual:   0.00e+00\n"}
+,{"stream_name":"stdout","time":14.909928985,"data":"[PASS] A1 causality (tiled): outputs at positions \u003c= 100 unchanged when the future is perturbed\n"}
+,{"stream_name":"stdout","time":14.909932573,"data":"        intended: max diff \u003c 1e-5\n"}
+,{"stream_name":"stdout","time":14.909935898,"data":"        actual:   0.00e+00\n"}
+,{"stream_name":"stdout","time":15.570726413,"data":"[PASS] A1 causality (sdpa): outputs at positions \u003c= 100 unchanged when the future is perturbed\n"}
+,{"stream_name":"stdout","time":15.570761724,"data":"        intended: max diff \u003c 1e-5\n"}
+,{"stream_name":"stdout","time":15.570770076,"data":"        actual:   0.00e+00\n"}
+,{"stream_name":"stdout","time":15.570772883,"data":"[PASS] A1 edge: a fully-blocked row returns zeros, not NaN\n"}
+,{"stream_name":"stdout","time":15.570790631,"data":"        intended: row 10 == 0 and all finite\n"}
+,{"stream_name":"stdout","time":15.570794824,"data":"        actual:   row10 max |.| = 0.0e+00, finite = True\n"}
+,{"stream_name":"stdout","time":15.814388708,"data":"Extreme-score cases (queries multiplied by 1e2 / 1e4; reference = dense FP64):\n"}
+,{"stream_name":"stdout","time":15.814429338,"data":"         scale100_float32_dense: {'max_abs': 8.955331732588001e-05, 'rel_fro': 2.8789736068856675e-06, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.81443328,"data":"         scale100_float32_tiled: {'max_abs': 8.953841616468616e-05, 'rel_fro': 2.8786948828982635e-06, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814435979,"data":"          scale100_float32_sdpa: {'max_abs': 8.825691630201526e-05, 'rel_fro': 2.964632190818222e-06, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.8144385,"data":"         scale100_float16_dense: {'max_abs': 0.19461420066805252, 'rel_fro': 0.005042997952929614, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814441016,"data":"         scale100_float16_tiled: {'max_abs': 0.09633010152999022, 'rel_fro': 0.0029766412353713317, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814443502,"data":"          scale100_float16_sdpa: {'max_abs': 0.09633010152999022, 'rel_fro': 0.002975826348108394, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814446069,"data":"       scale10000_float32_dense: {'max_abs': 0.006176276955781601, 'rel_fro': 6.14401670251344e-05, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814448538,"data":"       scale10000_float32_tiled: {'max_abs': 0.006176276955781601, 'rel_fro': 6.144029704813055e-05, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814451024,"data":"        scale10000_float32_sdpa: {'max_abs': 0.006334229264436386, 'rel_fro': 6.22661422704248e-05, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814453528,"data":"       scale10000_float16_dense: {'max_abs': nan, 'rel_fro': nan, 'finite': False}\n"}
+,{"stream_name":"stdout","time":15.814456071,"data":"       scale10000_float16_tiled: {'max_abs': 1.167825146470247, 'rel_fro': 0.011941954822395988, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814458807,"data":"        scale10000_float16_sdpa: {'max_abs': 1.1668943603374344, 'rel_fro': 0.011934904875091, 'finite': True}\n"}
+,{"stream_name":"stdout","time":15.814461292,"data":"[PASS] A2 tiled == dense FP32 reference for tiles [32, 64, 128, 256] (float16)\n"}
+,{"stream_name":"stdout","time":15.81446372,"data":"        intended: max err \u003c 0.005\n"}
+,{"stream_name":"stdout","time":15.814466567,"data":"        actual:   ['9.5e-04', '9.5e-04', '9.5e-04', '9.5e-04']\n"}
+,{"stream_name":"stdout","time":15.814469021,"data":"[PASS] A2 tiled == dense FP32 reference for tiles [32, 64, 128, 256] (float32)\n"}
+,{"stream_name":"stdout","time":15.814471541,"data":"        intended: max err \u003c 0.0001\n"}
+,{"stream_name":"stdout","time":15.81447396,"data":"        actual:   ['5.4e-07', '4.8e-07', '6.6e-07', '7.2e-07']\n"}
+,{"stream_name":"stderr","time":18.375858312,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)\n"}
+,{"stream_name":"stderr","time":18.375884746,"data":"  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":18.375889604,"data":"\n"}
+,{"stream_name":"stderr","time":18.375893348,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)\n"}
+,{"stream_name":"stderr","time":18.37589815,"data":"  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":20.896079023,"data":"/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.\n"}
+,{"stream_name":"stderr","time":20.896112108,"data":"  _warn_once(\n"}
+,{"stream_name":"stderr","time":20.896116841,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)\n"}
+,{"stream_name":"stderr","time":20.896123516,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896130019,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)\n"}
+,{"stream_name":"stderr","time":20.896132719,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896135225,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)\n"}
+,{"stream_name":"stderr","time":20.896137945,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896140318,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)\n"}
+,{"stream_name":"stderr","time":20.89614292,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896145354,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)\n"}
+,{"stream_name":"stderr","time":20.896147922,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.89615019,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)\n"}
+,{"stream_name":"stderr","time":20.896152669,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896155014,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)\n"}
+,{"stream_name":"stderr","time":20.89615848,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896160852,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)\n"}
+,{"stream_name":"stderr","time":20.896163457,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.89616581,"data":"/tmp/ipykernel_24/481702086.py:99: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":20.896168234,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":20.896180239,"data":"  return dict(max_abs=float(d.abs().max()), rel_fro=float(d.norm() / ref.norm().clamp(min=1e-30)),\n"}
+,{"stream_name":"stderr","time":20.896182727,"data":"\n"}
+,{"stream_name":"stderr","time":20.896184904,"data":"/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.\n"}
+,{"stream_name":"stderr","time":20.8961875,"data":"  _warn_once(\n"}
+,{"stream_name":"stderr","time":20.896189791,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)\n"}
+,{"stream_name":"stderr","time":20.896192273,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896194539,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)\n"}
+,{"stream_name":"stderr","time":20.896197021,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896199361,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)\n"}
+,{"stream_name":"stderr","time":20.896201805,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896204074,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)\n"}
+,{"stream_name":"stderr","time":20.896206655,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896209412,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)\n"}
+,{"stream_name":"stderr","time":20.896211901,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896214329,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)\n"}
+,{"stream_name":"stderr","time":20.896216785,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.89621918,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)\n"}
+,{"stream_name":"stderr","time":20.896221699,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896223982,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)\n"}
+,{"stream_name":"stderr","time":20.896226533,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":20.896228884,"data":"/tmp/ipykernel_24/481702086.py:99: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":20.896233302,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":20.896243534,"data":"  return dict(max_abs=float(d.abs().max()), rel_fro=float(d.norm() / ref.norm().clamp(min=1e-30)),\n"}
+,{"stream_name":"stdout","time":21.268379284,"data":"   L=  256  float16  dense: fwd     0.55 ms (peak      26 MB) | fwd+bwd     1.79 ms (peak      30 MB) | out err 2.0e-03 \n"}
+,{"stream_name":"stdout","time":21.879173292,"data":"   L=  256  float16  tiled: fwd     1.90 ms (peak      25 MB) | fwd+bwd     6.35 ms (peak      31 MB) | out err 2.0e-03 \n"}
+,{"stream_name":"stdout","time":22.150247658,"data":"   L=  256  float16   sdpa: fwd     0.09 ms (peak      23 MB) | fwd+bwd     0.61 ms (peak      25 MB) | out err 2.0e-03 \n"}
+,{"stream_name":"stderr","time":22.334787604,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)\n"}
+,{"stream_name":"stderr","time":22.33485121,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stderr","time":22.334858933,"data":"\n"}
+,{"stream_name":"stderr","time":22.334862504,"data":"/tmp/ipykernel_24/481702086.py:53: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)\n"}
+,{"stream_name":"stderr","time":22.334866995,"data":"  return F.scaled_dot_product_attention(q, k, v, is_causal=True)\n"}
+,{"stream_name":"stdout","time":22.53621848,"data":"   L=  256  float32  dense: fwd     0.55 ms (peak      31 MB) | fwd+bwd     2.00 ms (peak      40 MB) | out err 0.0e+00 \n"}
+,{"stream_name":"stdout","time":22.999401659,"data":"   L=  256  float32  tiled: fwd     1.72 ms (peak      28 MB) | fwd+bwd     5.65 ms (peak      32 MB) | out err 5.4e-07 \n"}
+,{"stream_name":"stdout","time":23.254696746,"data":"   L=  256  float32   sdpa: fwd     0.18 ms (peak      25 MB) | fwd+bwd     0.70 ms (peak      28 MB) | out err 6.6e-07 \n"}
+,{"stream_name":"stdout","time":23.786426725,"data":"   L=  512  float16  dense: fwd     0.67 ms (peak      39 MB) | fwd+bwd     2.28 ms (peak      56 MB) | out err 2.1e-03 \n"}
+,{"stream_name":"stdout","time":24.451675967,"data":"   L=  512  float16  tiled: fwd     4.91 ms (peak      30 MB) | fwd+bwd    16.43 ms (peak      48 MB) | out err 1.7e-03 \n"}
+,{"stream_name":"stdout","time":24.713753362,"data":"   L=  512  float16   sdpa: fwd     0.16 ms (peak      27 MB) | fwd+bwd     0.64 ms (peak      31 MB) | out err 1.7e-03 \n"}
+,{"stream_name":"stdout","time":25.27124438,"data":"   L=  512  float32  dense: fwd     1.08 ms (peak      55 MB) | fwd+bwd     3.56 ms (peak      89 MB) | out err 0.0e+00 \n"}
+,{"stream_name":"stdout","time":25.929329152,"data":"   L=  512  float32  tiled: fwd     4.21 ms (peak      34 MB) | fwd+bwd    14.99 ms (peak      49 MB) | out err 6.6e-07 \n"}
+,{"stream_name":"stdout","time":26.216289207,"data":"   L=  512  float32   sdpa: fwd     0.44 ms (peak      32 MB) | fwd+bwd     1.66 ms (peak      38 MB) | out err 7.7e-07 \n"}
+,{"stream_name":"stdout","time":26.93196036,"data":"   L= 1024  float16  dense: fwd     1.92 ms (peak      84 MB) | fwd+bwd     6.84 ms (peak     150 MB) | out err 2.0e-03 \n"}
+,{"stream_name":"stdout","time":28.260719135,"data":"   L= 1024  float16  tiled: fwd    15.64 ms (peak      38 MB) | fwd+bwd    55.38 ms (peak     105 MB) | out err 1.4e-03 \n"}
+,{"stream_name":"stdout","time":28.726593337,"data":"   L= 1024  float16   sdpa: fwd     0.22 ms (peak      36 MB) | fwd+bwd     0.96 ms (peak      42 MB) | out err 1.4e-03 \n"}
+,{"stream_name":"stdout","time":29.456858535,"data":"   L= 1024  float32  dense: fwd     3.28 ms (peak     140 MB) | fwd+bwd    10.16 ms (peak     272 MB) | out err 0.0e+00 \n"}
+,{"stream_name":"stdout","time":30.675370353,"data":"   L= 1024  float32  tiled: fwd    13.05 ms (peak      48 MB) | fwd+bwd    50.49 ms (peak     100 MB) | out err 5.7e-07 \n"}
+,{"stream_name":"stdout","time":31.177315734,"data":"   L= 1024  float32   sdpa: fwd     0.83 ms (peak      45 MB) | fwd+bwd     3.62 ms (peak      55 MB) | out err 5.7e-07 \n"}
+,{"stream_name":"stdout","time":32.182510333,"data":"   L= 2048  float16  dense: fwd     6.83 ms (peak     247 MB) | fwd+bwd    20.59 ms (peak     507 MB) | out err 1.7e-03 \n"}
+,{"stream_name":"stdout","time":36.256880439,"data":"   L= 2048  float16  tiled: fwd    51.30 ms (peak      56 MB) | fwd+bwd   208.59 ms (peak     306 MB) | out err 1.6e-03 \n"}
+,{"stream_name":"stdout","time":36.851615201,"data":"   L= 2048  float16   sdpa: fwd     0.75 ms (peak      53 MB) | fwd+bwd     3.15 ms (peak      65 MB) | out err 1.6e-03 \n"}
+,{"stream_name":"stdout","time":38.135196817,"data":"   L= 2048  float32  dense: fwd    10.89 ms (peak     455 MB) | fwd+bwd    34.63 ms (peak     975 MB) | out err 0.0e+00 \n"}
+,{"stream_name":"stdout","time":41.774096735,"data":"   L= 2048  float32  tiled: fwd    44.79 ms (peak      76 MB) | fwd+bwd   184.76 ms (peak     263 MB) | out err 7.2e-07 \n"}
+,{"stream_name":"stdout","time":42.528913823,"data":"   L= 2048  float32   sdpa: fwd     2.03 ms (peak      71 MB) | fwd+bwd     8.85 ms (peak      91 MB) | out err 7.7e-07 \n"}
+,{"stream_name":"stdout","time":44.686467301,"data":"   L= 4096  float16  dense: fwd    21.14 ms (peak     867 MB) | fwd+bwd    78.88 ms (peak    1899 MB) | out err 3.1e-03 \n"}
+,{"stream_name":"stdout","time":58.998223643,"data":"   L= 4096  float16  tiled: fwd   192.20 ms (peak      92 MB) | fwd+bwd   780.33 ms (peak    1047 MB) | out err 1.4e-03 \n"}
+,{"stream_name":"stdout","time":59.613271949,"data":"   L= 4096  float16   sdpa: fwd     1.79 ms (peak      87 MB) | fwd+bwd     8.54 ms (peak     111 MB) | out err 1.4e-03 \n"}
+,{"stream_name":"stdout","time":63.068039353,"data":"   L= 4096  float32  dense: fwd    40.10 ms (peak    1667 MB) | fwd+bwd   136.25 ms (peak    3731 MB) | out err 0.0e+00 \n"}
+,{"stream_name":"stdout","time":75.848100138,"data":"   L= 4096  float32  tiled: fwd   162.52 ms (peak     132 MB) | fwd+bwd   709.79 ms (peak     831 MB) | out err 7.7e-07 \n"}
+,{"stream_name":"stdout","time":76.873282219,"data":"   L= 4096  float32   sdpa: fwd     6.01 ms (peak     123 MB) | fwd+bwd    26.66 ms (peak     163 MB) | out err 7.9e-07 \n"}
+,{"stream_name":"stdout","time":77.360727504,"data":"   L=8192 float16: dense FP32 reference does not fit (OOM) — errors not computed\n"}
+,{"stream_name":"stdout","time":80.582403832,"data":"   L= 8192  float16  dense: fwd    85.93 ms (peak    7460 MB) | fwd+bwd      nan ms (peak       0 MB) | out err nan OOM\n"}
+,{"stream_name":"stdout","time":134.53117931,"data":"   L= 8192  float16  tiled: fwd   723.95 ms (peak    4341 MB) | fwd+bwd  3033.25 ms (peak    8060 MB) | out err nan \n"}
+,{"stream_name":"stdout","time":135.655979197,"data":"   L= 8192  float16   sdpa: fwd     5.10 ms (peak    4331 MB) | fwd+bwd    26.32 ms (peak    4380 MB) | out err nan \n"}
+,{"stream_name":"stdout","time":136.083686201,"data":"   L=8192 float32: dense FP32 reference does not fit (OOM) — errors not computed\n"}
+,{"stream_name":"stdout","time":136.904366847,"data":"   L= 8192  float32  dense: fwd      nan ms (peak       0 MB) | fwd+bwd      nan ms (peak       0 MB) | out err nan OOM\n"}
+,{"stream_name":"stdout","time":185.433962458,"data":"   L= 8192  float32  tiled: fwd   620.04 ms (peak    4421 MB) | fwd+bwd  2770.16 ms (peak    7117 MB) | out err nan \n"}
+,{"stream_name":"stdout","time":187.71483857,"data":"   L= 8192  float32   sdpa: fwd    26.60 ms (peak    4403 MB) | fwd+bwd   108.54 ms (peak    4484 MB) | out err nan \n"}
+,{"stream_name":"stdout","time":187.714894354,"data":"SDPA backend actually dispatched (from profiler operator names):\n"}
+,{"stream_name":"stdout","time":187.714903806,"data":"    256_float16: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714911857,"data":"    256_float32: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714917826,"data":"    512_float16: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714923462,"data":"    512_float32: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714928866,"data":"   1024_float16: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714934334,"data":"   1024_float32: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.71494311,"data":"   2048_float16: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714947923,"data":"   2048_float32: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714951384,"data":"   4096_float16: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714954808,"data":"   4096_float32: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714958239,"data":"   8192_float16: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":187.714985281,"data":"   8192_float32: efficient (mem-efficient)   forced -\u003e {'FLASH_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'EFFICIENT_ATTENTION': 'supported', 'CUDNN_ATTENTION': 'unsupported: No available kernel. Aborting execution.', 'MATH': 'supported'}\n"}
+,{"stream_name":"stdout","time":188.863897657,"data":"[PASS] every frozen test/dev record passes the supplied generator's invariant checks\n"}
+,{"stream_name":"stdout","time":188.863948767,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":188.863955027,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":188.863958838,"data":"[PASS] frozen test = 9,216 records (1,024 per K x regime)\n"}
+,{"stream_name":"stdout","time":188.863962787,"data":"        intended: 9216\n"}
+,{"stream_name":"stdout","time":188.863965917,"data":"        actual:   9216\n"}
+,{"stream_name":"stdout","time":188.863968914,"data":"[PASS] frozen development = 2,304 records (256 per K x regime)\n"}
+,{"stream_name":"stdout","time":188.863972104,"data":"        intended: 2304\n"}
+,{"stream_name":"stdout","time":188.863975415,"data":"        actual:   2304\n"}
+,{"stream_name":"stdout","time":188.86397872,"data":"[PASS] frozen test rows reproduce make_example('test', K, regime, index) (every 97th row)\n"}
+,{"stream_name":"stdout","time":188.863982193,"data":"        intended: 0\n"}
+,{"stream_name":"stdout","time":188.86398564,"data":"        actual:   0\n"}
+,{"stream_name":"stdout","time":189.152958029,"data":"[PASS] every (K, regime) cell: 1,024 test and 256 dev sequences\n"}
+,{"stream_name":"stdout","time":189.152997896,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":189.153004867,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":189.153007361,"data":"   far  K=4: distances 128..250, distinct 123, share not divisible by 4 = 0.75\n"}
+,{"stream_name":"stdout","time":189.153009903,"data":"   near K=4: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)\n"}
+,{"stream_name":"stdout","time":189.153012319,"data":"   far  K=8: distances 128..250, distinct 123, share not divisible by 4 = 0.75\n"}
+,{"stream_name":"stdout","time":189.153014662,"data":"   near K=8: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)\n"}
+,{"stream_name":"stdout","time":189.153017039,"data":"   far  K=16: distances 128..250, distinct 123, share not divisible by 4 = 0.74\n"}
+,{"stream_name":"stdout","time":189.153019351,"data":"   near K=16: distances 3..63  (2-layer W=64 receptive field reaches 2(W-1) = 126)\n"}
+,{"stream_name":"stdout","time":189.23764031299999,"data":"example test-mixed-K4-00000 : first 12 tokens [80, 143, 78, 155, 95, 141, 118, 165, 7, 32, 19, 39] | query positions [145, 209, 223, 246] | source positions [6, 4, 0, 2] | distances [139, 205, 223, 244] | answer value IDs [165, 141, 143, 155]\n"}
+,{"stream_name":"stdout","time":189.237678691,"data":"chance: label space 1/64 = 0.0156; random choice among the K values present: 1/4=0.25, 1/8=0.125, 1/16=0.0625\n"}
+,{"stream_name":"stdout","time":189.237683823,"data":"[PASS] chunked causal linear attention == masked quadratic reference\n"}
+,{"stream_name":"stdout","time":189.237687482,"data":"        intended: max diff \u003c 1e-4\n"}
+,{"stream_name":"stdout","time":189.237691156,"data":"        actual:   2.4e-07\n"}
+,{"stream_name":"stdout","time":189.237698396,"data":"trainable parameters (identical: only the attention operator differs): {'dense': 437824, 'window': 437824, 'dilated': 437824, 'linear': 437824}\n"}
+,{"stream_name":"stdout","time":189.283175727,"data":"13 configurations x 3 seeds = 39 runs\n"}
+,{"stream_name":"stdout","time":197.740409754,"data":"   dense_K4_mixed_s6304 step  500: train loss 1.909 | dev acc 0.254\n"}
+,{"stream_name":"stdout","time":205.380315048,"data":"   dense_K4_mixed_s6304 step 1000: train loss 0.025 | dev acc 0.993\n"}
+,{"stream_name":"stdout","time":212.968936059,"data":"   dense_K4_mixed_s6304 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":220.524561581,"data":"   dense_K4_mixed_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":235.563205348,"data":"   dense_K4_mixed_s6304 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":258.049443777,"data":"   dense_K4_mixed_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":262.464257756,"data":"        dense_K4_mixed_s6304: test acc on its own setting 1.000 | 15.2 ms/update\n"}
+,{"stream_name":"stdout","time":270.461571443,"data":"   dense_K4_mixed_s6305 step  500: train loss 1.889 | dev acc 0.253\n"}
+,{"stream_name":"stdout","time":278.067007444,"data":"   dense_K4_mixed_s6305 step 1000: train loss 0.024 | dev acc 0.995\n"}
+,{"stream_name":"stdout","time":285.662888663,"data":"   dense_K4_mixed_s6305 step 1500: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":293.258469868,"data":"   dense_K4_mixed_s6305 step 2000: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":308.365547454,"data":"   dense_K4_mixed_s6305 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":330.986889288,"data":"   dense_K4_mixed_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":335.352452119,"data":"        dense_K4_mixed_s6305: test acc on its own setting 1.000 | 15.2 ms/update\n"}
+,{"stream_name":"stdout","time":343.518532649,"data":"   dense_K4_mixed_s6306 step  500: train loss 1.951 | dev acc 0.250\n"}
+,{"stream_name":"stdout","time":351.091528662,"data":"   dense_K4_mixed_s6306 step 1000: train loss 0.007 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":358.667181764,"data":"   dense_K4_mixed_s6306 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":366.259932184,"data":"   dense_K4_mixed_s6306 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":381.316089346,"data":"   dense_K4_mixed_s6306 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":403.910963431,"data":"   dense_K4_mixed_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":408.276202617,"data":"        dense_K4_mixed_s6306: test acc on its own setting 1.000 | 15.2 ms/update\n"}
+,{"stream_name":"stdout","time":417.999785647,"data":"   dense_K8_mixed_s6304 step  500: train loss 2.969 | dev acc 0.133\n"}
+,{"stream_name":"stdout","time":427.11848744,"data":"   dense_K8_mixed_s6304 step 1000: train loss 0.533 | dev acc 0.834\n"}
+,{"stream_name":"stdout","time":436.31030289,"data":"   dense_K8_mixed_s6304 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":445.396075896,"data":"   dense_K8_mixed_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":463.587972049,"data":"   dense_K8_mixed_s6304 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":490.809196968,"data":"   dense_K8_mixed_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":495.207185724,"data":"        dense_K8_mixed_s6304: test acc on its own setting 1.000 | 18.3 ms/update\n"}
+,{"stream_name":"stdout","time":504.955623409,"data":"   dense_K8_mixed_s6305 step  500: train loss 3.024 | dev acc 0.125\n"}
+,{"stream_name":"stdout","time":514.11920708,"data":"   dense_K8_mixed_s6305 step 1000: train loss 2.472 | dev acc 0.141\n"}
+,{"stream_name":"stdout","time":523.238314043,"data":"   dense_K8_mixed_s6305 step 1500: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":532.336885267,"data":"   dense_K8_mixed_s6305 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":550.537379123,"data":"   dense_K8_mixed_s6305 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":577.794556225,"data":"   dense_K8_mixed_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":582.183800491,"data":"        dense_K8_mixed_s6305: test acc on its own setting 1.000 | 18.3 ms/update\n"}
+,{"stream_name":"stdout","time":591.842948692,"data":"   dense_K8_mixed_s6306 step  500: train loss 2.883 | dev acc 0.128\n"}
+,{"stream_name":"stdout","time":601.034692519,"data":"   dense_K8_mixed_s6306 step 1000: train loss 0.415 | dev acc 0.924\n"}
+,{"stream_name":"stdout","time":610.17503538,"data":"   dense_K8_mixed_s6306 step 1500: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":619.278572483,"data":"   dense_K8_mixed_s6306 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":637.509431855,"data":"   dense_K8_mixed_s6306 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":664.82422134,"data":"   dense_K8_mixed_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":669.189964485,"data":"        dense_K8_mixed_s6306: test acc on its own setting 1.000 | 18.3 ms/update\n"}
+,{"stream_name":"stdout","time":683.423495533,"data":"   dense_K16_mixed_s6304 step  500: train loss 3.880 | dev acc 0.061\n"}
+,{"stream_name":"stdout","time":696.915246881,"data":"   dense_K16_mixed_s6304 step 1000: train loss 3.564 | dev acc 0.063\n"}
+,{"stream_name":"stdout","time":710.243145098,"data":"   dense_K16_mixed_s6304 step 1500: train loss 3.076 | dev acc 0.191\n"}
+,{"stream_name":"stdout","time":723.879809713,"data":"   dense_K16_mixed_s6304 step 2000: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":750.378841985,"data":"   dense_K16_mixed_s6304 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":790.097770075,"data":"   dense_K16_mixed_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":800.449242194,"data":"       dense_K16_mixed_s6304: test acc on its own setting 1.000 | 26.8 ms/update\n"}
+,{"stream_name":"stdout","time":814.334577156,"data":"   dense_K16_mixed_s6305 step  500: train loss 3.777 | dev acc 0.062\n"}
+,{"stream_name":"stdout","time":827.688504808,"data":"   dense_K16_mixed_s6305 step 1000: train loss 3.461 | dev acc 0.064\n"}
+,{"stream_name":"stdout","time":840.917832238,"data":"   dense_K16_mixed_s6305 step 1500: train loss 3.239 | dev acc 0.067\n"}
+,{"stream_name":"stdout","time":854.201803827,"data":"   dense_K16_mixed_s6305 step 2000: train loss 0.005 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":880.939962509,"data":"   dense_K16_mixed_s6305 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":920.780007382,"data":"   dense_K16_mixed_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":931.097165733,"data":"       dense_K16_mixed_s6305: test acc on its own setting 1.000 | 26.7 ms/update\n"}
+,{"stream_name":"stdout","time":945.24930381,"data":"   dense_K16_mixed_s6306 step  500: train loss 3.737 | dev acc 0.065\n"}
+,{"stream_name":"stdout","time":958.758266095,"data":"   dense_K16_mixed_s6306 step 1000: train loss 3.369 | dev acc 0.067\n"}
+,{"stream_name":"stdout","time":972.161527155,"data":"   dense_K16_mixed_s6306 step 1500: train loss 3.088 | dev acc 0.084\n"}
+,{"stream_name":"stdout","time":985.708795523,"data":"   dense_K16_mixed_s6306 step 2000: train loss 0.003 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1012.211425625,"data":"   dense_K16_mixed_s6306 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1051.945256962,"data":"   dense_K16_mixed_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1062.183710731,"data":"       dense_K16_mixed_s6306: test acc on its own setting 1.000 | 26.8 ms/update\n"}
+,{"stream_name":"stdout","time":1070.281066814,"data":"   dense_K16_near_s6304 step  500: train loss 3.557 | dev acc 0.081\n"}
+,{"stream_name":"stdout","time":1077.950862874,"data":"   dense_K16_near_s6304 step 1000: train loss 0.006 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1085.570184879,"data":"   dense_K16_near_s6304 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1093.18740149,"data":"   dense_K16_near_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1108.3645365,"data":"   dense_K16_near_s6304 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1131.068965758,"data":"   dense_K16_near_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1135.445506286,"data":"        dense_K16_near_s6304: test acc on its own setting 1.000 | 15.3 ms/update\n"}
+,{"stream_name":"stdout","time":1143.558449235,"data":"   dense_K16_near_s6305 step  500: train loss 3.565 | dev acc 0.078\n"}
+,{"stream_name":"stdout","time":1151.155892453,"data":"   dense_K16_near_s6305 step 1000: train loss 0.012 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1158.786507608,"data":"   dense_K16_near_s6305 step 1500: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1166.413943671,"data":"   dense_K16_near_s6305 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1181.590541207,"data":"   dense_K16_near_s6305 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1204.430217159,"data":"   dense_K16_near_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1208.776284189,"data":"        dense_K16_near_s6305: test acc on its own setting 1.000 | 15.3 ms/update\n"}
+,{"stream_name":"stdout","time":1216.914979417,"data":"   dense_K16_near_s6306 step  500: train loss 3.429 | dev acc 0.080\n"}
+,{"stream_name":"stdout","time":1224.557211306,"data":"   dense_K16_near_s6306 step 1000: train loss 0.006 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1232.127901351,"data":"   dense_K16_near_s6306 step 1500: train loss 0.002 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":1239.738196775,"data":"   dense_K16_near_s6306 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1254.980315874,"data":"   dense_K16_near_s6306 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1277.740140515,"data":"   dense_K16_near_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1282.120003775,"data":"        dense_K16_near_s6306: test acc on its own setting 1.000 | 15.3 ms/update\n"}
+,{"stream_name":"stdout","time":1290.98134981,"data":"   window_K4_near_s6304 step  500: train loss 1.678 | dev acc 0.293\n"}
+,{"stream_name":"stdout","time":1299.434475578,"data":"   window_K4_near_s6304 step 1000: train loss 0.007 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":1307.916563474,"data":"   window_K4_near_s6304 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1316.356926558,"data":"   window_K4_near_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1333.212468847,"data":"   window_K4_near_s6304 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1358.389898705,"data":"   window_K4_near_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1360.664656023,"data":"        window_K4_near_s6304: test acc on its own setting 1.000 | 16.9 ms/update\n"}
+,{"stream_name":"stdout","time":1369.495742024,"data":"   window_K4_near_s6305 step  500: train loss 1.807 | dev acc 0.266\n"}
+,{"stream_name":"stdout","time":1377.950224124,"data":"   window_K4_near_s6305 step 1000: train loss 0.005 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1386.441692884,"data":"   window_K4_near_s6305 step 1500: train loss 0.002 | dev acc 0.998\n"}
+,{"stream_name":"stdout","time":1394.946231313,"data":"   window_K4_near_s6305 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1411.822797259,"data":"   window_K4_near_s6305 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1437.008251876,"data":"   window_K4_near_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1439.287000663,"data":"        window_K4_near_s6305: test acc on its own setting 1.000 | 16.9 ms/update\n"}
+,{"stream_name":"stdout","time":1448.084731745,"data":"   window_K4_near_s6306 step  500: train loss 1.756 | dev acc 0.313\n"}
+,{"stream_name":"stdout","time":1456.542938771,"data":"   window_K4_near_s6306 step 1000: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1464.997390024,"data":"   window_K4_near_s6306 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1473.463585582,"data":"   window_K4_near_s6306 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1490.272733299,"data":"   window_K4_near_s6306 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1515.511905825,"data":"   window_K4_near_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1517.806891497,"data":"        window_K4_near_s6306: test acc on its own setting 1.000 | 16.9 ms/update\n"}
+,{"stream_name":"stdout","time":1526.743483982,"data":"   window_K8_near_s6304 step  500: train loss 2.741 | dev acc 0.146\n"}
+,{"stream_name":"stdout","time":1535.282364404,"data":"   window_K8_near_s6304 step 1000: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1543.836719994,"data":"   window_K8_near_s6304 step 1500: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1552.393229054,"data":"   window_K8_near_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1569.347310748,"data":"   window_K8_near_s6304 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1594.880532155,"data":"   window_K8_near_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1597.141634814,"data":"        window_K8_near_s6304: test acc on its own setting 1.000 | 17.1 ms/update\n"}
+,{"stream_name":"stdout","time":1606.082922516,"data":"   window_K8_near_s6305 step  500: train loss 2.701 | dev acc 0.144\n"}
+,{"stream_name":"stdout","time":1614.622049356,"data":"   window_K8_near_s6305 step 1000: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1623.191455423,"data":"   window_K8_near_s6305 step 1500: train loss 0.003 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1631.709928499,"data":"   window_K8_near_s6305 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1648.679913305,"data":"   window_K8_near_s6305 step 3000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1674.212511693,"data":"   window_K8_near_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1676.488396692,"data":"        window_K8_near_s6305: test acc on its own setting 1.000 | 17.1 ms/update\n"}
+,{"stream_name":"stdout","time":1685.451467024,"data":"   window_K8_near_s6306 step  500: train loss 2.679 | dev acc 0.147\n"}
+,{"stream_name":"stdout","time":1693.993862413,"data":"   window_K8_near_s6306 step 1000: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1702.532085766,"data":"   window_K8_near_s6306 step 1500: train loss 0.002 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1711.066190762,"data":"   window_K8_near_s6306 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1728.070919301,"data":"   window_K8_near_s6306 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1753.564430944,"data":"   window_K8_near_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1755.849817278,"data":"        window_K8_near_s6306: test acc on its own setting 1.000 | 17.1 ms/update\n"}
+,{"stream_name":"stdout","time":1764.990474302,"data":"   window_K16_near_s6304 step  500: train loss 3.398 | dev acc 0.086\n"}
+,{"stream_name":"stdout","time":1773.660943097,"data":"   window_K16_near_s6304 step 1000: train loss 0.004 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1782.317752654,"data":"   window_K16_near_s6304 step 1500: train loss 0.001 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":1791.010791821,"data":"   window_K16_near_s6304 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1808.312681197,"data":"   window_K16_near_s6304 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1834.198729626,"data":"   window_K16_near_s6304 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1836.464649706,"data":"       window_K16_near_s6304: test acc on its own setting 1.000 | 17.4 ms/update\n"}
+,{"stream_name":"stdout","time":1845.596730871,"data":"   window_K16_near_s6305 step  500: train loss 3.387 | dev acc 0.091\n"}
+,{"stream_name":"stdout","time":1854.283697241,"data":"   window_K16_near_s6305 step 1000: train loss 0.005 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":1862.970771112,"data":"   window_K16_near_s6305 step 1500: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1871.620343277,"data":"   window_K16_near_s6305 step 2000: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1888.981032979,"data":"   window_K16_near_s6305 step 3000: train loss 0.019 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1914.938722411,"data":"   window_K16_near_s6305 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1917.233502741,"data":"       window_K16_near_s6305: test acc on its own setting 1.000 | 17.4 ms/update\n"}
+,{"stream_name":"stdout","time":1926.379325905,"data":"   window_K16_near_s6306 step  500: train loss 3.309 | dev acc 0.088\n"}
+,{"stream_name":"stdout","time":1935.046126705,"data":"   window_K16_near_s6306 step 1000: train loss 0.003 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1943.729650896,"data":"   window_K16_near_s6306 step 1500: train loss 0.001 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1952.419437625,"data":"   window_K16_near_s6306 step 2000: train loss 0.001 | dev acc 0.999\n"}
+,{"stream_name":"stdout","time":1969.672109202,"data":"   window_K16_near_s6306 step 3000: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1995.620124758,"data":"   window_K16_near_s6306 step 4500: train loss 0.000 | dev acc 1.000\n"}
+,{"stream_name":"stdout","time":1997.896410566,"data":"       window_K16_near_s6306: test acc on its own setting 1.000 | 17.4 ms/update\n"}
+,{"stream_name":"stdout","time":2012.228319193,"data":"   window_K16_mixed_s6304 step  500: train loss 4.166 | dev acc 0.016\n"}
+,{"stream_name":"stdout","time":2025.971938252,"data":"   window_K16_mixed_s6304 step 1000: train loss 4.158 | dev acc 0.028\n"}
+,{"stream_name":"stdout","time":2039.509898558,"data":"   window_K16_mixed_s6304 step 1500: train loss 4.049 | dev acc 0.047\n"}
+,{"stream_name":"stdout","time":2053.141607557,"data":"   window_K16_mixed_s6304 step 2000: train loss 3.983 | dev acc 0.041\n"}
+,{"stream_name":"stdout","time":2080.304069432,"data":"   window_K16_mixed_s6304 step 3000: train loss 3.916 | dev acc 0.044\n"}
+,{"stream_name":"stdout","time":2120.881887561,"data":"   window_K16_mixed_s6304 step 4500: train loss 3.906 | dev acc 0.038\n"}
+,{"stream_name":"stdout","time":2123.175432925,"data":"      window_K16_mixed_s6304: test acc on its own setting 0.043 | 27.3 ms/update\n"}
+,{"stream_name":"stdout","time":2137.377443994,"data":"   window_K16_mixed_s6305 step  500: train loss 4.160 | dev acc 0.014\n"}
+,{"stream_name":"stdout","time":2151.0227077,"data":"   window_K16_mixed_s6305 step 1000: train loss 4.137 | dev acc 0.033\n"}
+,{"stream_name":"stdout","time":2164.653920782,"data":"   window_K16_mixed_s6305 step 1500: train loss 3.999 | dev acc 0.035\n"}
+,{"stream_name":"stdout","time":2178.250903484,"data":"   window_K16_mixed_s6305 step 2000: train loss 3.965 | dev acc 0.042\n"}
+,{"stream_name":"stdout","time":2205.460957387,"data":"   window_K16_mixed_s6305 step 3000: train loss 3.887 | dev acc 0.040\n"}
+,{"stream_name":"stdout","time":2246.324427166,"data":"   window_K16_mixed_s6305 step 4500: train loss 3.884 | dev acc 0.041\n"}
+,{"stream_name":"stdout","time":2248.625358714,"data":"      window_K16_mixed_s6305: test acc on its own setting 0.044 | 27.3 ms/update\n"}
+,{"stream_name":"stdout","time":2262.965417908,"data":"   window_K16_mixed_s6306 step  500: train loss 4.170 | dev acc 0.018\n"}
+,{"stream_name":"stdout","time":2276.608878998,"data":"   window_K16_mixed_s6306 step 1000: train loss 4.130 | dev acc 0.037\n"}
+,{"stream_name":"stdout","time":2290.179928514,"data":"   window_K16_mixed_s6306 step 1500: train loss 4.038 | dev acc 0.042\n"}
+,{"stream_name":"stdout","time":2303.795743653,"data":"   window_K16_mixed_s6306 step 2000: train loss 3.942 | dev acc 0.037\n"}
+,{"stream_name":"stdout","time":2330.967936997,"data":"   window_K16_mixed_s6306 step 3000: train loss 3.902 | dev acc 0.039\n"}
+,{"stream_name":"stdout","time":2371.503520636,"data":"   window_K16_mixed_s6306 step 4500: train loss 3.888 | dev acc 0.037\n"}
+,{"stream_name":"stdout","time":2373.805991408,"data":"      window_K16_mixed_s6306: test acc on its own setting 0.043 | 27.3 ms/update\n"}
+,{"stream_name":"stdout","time":2385.941209574,"data":"   linear_K4_mixed_s6304 step  500: train loss 2.744 | dev acc 0.239\n"}
+,{"stream_name":"stdout","time":2397.259963271,"data":"   linear_K4_mixed_s6304 step 1000: train loss 1.635 | dev acc 0.228\n"}
+,{"stream_name":"stdout","time":2408.910358441,"data":"   linear_K4_mixed_s6304 step 1500: train loss 1.560 | dev acc 0.250\n"}
+,{"stream_name":"stdout","time":2420.554324,"data":"   linear_K4_mixed_s6304 step 2000: train loss 1.480 | dev acc 0.288\n"}
+,{"stream_name":"stdout","time":2443.940917347,"data":"   linear_K4_mixed_s6304 step 3000: train loss 0.018 | dev acc 0.991\n"}
+,{"stream_name":"stdout","time":2478.118541568,"data":"   linear_K4_mixed_s6304 step 4500: train loss 0.009 | dev acc 0.995\n"}
+,{"stream_name":"stdout","time":2480.744724972,"data":"       linear_K4_mixed_s6304: test acc on its own setting 0.997 | 23.1 ms/update\n"}
+,{"stream_name":"stdout","time":2492.818925383,"data":"   linear_K4_mixed_s6305 step  500: train loss 2.159 | dev acc 0.259\n"}
+,{"stream_name":"stdout","time":2504.489035426,"data":"   linear_K4_mixed_s6305 step 1000: train loss 1.568 | dev acc 0.242\n"}
+,{"stream_name":"stdout","time":2516.129038262,"data":"   linear_K4_mixed_s6305 step 1500: train loss 1.539 | dev acc 0.248\n"}
+,{"stream_name":"stdout","time":2527.678333942,"data":"   linear_K4_mixed_s6305 step 2000: train loss 1.482 | dev acc 0.272\n"}
+,{"stream_name":"stdout","time":2550.44374914,"data":"   linear_K4_mixed_s6305 step 3000: train loss 0.045 | dev acc 0.973\n"}
+,{"stream_name":"stdout","time":2584.966535837,"data":"   linear_K4_mixed_s6305 step 4500: train loss 0.004 | dev acc 0.993\n"}
+,{"stream_name":"stdout","time":2587.598593022,"data":"       linear_K4_mixed_s6305: test acc on its own setting 0.992 | 23.1 ms/update\n"}
+,{"stream_name":"stdout","time":2599.297177811,"data":"   linear_K4_mixed_s6306 step  500: train loss 2.235 | dev acc 0.250\n"}
+,{"stream_name":"stdout","time":2611.028212482,"data":"   linear_K4_mixed_s6306 step 1000: train loss 1.583 | dev acc 0.254\n"}
+,{"stream_name":"stdout","time":2622.80175428,"data":"   linear_K4_mixed_s6306 step 1500: train loss 1.409 | dev acc 0.319\n"}
+,{"stream_name":"stdout","time":2634.452910996,"data":"   linear_K4_mixed_s6306 step 2000: train loss 0.162 | dev acc 0.935\n"}
+,{"stream_name":"stdout","time":2657.785416711,"data":"   linear_K4_mixed_s6306 step 3000: train loss 0.034 | dev acc 0.988\n"}
+,{"stream_name":"stdout","time":2692.699801574,"data":"   linear_K4_mixed_s6306 step 4500: train loss 0.003 | dev acc 0.990\n"}
+,{"stream_name":"stdout","time":2695.339753692,"data":"       linear_K4_mixed_s6306: test acc on its own setting 0.994 | 23.3 ms/update\n"}
+,{"stream_name":"stdout","time":2709.303256728,"data":"   linear_K8_mixed_s6304 step  500: train loss 4.177 | dev acc 0.020\n"}
+,{"stream_name":"stdout","time":2722.733503526,"data":"   linear_K8_mixed_s6304 step 1000: train loss 2.500 | dev acc 0.118\n"}
+,{"stream_name":"stdout","time":2736.030387623,"data":"   linear_K8_mixed_s6304 step 1500: train loss 2.272 | dev acc 0.120\n"}
+,{"stream_name":"stdout","time":2749.540372147,"data":"   linear_K8_mixed_s6304 step 2000: train loss 2.193 | dev acc 0.118\n"}
+,{"stream_name":"stdout","time":2776.149275453,"data":"   linear_K8_mixed_s6304 step 3000: train loss 0.027 | dev acc 0.989\n"}
+,{"stream_name":"stdout","time":2816.095004313,"data":"   linear_K8_mixed_s6304 step 4500: train loss 0.010 | dev acc 0.998\n"}
+,{"stream_name":"stdout","time":2818.740673857,"data":"       linear_K8_mixed_s6304: test acc on its own setting 0.999 | 26.8 ms/update\n"}
+,{"stream_name":"stdout","time":2832.675380343,"data":"   linear_K8_mixed_s6305 step  500: train loss 4.153 | dev acc 0.011\n"}
+,{"stream_name":"stdout","time":2846.034411969,"data":"   linear_K8_mixed_s6305 step 1000: train loss 2.451 | dev acc 0.128\n"}
+,{"stream_name":"stdout","time":2859.421479893,"data":"   linear_K8_mixed_s6305 step 1500: train loss 2.249 | dev acc 0.124\n"}
+,{"stream_name":"stdout","time":2872.791463286,"data":"   linear_K8_mixed_s6305 step 2000: train loss 2.151 | dev acc 0.122\n"}
+,{"stream_name":"stdout","time":2899.617888753,"data":"   linear_K8_mixed_s6305 step 3000: train loss 0.224 | dev acc 0.929\n"}
+,{"stream_name":"stdout","time":2939.485367501,"data":"   linear_K8_mixed_s6305 step 4500: train loss 0.054 | dev acc 0.992\n"}
+,{"stream_name":"stdout","time":2942.138782605,"data":"       linear_K8_mixed_s6305: test acc on its own setting 0.989 | 26.8 ms/update\n"}
+,{"stream_name":"stdout","time":2955.988254521,"data":"   linear_K8_mixed_s6306 step  500: train loss 4.150 | dev acc 0.022\n"}
+,{"stream_name":"stdout","time":2969.35096307,"data":"   linear_K8_mixed_s6306 step 1000: train loss 2.472 | dev acc 0.127\n"}
+,{"stream_name":"stdout","time":2982.703961865,"data":"   linear_K8_mixed_s6306 step 1500: train loss 2.235 | dev acc 0.127\n"}
+,{"stream_name":"stdout","time":2996.180657746,"data":"   linear_K8_mixed_s6306 step 2000: train loss 2.173 | dev acc 0.135\n"}
+,{"stream_name":"stdout","time":3022.951064728,"data":"   linear_K8_mixed_s6306 step 3000: train loss 0.054 | dev acc 0.979\n"}
+,{"stream_name":"stdout","time":3062.74680182,"data":"   linear_K8_mixed_s6306 step 4500: train loss 0.028 | dev acc 0.990\n"}
+,{"stream_name":"stdout","time":3065.3809236,"data":"       linear_K8_mixed_s6306: test acc on its own setting 0.992 | 26.8 ms/update\n"}
+,{"stream_name":"stdout","time":3081.781783827,"data":"   linear_K16_mixed_s6304 step  500: train loss 4.166 | dev acc 0.015\n"}
+,{"stream_name":"stdout","time":3097.501511714,"data":"   linear_K16_mixed_s6304 step 1000: train loss 3.571 | dev acc 0.064\n"}
+,{"stream_name":"stdout","time":3113.205347663,"data":"   linear_K16_mixed_s6304 step 1500: train loss 3.120 | dev acc 0.066\n"}
+,{"stream_name":"stdout","time":3128.793917805,"data":"   linear_K16_mixed_s6304 step 2000: train loss 2.983 | dev acc 0.061\n"}
+,{"stream_name":"stdout","time":3159.888903071,"data":"   linear_K16_mixed_s6304 step 3000: train loss 2.834 | dev acc 0.069\n"}
+,{"stream_name":"stdout","time":3206.54794886,"data":"   linear_K16_mixed_s6304 step 4500: train loss 1.784 | dev acc 0.472\n"}
+,{"stream_name":"stdout","time":3209.175893162,"data":"      linear_K16_mixed_s6304: test acc on its own setting 0.468 | 31.3 ms/update\n"}
+,{"stream_name":"stdout","time":3225.499547803,"data":"   linear_K16_mixed_s6305 step  500: train loss 4.159 | dev acc 0.014\n"}
+,{"stream_name":"stdout","time":3241.311787385,"data":"   linear_K16_mixed_s6305 step 1000: train loss 3.433 | dev acc 0.061\n"}
+,{"stream_name":"stdout","time":3256.998865734,"data":"   linear_K16_mixed_s6305 step 1500: train loss 3.139 | dev acc 0.066\n"}
+,{"stream_name":"stdout","time":3272.638947688,"data":"   linear_K16_mixed_s6305 step 2000: train loss 2.987 | dev acc 0.061\n"}
+,{"stream_name":"stdout","time":3303.766895081,"data":"   linear_K16_mixed_s6305 step 3000: train loss 2.206 | dev acc 0.335\n"}
+,{"stream_name":"stdout","time":3350.352247773,"data":"   linear_K16_mixed_s6305 step 4500: train loss 0.015 | dev acc 0.994\n"}
+,{"stream_name":"stdout","time":3352.98868104,"data":"      linear_K16_mixed_s6305: test acc on its own setting 0.995 | 31.3 ms/update\n"}
+,{"stream_name":"stdout","time":3369.310405751,"data":"   linear_K16_mixed_s6306 step  500: train loss 4.170 | dev acc 0.018\n"}
+,{"stream_name":"stdout","time":3385.073922064,"data":"   linear_K16_mixed_s6306 step 1000: train loss 3.448 | dev acc 0.064\n"}
+,{"stream_name":"stdout","time":3400.673923634,"data":"   linear_K16_mixed_s6306 step 1500: train loss 3.165 | dev acc 0.060\n"}
+,{"stream_name":"stdout","time":3416.397942862,"data":"   linear_K16_mixed_s6306 step 2000: train loss 2.984 | dev acc 0.066\n"}
+,{"stream_name":"stdout","time":3447.881523955,"data":"   linear_K16_mixed_s6306 step 3000: train loss 2.839 | dev acc 0.068\n"}
+,{"stream_name":"stdout","time":3495.05179612,"data":"   linear_K16_mixed_s6306 step 4500: train loss 0.025 | dev acc 0.994\n"}
+,{"stream_name":"stdout","time":3497.690493876,"data":"      linear_K16_mixed_s6306: test acc on its own setting 0.993 | 31.5 ms/update\n"}
+,{"stream_name":"stdout","time":3506.909701555,"data":"   dilated_K4_mixed_s6304 step  500: train loss 3.366 | dev acc 0.216\n"}
+,{"stream_name":"stdout","time":3515.63937746,"data":"   dilated_K4_mixed_s6304 step 1000: train loss 2.204 | dev acc 0.251\n"}
+,{"stream_name":"stdout","time":3524.394479118,"data":"   dilated_K4_mixed_s6304 step 1500: train loss 1.803 | dev acc 0.242\n"}
+,{"stream_name":"stdout","time":3533.182310864,"data":"   dilated_K4_mixed_s6304 step 2000: train loss 1.695 | dev acc 0.254\n"}
+,{"stream_name":"stdout","time":3550.673989394,"data":"   dilated_K4_mixed_s6304 step 3000: train loss 1.663 | dev acc 0.284\n"}
+,{"stream_name":"stdout","time":3576.966483623,"data":"   dilated_K4_mixed_s6304 step 4500: train loss 1.433 | dev acc 0.312\n"}
+,{"stream_name":"stdout","time":3579.250785004,"data":"      dilated_K4_mixed_s6304: test acc on its own setting 0.321 | 17.6 ms/update\n"}
+,{"stream_name":"stdout","time":3588.461743117,"data":"   dilated_K4_mixed_s6305 step  500: train loss 2.949 | dev acc 0.228\n"}
+,{"stream_name":"stdout","time":3597.26760964,"data":"   dilated_K4_mixed_s6305 step 1000: train loss 1.999 | dev acc 0.259\n"}
+,{"stream_name":"stdout","time":3606.064145655,"data":"   dilated_K4_mixed_s6305 step 1500: train loss 1.884 | dev acc 0.271\n"}
+,{"stream_name":"stdout","time":3614.847906781,"data":"   dilated_K4_mixed_s6305 step 2000: train loss 1.697 | dev acc 0.269\n"}
+,{"stream_name":"stdout","time":3632.335722719,"data":"   dilated_K4_mixed_s6305 step 3000: train loss 1.575 | dev acc 0.279\n"}
+,{"stream_name":"stdout","time":3658.555450761,"data":"   dilated_K4_mixed_s6305 step 4500: train loss 1.506 | dev acc 0.280\n"}
+,{"stream_name":"stdout","time":3660.815220823,"data":"      dilated_K4_mixed_s6305: test acc on its own setting 0.308 | 17.6 ms/update\n"}
+,{"stream_name":"stdout","time":3670.016843533,"data":"   dilated_K4_mixed_s6306 step  500: train loss 3.127 | dev acc 0.248\n"}
+,{"stream_name":"stdout","time":3678.793008752,"data":"   dilated_K4_mixed_s6306 step 1000: train loss 2.014 | dev acc 0.257\n"}
+,{"stream_name":"stdout","time":3687.599753818,"data":"   dilated_K4_mixed_s6306 step 1500: train loss 1.873 | dev acc 0.277\n"}
+,{"stream_name":"stdout","time":3696.408576445,"data":"   dilated_K4_mixed_s6306 step 2000: train loss 1.649 | dev acc 0.253\n"}
+,{"stream_name":"stdout","time":3713.858848234,"data":"   dilated_K4_mixed_s6306 step 3000: train loss 1.552 | dev acc 0.294\n"}
+,{"stream_name":"stdout","time":3740.041189959,"data":"   dilated_K4_mixed_s6306 step 4500: train loss 1.226 | dev acc 0.441\n"}
+,{"stream_name":"stdout","time":3742.327539238,"data":"      dilated_K4_mixed_s6306: test acc on its own setting 0.470 | 17.6 ms/update\n"}
+,{"stream_name":"stdout","time":3756.596447494,"data":"   dilated_K16_mixed_s6304 step  500: train loss 4.165 | dev acc 0.016\n"}
+,{"stream_name":"stdout","time":3770.470893255,"data":"   dilated_K16_mixed_s6304 step 1000: train loss 3.903 | dev acc 0.069\n"}
+,{"stream_name":"stdout","time":3784.053497614,"data":"   dilated_K16_mixed_s6304 step 1500: train loss 3.778 | dev acc 0.070\n"}
+,{"stream_name":"stdout","time":3797.628256526,"data":"   dilated_K16_mixed_s6304 step 2000: train loss 3.641 | dev acc 0.065\n"}
+,{"stream_name":"stdout","time":3824.89904477,"data":"   dilated_K16_mixed_s6304 step 3000: train loss 3.458 | dev acc 0.062\n"}
+,{"stream_name":"stdout","time":3865.573488774,"data":"   dilated_K16_mixed_s6304 step 4500: train loss 3.327 | dev acc 0.059\n"}
+,{"stream_name":"stdout","time":3867.838362175,"data":"     dilated_K16_mixed_s6304: test acc on its own setting 0.062 | 27.3 ms/update\n"}
+,{"stream_name":"stdout","time":3882.125337404,"data":"   dilated_K16_mixed_s6305 step  500: train loss 4.159 | dev acc 0.015\n"}
+,{"stream_name":"stdout","time":3895.821040457,"data":"   dilated_K16_mixed_s6305 step 1000: train loss 3.871 | dev acc 0.069\n"}
+,{"stream_name":"stdout","time":3909.420867571,"data":"   dilated_K16_mixed_s6305 step 1500: train loss 3.682 | dev acc 0.059\n"}
+,{"stream_name":"stdout","time":3923.037954229,"data":"   dilated_K16_mixed_s6305 step 2000: train loss 3.515 | dev acc 0.057\n"}
+,{"stream_name":"stdout","time":3950.228947986,"data":"   dilated_K16_mixed_s6305 step 3000: train loss 3.348 | dev acc 0.057\n"}
+,{"stream_name":"stdout","time":3990.873959932,"data":"   dilated_K16_mixed_s6305 step 4500: train loss 3.185 | dev acc 0.064\n"}
+,{"stream_name":"stdout","time":3993.148451581,"data":"     dilated_K16_mixed_s6305: test acc on its own setting 0.063 | 27.3 ms/update\n"}
+,{"stream_name":"stdout","time":4007.418709027,"data":"   dilated_K16_mixed_s6306 step  500: train loss 4.170 | dev acc 0.018\n"}
+,{"stream_name":"stdout","time":4021.057996529,"data":"   dilated_K16_mixed_s6306 step 1000: train loss 3.931 | dev acc 0.063\n"}
+,{"stream_name":"stdout","time":4034.723139576,"data":"   dilated_K16_mixed_s6306 step 1500: train loss 3.720 | dev acc 0.064\n"}
+,{"stream_name":"stdout","time":4048.292867893,"data":"   dilated_K16_mixed_s6306 step 2000: train loss 3.496 | dev acc 0.069\n"}
+,{"stream_name":"stdout","time":4075.769516956,"data":"   dilated_K16_mixed_s6306 step 3000: train loss 3.309 | dev acc 0.060\n"}
+,{"stream_name":"stdout","time":4116.376616745,"data":"   dilated_K16_mixed_s6306 step 4500: train loss 3.155 | dev acc 0.062\n"}
+,{"stream_name":"stdout","time":4118.626094565,"data":"     dilated_K16_mixed_s6306: test acc on its own setting 0.061 | 27.3 ms/update\n"}
+,{"stream_name":"stdout","time":4118.857981567,"data":"{\n"}
+,{"stream_name":"stdout","time":4118.858017289,"data":" \"dense\": {\n"}
+,{"stream_name":"stdout","time":4118.858023019,"data":"  \"pairs_per_head\": 32896,\n"}
+,{"stream_name":"stdout","time":4118.858027628,"data":"  \"max_positions_per_query\": 256,\n"}
+,{"stream_name":"stdout","time":4118.858031924,"data":"  \"state_bytes_per_layer_at_T\": 131072,\n"}
+,{"stream_name":"stdout","time":4118.858035981,"data":"  \"state\": \"KV cache grows with T (FP16)\"\n"}
+,{"stream_name":"stdout","time":4118.858040579,"data":" },\n"}
+,{"stream_name":"stdout","time":4118.858044599,"data":" \"window\": {\n"}
+,{"stream_name":"stdout","time":4118.858048843,"data":"  \"pairs_per_head\": 14368,\n"}
+,{"stream_name":"stdout","time":4118.858053149,"data":"  \"max_positions_per_query\": 64,\n"}
+,{"stream_name":"stdout","time":4118.858060372,"data":"  \"state_bytes_per_layer_at_T\": 32768,\n"}
+,{"stream_name":"stdout","time":4118.858064752,"data":"  \"state\": \"last 64 K/V (FP16)\"\n"}
+,{"stream_name":"stdout","time":4118.858069151,"data":" },\n"}
+,{"stream_name":"stdout","time":4118.858073254,"data":" \"dilated\": {\n"}
+,{"stream_name":"stdout","time":4118.858077771,"data":"  \"pairs_per_head\": 11344,\n"}
+,{"stream_name":"stdout","time":4118.858082052,"data":"  \"max_positions_per_query\": 64,\n"}
+,{"stream_name":"stdout","time":4118.858086182,"data":"  \"state_bytes_per_layer_at_T\": 81920,\n"}
+,{"stream_name":"stdout","time":4118.858090339,"data":"  \"state\": \"local heads keep 64, dilated heads keep the last 253 to reach offset 252\"\n"}
+,{"stream_name":"stdout","time":4118.858094771,"data":" },\n"}
+,{"stream_name":"stdout","time":4118.858099306,"data":" \"linear\": {\n"}
+,{"stream_name":"stdout","time":4118.858103472,"data":"  \"pairs_per_head\": null,\n"}
+,{"stream_name":"stdout","time":4118.858107566,"data":"  \"max_positions_per_query\": \"all (compressed)\",\n"}
+,{"stream_name":"stdout","time":4118.85811206,"data":"  \"state_bytes_per_layer_at_T\": 16896,\n"}
+,{"stream_name":"stdout","time":4118.85811648,"data":"  \"state\": \"S (32x32) + z (32) per head, FP32\"\n"}
+,{"stream_name":"stdout","time":4118.858120757,"data":" }\n"}
+,{"stream_name":"stdout","time":4118.858142484,"data":"}\n"}
+,{"stream_name":"stdout","time":4119.01026296,"data":"   T=  256                dense (SDPA causal):      0.14 ms | peak alloc   4329.2 MB\n"}
+,{"stream_name":"stdout","time":4119.164873964,"data":"   T=  256    window (SDPA + dense bool mask):      0.44 ms | peak alloc   4329.5 MB\n"}
+,{"stream_name":"stdout","time":4119.323234985,"data":"   T=  256   dilated (SDPA + dense bool mask):      0.53 ms | peak alloc   4330.4 MB\n"}
+,{"stream_name":"stdout","time":4119.504466191,"data":"   T=  256             linear (chunked state):      1.84 ms | peak alloc   4333.1 MB\n"}
+,{"stream_name":"stdout","time":4119.666403573,"data":"   T= 1024                dense (SDPA causal):      1.04 ms | peak alloc   4341.2 MB\n"}
+,{"stream_name":"stdout","time":4119.828435629,"data":"   T= 1024    window (SDPA + dense bool mask):      2.15 ms | peak alloc   4346.2 MB\n"}
+,{"stream_name":"stdout","time":4119.86737026,"data":"   T= 1024   dilated (SDPA + dense bool mask):      2.51 ms | peak alloc   4361.2 MB\n"}
+,{"stream_name":"stdout","time":4120.02996363,"data":"   T= 1024             linear (chunked state):      6.20 ms | peak alloc   4354.1 MB\n"}
+,{"stream_name":"stdout","time":4120.666615089,"data":"   T= 4096                dense (SDPA causal):     32.08 ms | peak alloc   4389.2 MB\n"}
+,{"stream_name":"stdout","time":4121.073232356,"data":"   T= 4096    window (SDPA + dense bool mask):     42.27 ms | peak alloc   4469.2 MB\n"}
+,{"stream_name":"stdout","time":4121.620460816,"data":"   T= 4096   dilated (SDPA + dense bool mask):     48.58 ms | peak alloc   4709.2 MB\n"}
+,{"stream_name":"stdout","time":4121.82250558,"data":"   T= 4096             linear (chunked state):     23.96 ms | peak alloc   4438.1 MB\n"}
+,{"stream_name":"stdout","time":4122.646233703,"data":"   T= 8192                dense (SDPA causal):     74.03 ms | peak alloc   4453.2 MB\n"}
+,{"stream_name":"stdout","time":4123.835148199,"data":"   T= 8192    window (SDPA + dense bool mask):    171.35 ms | peak alloc   4773.2 MB\n"}
+,{"stream_name":"stdout","time":4125.167184286,"data":"   T= 8192   dilated (SDPA + dense bool mask):    195.04 ms | peak alloc   5733.2 MB\n"}
+,{"stream_name":"stdout","time":4125.42452158,"data":"   T= 8192             linear (chunked state):     47.62 ms | peak alloc   4550.1 MB\n"}
+,{"stream_name":"stdout","time":4125.424546483,"data":"Note: window/dilated here build an explicit T x T boolean mask (a correctness implementation, NOT an efficient sparse kernel).\n"}
+,{"stream_name":"stdout","time":4126.419496894,"data":" impl   dtype    L  fwd.mean_ms  fwd.alloc_MB  fwd_bwd.mean_ms  fwd_bwd.alloc_MB  fwd_bwd.reserved_MB  out_err.max_abs  dq_err.max_abs  dk_err.max_abs  dv_err.max_abs status\n"}
+,{"stream_name":"stdout","time":4126.419525222,"data":"dense float16  256       0.5522       25.8867           1.7947           30.3867                 56.0           0.0020          0.0025          0.0026          0.0019    NaN\n"}
+,{"stream_name":"stdout","time":4126.41952859,"data":"tiled float16  256       1.9026       25.4551           6.3541           30.6484                 56.0           0.0020          0.0012          0.0017          0.0019    NaN\n"}
+,{"stream_name":"stdout","time":4126.419531701,"data":" sdpa float16  256       0.0939       23.0625           0.6081           24.5786                 50.0           0.0020          0.0021          0.0021          0.0018    NaN\n"}
+,{"stream_name":"stdout","time":4126.419550656,"data":"dense float32  256       0.5531       30.8984           2.0021           39.8945                 52.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419555102,"data":"tiled float32  256       1.7171       27.5801           5.6497           31.6523                 58.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419571089,"data":" sdpa float32  256       0.1786       25.3125           0.6984           27.8359                 54.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.41957558,"data":"dense float16  512       0.6736       39.0859           2.2797           56.0859                 74.0           0.0021          0.0042          0.0031          0.0023    NaN\n"}
+,{"stream_name":"stdout","time":4126.419579274,"data":"tiled float16  512       4.9140       29.7051          16.4257           48.3008                 74.0           0.0017          0.0015          0.0015          0.0021    NaN\n"}
+,{"stream_name":"stdout","time":4126.419583126,"data":" sdpa float16  512       0.1551       27.3125           0.6408           31.3438                 54.0           0.0017          0.0017          0.0015          0.0020    NaN\n"}
+,{"stream_name":"stdout","time":4126.419586799,"data":"dense float32  512       1.0796       55.1094           3.5647           89.1016                122.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419591721,"data":"tiled float32  512       4.2089       34.3262          14.9854           49.2695                 76.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419597541,"data":" sdpa float32  512       0.4427       31.8125           1.6581           37.8438                 62.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419605369,"data":"dense float16 1024       1.9209       83.8594           6.8423          149.8594                232.0           0.0020          0.0038          0.0028          0.0022    NaN\n"}
+,{"stream_name":"stdout","time":4126.419607821,"data":"tiled float16 1024      15.6373       38.3262          55.3800          105.3789                124.0           0.0014          0.0019          0.0013          0.0025    NaN\n"}
+,{"stream_name":"stdout","time":4126.419610264,"data":" sdpa float16 1024       0.2172       35.8125           0.9589           41.8770                 56.0           0.0014          0.0038          0.0022          0.0025    NaN\n"}
+,{"stream_name":"stdout","time":4126.419612703,"data":"dense float32 1024       3.2750      139.9062          10.1647          271.8906                366.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419615214,"data":"tiled float32 1024      13.0546       48.3262          50.4881          100.2539                128.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419617657,"data":" sdpa float32 1024       0.8287       44.8125           3.6201           54.9062                 76.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419620106,"data":"dense float16 2048       6.8343      246.9062          20.5888          506.9062                844.0           0.0017          0.0025          0.0026          0.0023    NaN\n"}
+,{"stream_name":"stdout","time":4126.41962255,"data":"tiled float16 2048      51.2959       56.3262         208.5948          306.0977                456.0           0.0016          0.0015          0.0016          0.0030    NaN\n"}
+,{"stream_name":"stdout","time":4126.419625077,"data":" sdpa float16 2048       0.7470       52.8125           3.1509           64.9414                204.0           0.0016          0.0017          0.0018          0.0023    NaN\n"}
+,{"stream_name":"stdout","time":4126.419627501,"data":"dense float32 2048      10.8920      455.0000          34.6267          974.9688               1356.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419648775,"data":"tiled float32 2048      44.7873       76.3262         184.7636          262.9727                388.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419654629,"data":" sdpa float32 2048       2.0261       70.8125           8.8530           91.0000                204.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419658918,"data":"dense float16 4096      21.1410      867.0000          78.8807         1899.0000               3020.0           0.0031          0.0046          0.0033          0.0023    NaN\n"}
+,{"stream_name":"stdout","time":4126.419663184,"data":"tiled float16 4096     192.2032       92.3262         780.3314         1046.5352               1158.0           0.0014          0.0014          0.0022          0.0036    NaN\n"}
+,{"stream_name":"stdout","time":4126.419667717,"data":" sdpa float16 4096       1.7933       86.8125           8.5355          111.0703                204.0           0.0014          0.0024          0.0018          0.0016    NaN\n"}
+,{"stream_name":"stdout","time":4126.419671347,"data":"dense float32 4096      40.1004     1667.1875         136.2499         3731.1250               4812.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419675,"data":"tiled float32 4096     162.5205      132.3262         709.7920          831.4102                898.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419678574,"data":" sdpa float32 4096       6.0072      122.8125          26.6648          163.1875                204.0           0.0000          0.0000          0.0000          0.0000    NaN\n"}
+,{"stream_name":"stdout","time":4126.419682199,"data":"dense float16 8192      85.9298     7459.8125              NaN               NaN                  NaN              NaN             NaN             NaN             NaN    OOM\n"}
+,{"stream_name":"stdout","time":4126.419685816,"data":"tiled float16 8192     723.9543     4340.9512        3033.2538         8060.0352              10062.0              NaN             NaN             NaN             NaN    NaN\n"}
+,{"stream_name":"stdout","time":4126.419689464,"data":" sdpa float16 8192       5.1003     4331.4375          26.3194         4379.9531               6348.0              NaN             NaN             NaN             NaN    NaN\n"}
+,{"stream_name":"stdout","time":4126.41969305,"data":"dense float32 8192          NaN           NaN              NaN               NaN                  NaN              NaN             NaN             NaN             NaN    OOM\n"}
+,{"stream_name":"stdout","time":4126.419697014,"data":"tiled float32 8192     620.0354     4420.9512        2770.1625         7116.9102               9030.0              NaN             NaN             NaN             NaN    NaN\n"}
+,{"stream_name":"stdout","time":4126.419700719,"data":" sdpa float32 8192      26.5962     4403.4375         108.5359         4484.1875               6350.0              NaN             NaN             NaN             NaN    NaN\n"}
+,{"stream_name":"stdout","time":4127.942898689,"data":"Test accuracy at the TRAINING load K (mean / std / min / max over 3 seeds):\n"}
+,{"stream_name":"stdout","time":4127.942939244,"data":"                              mean                  std                  min                  max              \n"}
+,{"stream_name":"stdout","time":4127.942942968,"data":"test_regime                    far  mixed   near    far  mixed   near    far  mixed   near    far  mixed   near\n"}
+,{"stream_name":"stdout","time":4127.94297435,"data":"arch    trainK train_regime                                                                                    \n"}
+,{"stream_name":"stdout","time":4127.942979303,"data":"dense   4      mixed         1.000  1.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":4127.942983619,"data":"        8      mixed         1.000  1.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":4127.942987486,"data":"        16     mixed         1.000  1.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":4127.942991591,"data":"               near          0.998  0.999  1.000  0.002  0.001  0.000  0.997  0.998  1.000  1.000  1.000  1.000\n"}
+,{"stream_name":"stdout","time":4127.942994985,"data":"dilated 4      mixed         0.356  0.366  0.387  0.089  0.090  0.116  0.295  0.308  0.312  0.458  0.470  0.521\n"}
+,{"stream_name":"stdout","time":4127.942998388,"data":"        16     mixed         0.062  0.062  0.066  0.000  0.001  0.001  0.062  0.061  0.065  0.062  0.063  0.068\n"}
+,{"stream_name":"stdout","time":4127.943001805,"data":"linear  4      mixed         0.995  0.994  0.995  0.002  0.002  0.003  0.994  0.992  0.992  0.997  0.997  0.998\n"}
+,{"stream_name":"stdout","time":4127.943005332,"data":"        8      mixed         0.993  0.993  0.993  0.005  0.005  0.004  0.989  0.989  0.990  0.998  0.999  0.998\n"}
+,{"stream_name":"stdout","time":4127.943008718,"data":"        16     mixed         0.821  0.819  0.815  0.300  0.304  0.307  0.474  0.468  0.460  0.995  0.995  0.994\n"}
+,{"stream_name":"stdout","time":4127.943012255,"data":"window  4      near          0.015  0.259  1.000  0.003  0.003  0.000  0.012  0.256  1.000  0.017  0.262  1.000\n"}
+,{"stream_name":"stdout","time":4127.943020995,"data":"        8      near          0.015  0.243  1.000  0.001  0.001  0.000  0.014  0.242  1.000  0.016  0.244  1.000\n"}
+,{"stream_name":"stdout","time":4127.943024202,"data":"        16     mixed         0.014  0.043  0.070  0.000  0.001  0.001  0.013  0.043  0.069  0.014  0.044  0.071\n"}
+,{"stream_name":"stdout","time":4127.943026563,"data":"               near          0.015  0.224  1.000  0.000  0.001  0.000  0.015  0.223  1.000  0.016  0.225  1.000\n"}
+,{"stream_name":"stdout","time":4129.758242467,"data":"\n"}
+,{"stream_name":"stdout","time":4129.758277385,"data":"Train-vs-test mask control (mean of seeds):\n"}
+,{"stream_name":"stdout","time":4129.758282837,"data":"                         dense  dense_with_test_time_window  window_trained\n"}
+,{"stream_name":"stdout","time":4129.758286948,"data":"K  trained_regime test                                                     \n"}
+,{"stream_name":"stdout","time":4129.758291017,"data":"4  mixed          far    1.000                        0.017             NaN\n"}
+,{"stream_name":"stdout","time":4129.758294673,"data":"                  mixed  1.000                        0.260             NaN\n"}
+,{"stream_name":"stdout","time":4129.758298428,"data":"                  near   1.000                        1.000             NaN\n"}
+,{"stream_name":"stdout","time":4129.758301907,"data":"   near           far      NaN                          NaN           0.015\n"}
+,{"stream_name":"stdout","time":4129.758305948,"data":"                  mixed    NaN                          NaN           0.259\n"}
+,{"stream_name":"stdout","time":4129.758309994,"data":"                  near     NaN                          NaN           1.000\n"}
+,{"stream_name":"stdout","time":4129.758314048,"data":"8  mixed          far    1.000                        0.015             NaN\n"}
+,{"stream_name":"stdout","time":4129.758318039,"data":"                  mixed  1.000                        0.242             NaN\n"}
+,{"stream_name":"stdout","time":4129.758338346,"data":"                  near   1.000                        1.000             NaN\n"}
+,{"stream_name":"stdout","time":4129.758342703,"data":"   near           far      NaN                          NaN           0.015\n"}
+,{"stream_name":"stdout","time":4129.758347129,"data":"                  mixed    NaN                          NaN           0.243\n"}
+,{"stream_name":"stdout","time":4129.758350892,"data":"                  near     NaN                          NaN           1.000\n"}
+,{"stream_name":"stdout","time":4129.758354751,"data":"16 mixed          far    1.000                        0.015           0.014\n"}
+,{"stream_name":"stdout","time":4129.75835833,"data":"                  mixed  1.000                        0.224           0.043\n"}
+,{"stream_name":"stdout","time":4129.758362311,"data":"                  near   1.000                        1.000           0.070\n"}
+,{"stream_name":"stdout","time":4129.758365977,"data":"   near           far    0.998                        0.016           0.015\n"}
+,{"stream_name":"stdout","time":4129.758369754,"data":"                  mixed  0.999                        0.225           0.224\n"}
+,{"stream_name":"stdout","time":4129.75837352,"data":"                  near   1.000                        1.000           1.000\n"}
+,{"stream_name":"stdout","time":4129.758377323,"data":"\n"}
+,{"stream_name":"stdout","time":4129.758380855,"data":"Dense K=16 mixed with test-time top-64 content selection: {'K16_near': 1.0, 'K16_far': 1.0, 'K16_mixed': 1.0}\n"}
+,{"stream_name":"stdout","time":4129.758384788,"data":"\n"}
+,{"stream_name":"stdout","time":4129.758388384,"data":"Measured training cost (mean per architecture):\n"}
+,{"stream_name":"stdout","time":4129.758396529,"data":"         ms_per_update  train_peak_MB    params\n"}
+,{"stream_name":"stdout","time":4129.758401267,"data":"arch                                           \n"}
+,{"stream_name":"stdout","time":4129.758405223,"data":"dense             18.9         4534.9  437824.0\n"}
+,{"stream_name":"stdout","time":4129.758408894,"data":"dilated           22.5         4534.9  437824.0\n"}
+,{"stream_name":"stdout","time":4129.758412991,"data":"linear            27.1         4583.4  437824.0\n"}
+,{"stream_name":"stdout","time":4129.758416806,"data":"window            19.7         4534.9  437824.0\n"}
+,{"stream_name":"stdout","time":4130.552893128,"data":"12/12 checks passed\n"}
+,{"stream_name":"stderr","time":4135.983498114,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4135.98352412,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4136.118332121,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4136.118357481,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4136.833590284,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4136.963201582,"data":"[NbConvertApp] Writing 832173 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4139.417225814,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4140.15548162,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":4140.155548371,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":4140.155748777,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":4140.156144147,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":4140.156372505,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":4140.156689614,"data":"[NbConvertApp] Writing 607582 bytes to __results__.html\n"}
+]
