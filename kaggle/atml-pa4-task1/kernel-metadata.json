@@ -1,0 +1,18 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/atml-pa4-task1",
+  "title": "atml-pa4-task1",
+  "code_file": "ATML_PA4_Task1_Compression.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "YOUR_KAGGLE_USERNAME/atml-pa4-0-data-setup"
+  ],
+  "model_sources": []
+}

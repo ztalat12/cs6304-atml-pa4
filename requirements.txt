@@ -1,0 +1,12 @@
+# Environment of the ATML PA4 notebooks (Kaggle GPU notebooks, Tesla T4).
+# Pinned by the assignment manual for the cache-editing experiments (used by every notebook):
+transformers==4.57.1
+huggingface_hub==0.36.2
+# From the course data repository's requirements-public.txt:
+datasets>=3,<5
+#
+# torch is NOT pinned here: use the CUDA build preinstalled on the Kaggle image.
+# Versions recorded by the runs in this repository (environment.json files and the notebook 0 log):
+#   torch 2.11.0+cu130, CUDA 13.0, Python 3.13.16, GPU Tesla T4
+#   transformers 4.57.1, huggingface_hub 0.36.2, datasets 4.8.5 (notebook 0)
+# Other packages come from the Kaggle image: numpy, pandas, matplotlib.
