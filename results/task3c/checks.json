@@ -1,0 +1,92 @@
+[
+ {
+  "label": "target and draft give identical chat-template token IDs on 142 fixed prompts",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "same EOS treatment for target and draft",
+  "intended": "(151643, 151645)",
+  "actual": "(151643, 151645)",
+  "ok": true
+ },
+ {
+  "label": "common full vocabulary (logit width) for target and draft",
+  "intended": "151936",
+  "actual": "151936",
+  "ok": true
+ },
+ {
+  "label": "batched generate() on the target samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)",
+  "intended": "[]",
+  "actual": "[]",
+  "ok": true
+ },
+ {
+  "label": "batched generate() on the draft samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)",
+  "intended": "[]",
+  "actual": "[]",
+  "ok": true
+ },
+ {
+  "label": "split prefill + cached continuation == one full forward (FP16, max |dprob|)",
+  "intended": "< 1e-2",
+  "actual": "[0.00076, 0.00199, 0.00361]",
+  "ok": true
+ },
+ {
+  "label": "after speculative rounds with rejections, cached TARGET next-token probs == fresh recomputation",
+  "intended": "< 1e-2",
+  "actual": "[1e-05, 0.00072, 0.00356]",
+  "ok": true
+ },
+ {
+  "label": "after speculative rounds with rejections, cached DRAFT next-token probs == fresh recomputation",
+  "intended": "< 1e-2",
+  "actual": "[2e-05, 0.00011, 0.00161]",
+  "ok": true
+ },
+ {
+  "label": "draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path",
+  "intended": "acceptance > 0.95, bonus rounds > 0",
+  "actual": "acceptance 0.889, bonus rounds 8",
+  "ok": false
+ },
+ {
+  "label": "gamma = 1 (one-token rounds) runs and emits exactly the cap",
+  "intended": "20",
+  "actual": "20",
+  "ok": true
+ },
+ {
+  "label": "final-round truncation: gamma = 4 with a 7-token cap emits exactly 7 tokens",
+  "intended": "7",
+  "actual": "7",
+  "ok": true
+ },
+ {
+  "label": "EOS: generation stops AT the first EOS (never continues past it); otherwise exactly the cap",
+  "intended": "True",
+  "actual": "True",
+  "ok": true
+ },
+ {
+  "label": "left-padded batched forward (used for batched generation) == unpadded single-prompt forward",
+  "intended": "max |dprob| < 1e-2",
+  "actual": "2.75e-03",
+  "ok": true
+ },
+ {
+  "label": "merged vs unmerged adapters: same next-token predictions on the fixed prompt batch",
+  "intended": "top-1 agreement >= 0.98 for every student",
+  "actual": "{'offpolicy_s6304': 1.0, 'offpolicy_s6305': 1.0, 'onpolicy_s6304': 1.0, 'onpolicy_s6305': 0.9973}",
+  "ok": true
+ },
+ {
+  "label": "every (prompt, draft, gamma, repetition) has a speculative run AND its adjacent target-only run",
+  "intended": "5760",
+  "actual": "5760",
+  "ok": true
+ }
+]

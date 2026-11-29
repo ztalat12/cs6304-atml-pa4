@@ -1,0 +1,22 @@
+{
+ "target": "Qwen/Qwen2.5-1.5B-Instruct",
+ "target_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "draft": "Qwen/Qwen2.5-0.5B-Instruct",
+ "draft_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+ "eos_ids": [
+  151643,
+  151645
+ ],
+ "pad_id": 151643,
+ "vocab": 151936,
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.1",
+ "gpu": "Tesla T4",
+ "prompt_format": "single user turn with the raw question/input, Qwen chat template, add_generation_prompt=True (as setup_data.py)",
+ "sampling": "temperature 1, top-p 1 (full softmax, no top-k)",
+ "peft": "0.17.1",
+ "checkpoint_default_repetition_penalty": {
+  "target": 1.1,
+  "draft": 1.1
+ }
+}

@@ -1,0 +1,330 @@
+[{"stream_name":"stderr","time":8.869679198,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.869735177999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.869741159,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.869745211,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.482209378,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.482238199,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.482243069999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.482247605,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":27.489291984,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":27.48933318,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.489338304,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.48934595,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.489348728,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":39.545197428,"data":"\u001b[0mcourse data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets\n"}
+,{"stream_name":"stdout","time":39.545229093,"data":"locked upstream revisions: {\n"}
+,{"stream_name":"stdout","time":39.54523364,"data":" \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":39.545237317,"data":" \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":39.545240903,"data":" \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":39.545244399,"data":" \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":39.545247723,"data":" \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":39.545251116,"data":" \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":39.545254508,"data":" \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":39.545257918,"data":"}\n"}
+,{"stream_name":"stdout","time":39.922218116,"data":"train pool: 500 GSM8K + 300 short-form | test: 60 GSM8K + 60 short-form (Counter({'familiar': 30, 'shifted': 30})) | supplied bank records: Counter({'original_draft': 3921, 'teacher': 3728})\n"}
+,{"stream_name":"stderr","time":71.526115872,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":71.526160816,"data":"I0000 00:00:1795971817.165129      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":71.728894629,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":71.728950406,"data":"I0000 00:00:1795971817.165129      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":71.728960188,"data":"\n"}
+,{"stream_name":"stderr","time":71.728962739,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":71.728965358,"data":"I0000 00:00:1795971817.165129      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":109.212483637,"data":"[PASS] target and draft give identical chat-template token IDs on 142 fixed prompts\n"}
+,{"stream_name":"stdout","time":109.212548019,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":109.212555421,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":109.212559936,"data":"[PASS] same EOS treatment for target and draft\n"}
+,{"stream_name":"stdout","time":109.212564604,"data":"        intended: (151643, 151645)\n"}
+,{"stream_name":"stdout","time":109.212569633,"data":"        actual:   (151643, 151645)\n"}
+,{"stream_name":"stdout","time":109.212574176,"data":"[PASS] common full vocabulary (logit width) for target and draft\n"}
+,{"stream_name":"stdout","time":109.212578004,"data":"        intended: 151936\n"}
+,{"stream_name":"stdout","time":109.212581841,"data":"        actual:   151936\n"}
+,{"stream_name":"stdout","time":109.212586413,"data":"[PASS] batched generate() on the target samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)\n"}
+,{"stream_name":"stdout","time":109.212591366,"data":"        intended: []\n"}
+,{"stream_name":"stdout","time":109.212596129,"data":"        actual:   []\n"}
+,{"stream_name":"stdout","time":109.212600313,"data":"[PASS] batched generate() on the draft samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)\n"}
+,{"stream_name":"stdout","time":109.212604569,"data":"        intended: []\n"}
+,{"stream_name":"stdout","time":109.212608442,"data":"        actual:   []\n"}
+,{"stream_name":"stdout","time":109.212612202,"data":"without the override, generate() would apply: ['RepetitionPenaltyLogitsProcessor']\n"}
+,{"stream_name":"stdout","time":109.212617347,"data":"{'target': 'Qwen/Qwen2.5-1.5B-Instruct', 'target_revision': '989aa7980e4cf806f80c7fef2b1adb7bc71aa306', 'draft': 'Qwen/Qwen2.5-0.5B-Instruct', 'draft_revision': '7ae557604adf67be50417f59c2c2f167def9a775', 'eos_ids': (151643, 151645), 'pad_id': 151643, 'vocab': 151936, 'torch': '2.11.0+cu130', 'transformers': '4.57.1', 'gpu': 'Tesla T4', 'prompt_format': 'single user turn with the raw question/input, Qwen chat template, add_generation_prompt=True (as setup_data.py)', 'sampling': 'temperature 1, top-p 1 (full softmax, no top-k)', 'peft': '0.17.1', 'checkpoint_default_repetition_penalty': {'target': 1.1, 'draft': 1.1}}\n"}
+,{"stream_name":"stdout","time":120.135387256,"data":"{\n"}
+,{"stream_name":"stdout","time":120.135436736,"data":" \"split_prefill_0\": 0.0007584691047668457,\n"}
+,{"stream_name":"stdout","time":120.135442655,"data":" \"cache_target_0\": 7.62939453125e-06,\n"}
+,{"stream_name":"stdout","time":120.135447557,"data":" \"cache_draft_0\": 2.2351741790771484e-05,\n"}
+,{"stream_name":"stdout","time":120.135450785,"data":" \"rounds_0\": {\n"}
+,{"stream_name":"stdout","time":120.135453713,"data":"  \"rounds\": 9,\n"}
+,{"stream_name":"stdout","time":120.135456662,"data":"  \"accepted\": 32,\n"}
+,{"stream_name":"stdout","time":120.135459529,"data":"  \"proposed\": 36,\n"}
+,{"stream_name":"stdout","time":120.135475861,"data":"  \"full_accept\": 8\n"}
+,{"stream_name":"stdout","time":120.135478446,"data":" },\n"}
+,{"stream_name":"stdout","time":120.135480655,"data":" \"split_prefill_1\": 0.0019897520542144775,\n"}
+,{"stream_name":"stdout","time":120.13548309,"data":" \"cache_target_1\": 0.0007188916206359863,\n"}
+,{"stream_name":"stdout","time":120.135485338,"data":" \"cache_draft_1\": 0.00010961294174194336,\n"}
+,{"stream_name":"stdout","time":120.135487574,"data":" \"rounds_1\": {\n"}
+,{"stream_name":"stdout","time":120.135489799,"data":"  \"rounds\": 16,\n"}
+,{"stream_name":"stdout","time":120.135492093,"data":"  \"accepted\": 25,\n"}
+,{"stream_name":"stdout","time":120.135494333,"data":"  \"proposed\": 58,\n"}
+,{"stream_name":"stdout","time":120.135496521,"data":"  \"full_accept\": 4\n"}
+,{"stream_name":"stdout","time":120.135498709,"data":" },\n"}
+,{"stream_name":"stdout","time":120.135500933,"data":" \"split_prefill_2\": 0.003606140613555908,\n"}
+,{"stream_name":"stdout","time":120.135503195,"data":" \"cache_target_2\": 0.003560483455657959,\n"}
+,{"stream_name":"stdout","time":120.135505458,"data":" \"cache_draft_2\": 0.0016128867864608765,\n"}
+,{"stream_name":"stdout","time":120.135507708,"data":" \"rounds_2\": {\n"}
+,{"stream_name":"stdout","time":120.135509986,"data":"  \"rounds\": 12,\n"}
+,{"stream_name":"stdout","time":120.135512158,"data":"  \"accepted\": 29,\n"}
+,{"stream_name":"stdout","time":120.135514327,"data":"  \"proposed\": 48,\n"}
+,{"stream_name":"stdout","time":120.135516503,"data":"  \"full_accept\": 7\n"}
+,{"stream_name":"stdout","time":120.135518781,"data":" }\n"}
+,{"stream_name":"stdout","time":120.135520914,"data":"}\n"}
+,{"stream_name":"stdout","time":120.135523089,"data":"[PASS] split prefill + cached continuation == one full forward (FP16, max |dprob|)\n"}
+,{"stream_name":"stdout","time":120.135525404,"data":"        intended: \u003c 1e-2\n"}
+,{"stream_name":"stdout","time":120.135528329,"data":"        actual:   [0.00076, 0.00199, 0.00361]\n"}
+,{"stream_name":"stdout","time":120.135530636,"data":"[PASS] after speculative rounds with rejections, cached TARGET next-token probs == fresh recomputation\n"}
+,{"stream_name":"stdout","time":120.135532981,"data":"        intended: \u003c 1e-2\n"}
+,{"stream_name":"stdout","time":120.135535228,"data":"        actual:   [1e-05, 0.00072, 0.00356]\n"}
+,{"stream_name":"stdout","time":120.135537469,"data":"[PASS] after speculative rounds with rejections, cached DRAFT next-token probs == fresh recomputation\n"}
+,{"stream_name":"stdout","time":120.135539802,"data":"        intended: \u003c 1e-2\n"}
+,{"stream_name":"stdout","time":120.135542033,"data":"        actual:   [2e-05, 0.00011, 0.00161]\n"}
+,{"stream_name":"stdout","time":121.888082126,"data":"draft = target counts: {'rounds': 9, 'proposed': 36, 'examined': 33, 'accepted': 32, 'bonus': 8, 'full_accept_rounds': 8}\n"}
+,{"stream_name":"stdout","time":121.888129236,"data":"[FAIL] draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path\n"}
+,{"stream_name":"stdout","time":121.888136889,"data":"        intended: acceptance \u003e 0.95, bonus rounds \u003e 0\n"}
+,{"stream_name":"stdout","time":121.888141012,"data":"        actual:   acceptance 0.889, bonus rounds 8\n"}
+,{"stream_name":"stdout","time":122.715979345,"data":"[PASS] gamma = 1 (one-token rounds) runs and emits exactly the cap\n"}
+,{"stream_name":"stdout","time":122.716019856,"data":"        intended: 20\n"}
+,{"stream_name":"stdout","time":122.716025203,"data":"        actual:   20\n"}
+,{"stream_name":"stdout","time":123.090890532,"data":"[PASS] final-round truncation: gamma = 4 with a 7-token cap emits exactly 7 tokens\n"}
+,{"stream_name":"stdout","time":123.090943437,"data":"        intended: 7\n"}
+,{"stream_name":"stdout","time":123.090949805,"data":"        actual:   7\n"}
+,{"stream_name":"stdout","time":141.116373926,"data":"[PASS] EOS: generation stops AT the first EOS (never continues past it); otherwise exactly the cap\n"}
+,{"stream_name":"stdout","time":141.116435151,"data":"        intended: True\n"}
+,{"stream_name":"stdout","time":141.116444194,"data":"        actual:   True\n"}
+,{"stream_name":"stdout","time":141.116449006,"data":"   7/10 short-form speculative generations ended with EOS\n"}
+,{"stream_name":"stdout","time":141.116454213,"data":"[PASS] left-padded batched forward (used for batched generation) == unpadded single-prompt forward\n"}
+,{"stream_name":"stdout","time":141.116459781,"data":"        intended: max |dprob| \u003c 1e-2\n"}
+,{"stream_name":"stdout","time":141.11646471,"data":"        actual:   2.75e-03\n"}
+,{"stream_name":"stdout","time":141.116468942,"data":"Padding note: the speculative sampler itself runs at batch 1, so it never pads.\n"}
+,{"stream_name":"stdout","time":141.961513375,"data":"Task 3A outputs: /kaggle/input/notebooks/zylah628/atml-pa4-task3a/t3_outputs | adapters: ['offpolicy_s6304', 'offpolicy_s6305', 'onpolicy_s6304', 'onpolicy_s6305']\n"}
+,{"stream_name":"stdout","time":144.103762964,"data":"   merged offpolicy_s6304: {'merge_s': 0.04109563000002936, 'max_abs_logit_diff': 0.189453125, 'max_abs_prob_diff': 0.019118070602416992, 'top1_agreement': 0.9999999701976776, 'dtype': 'torch.float16'}\n"}
+,{"stream_name":"stdout","time":146.201434426,"data":"   merged offpolicy_s6305: {'merge_s': 0.03974948600000516, 'max_abs_logit_diff': 0.2109375, 'max_abs_prob_diff': 0.01153033971786499, 'top1_agreement': 0.9999999701976776, 'dtype': 'torch.float16'}\n"}
+,{"stream_name":"stdout","time":148.407463022,"data":"   merged onpolicy_s6304: {'merge_s': 0.03883915100004742, 'max_abs_logit_diff': 0.2109375, 'max_abs_prob_diff': 0.01043689250946045, 'top1_agreement': 0.9999999701976776, 'dtype': 'torch.float16'}\n"}
+,{"stream_name":"stdout","time":150.348831511,"data":"   merged onpolicy_s6305: {'merge_s': 0.039834576000032484, 'max_abs_logit_diff': 0.2890625, 'max_abs_prob_diff': 0.01920720934867859, 'top1_agreement': 0.9973403960466385, 'dtype': 'torch.float16'}\n"}
+,{"stream_name":"stdout","time":150.348873121,"data":"[PASS] merged vs unmerged adapters: same next-token predictions on the fixed prompt batch\n"}
+,{"stream_name":"stdout","time":150.348879341,"data":"        intended: top-1 agreement \u003e= 0.98 for every student\n"}
+,{"stream_name":"stdout","time":150.348884411,"data":"        actual:   {'offpolicy_s6304': 1.0, 'offpolicy_s6305': 1.0, 'onpolicy_s6304': 1.0, 'onpolicy_s6305': 0.9973}\n"}
+,{"stream_name":"stdout","time":176.832168917,"data":"                           model  ctx  gamma      c      v  break_even_alpha\n"}
+,{"stream_name":"stdout","time":176.832204047,"data":"                        original   64      2 0.8361 0.9703            0.8756\n"}
+,{"stream_name":"stdout","time":176.832208499,"data":"                        original   64      4 0.8361 0.9643            0.9255\n"}
+,{"stream_name":"stdout","time":176.832212062,"data":"                 offpolicy_s6304   64      2 0.8445 0.9703            0.8818\n"}
+,{"stream_name":"stdout","time":176.832215544,"data":"                 offpolicy_s6304   64      4 0.8445 0.9643            0.9294\n"}
+,{"stream_name":"stdout","time":176.832218932,"data":"                 offpolicy_s6305   64      2 0.8528 0.9703            0.8877\n"}
+,{"stream_name":"stdout","time":176.832222073,"data":"                 offpolicy_s6305   64      4 0.8528 0.9643            0.9332\n"}
+,{"stream_name":"stdout","time":176.832234515,"data":"                  onpolicy_s6304   64      2 0.8421 0.9703            0.8800\n"}
+,{"stream_name":"stdout","time":176.832237291,"data":"                  onpolicy_s6304   64      4 0.8421 0.9643            0.9283\n"}
+,{"stream_name":"stdout","time":176.832240034,"data":"                  onpolicy_s6305   64      2 0.8371 0.9703            0.8764\n"}
+,{"stream_name":"stdout","time":176.832262513,"data":"                  onpolicy_s6305   64      4 0.8371 0.9643            0.9260\n"}
+,{"stream_name":"stdout","time":176.832266848,"data":"UNMERGED wrapper offpolicy_s6304   64      2 1.3042 0.9703               NaN\n"}
+,{"stream_name":"stdout","time":176.832270867,"data":"UNMERGED wrapper offpolicy_s6304   64      4 1.3042 0.9643               NaN\n"}
+,{"stream_name":"stdout","time":176.832274197,"data":"                        original  256      2 0.8237 0.9584            0.8623\n"}
+,{"stream_name":"stdout","time":176.832278293,"data":"                        original  256      4 0.8237 0.9775            0.9213\n"}
+,{"stream_name":"stdout","time":176.832282451,"data":"                 offpolicy_s6304  256      2 0.8153 0.9584            0.8561\n"}
+,{"stream_name":"stdout","time":176.83228682,"data":"                 offpolicy_s6304  256      4 0.8153 0.9775            0.9173\n"}
+,{"stream_name":"stdout","time":176.832291188,"data":"                 offpolicy_s6305  256      2 0.8310 0.9584            0.8677\n"}
+,{"stream_name":"stdout","time":176.832295351,"data":"                 offpolicy_s6305  256      4 0.8310 0.9775            0.9247\n"}
+,{"stream_name":"stdout","time":176.832298699,"data":"                  onpolicy_s6304  256      2 0.8417 0.9584            0.8754\n"}
+,{"stream_name":"stdout","time":176.83230281,"data":"                  onpolicy_s6304  256      4 0.8417 0.9775            0.9297\n"}
+,{"stream_name":"stdout","time":176.832307041,"data":"                  onpolicy_s6305  256      2 0.8462 0.9584            0.8787\n"}
+,{"stream_name":"stdout","time":176.832326863,"data":"                  onpolicy_s6305  256      4 0.8462 0.9775            0.9317\n"}
+,{"stream_name":"stdout","time":176.832330967,"data":"UNMERGED wrapper offpolicy_s6304  256      2 1.2750 0.9584               NaN\n"}
+,{"stream_name":"stdout","time":176.83233471,"data":"UNMERGED wrapper offpolicy_s6304  256      4 1.2750 0.9775               NaN\n"}
+,{"stream_name":"stdout","time":176.832338545,"data":"                        original 1024      2 0.8345 0.9634            0.8720\n"}
+,{"stream_name":"stdout","time":176.832344015,"data":"                        original 1024      4 0.8345 0.9582            0.9241\n"}
+,{"stream_name":"stdout","time":176.832347726,"data":"                 offpolicy_s6304 1024      2 0.8304 0.9634            0.8690\n"}
+,{"stream_name":"stdout","time":176.83235201,"data":"                 offpolicy_s6304 1024      4 0.8304 0.9582            0.9221\n"}
+,{"stream_name":"stdout","time":176.832356461,"data":"                 offpolicy_s6305 1024      2 0.8209 0.9634            0.8620\n"}
+,{"stream_name":"stdout","time":176.832360054,"data":"                 offpolicy_s6305 1024      4 0.8209 0.9582            0.9177\n"}
+,{"stream_name":"stdout","time":176.832363713,"data":"                  onpolicy_s6304 1024      2 0.8294 0.9634            0.8683\n"}
+,{"stream_name":"stdout","time":176.832367511,"data":"                  onpolicy_s6304 1024      4 0.8294 0.9582            0.9217\n"}
+,{"stream_name":"stdout","time":176.832371404,"data":"                  onpolicy_s6305 1024      2 0.8263 0.9634            0.8660\n"}
+,{"stream_name":"stdout","time":176.832375215,"data":"                  onpolicy_s6305 1024      4 0.8263 0.9582            0.9202\n"}
+,{"stream_name":"stdout","time":176.832385967,"data":"UNMERGED wrapper offpolicy_s6304 1024      2 1.2505 0.9634               NaN\n"}
+,{"stream_name":"stdout","time":176.832389845,"data":"UNMERGED wrapper offpolicy_s6304 1024      4 1.2505 0.9582               NaN\n"}
+,{"stream_name":"stdout","time":176.832397221,"data":"single-step medians (ms): {'original|64|1': 31.19, 'offpolicy_s6304|64|1': 31.51, 'offpolicy_s6305|64|1': 31.82, 'onpolicy_s6304|64|1': 31.42, 'onpolicy_s6305|64|1': 31.23, 'target|64|1': 37.31, 'UNMERGED wrapper offpolicy_s6304|64|1': 48.66, 'target|64|3': 36.2, 'target|64|5': 35.98, 'original|256|1': 31.03, 'offpolicy_s6304|256|1': 30.71, 'offpolicy_s6305|256|1': 31.3, 'onpolicy_s6304|256|1': 31.7, 'onpolicy_s6305|256|1': 31.87, 'target|256|1': 37.67, 'UNMERGED wrapper offpolicy_s6304|256|1': 48.03, 'target|256|3': 36.1, 'target|256|5': 36.82, 'original|1024|1': 31.98, 'offpolicy_s6304|1024|1': 31.83, 'offpolicy_s6305|1024|1': 31.47, 'onpolicy_s6304|1024|1': 31.79, 'onpolicy_s6305|1024|1': 31.67, 'target|1024|1': 38.33, 'UNMERGED wrapper offpolicy_s6304|1024|1': 47.93, 'target|1024|3': 36.93, 'target|1024|5': 36.73}\n"}
+,{"stream_name":"stdout","time":176.832405113,"data":"warm-setup first-call (ms): {'original': 38.1, 'offpolicy_s6304': 36.6, 'offpolicy_s6305': 36.9, 'onpolicy_s6304': 37.4, 'onpolicy_s6305': 36.1, 'target': 44.1, 'UNMERGED wrapper offpolicy_s6304': 54.6}\n"}
+,{"stream_name":"stdout","time":232.258832416,"data":"   diag=False rep 0: prompt 1/120 | 55s\n"}
+,{"stream_name":"stdout","time":1247.648067647,"data":"   diag=False rep 0: prompt 21/120 | 1071s\n"}
+,{"stream_name":"stdout","time":2251.062881816,"data":"   diag=False rep 0: prompt 41/120 | 2074s\n"}
+,{"stream_name":"stdout","time":3206.243966033,"data":"   diag=False rep 0: prompt 61/120 | 3029s\n"}
+,{"stream_name":"stdout","time":3537.631212426,"data":"   diag=False rep 0: prompt 81/120 | 3361s\n"}
+,{"stream_name":"stdout","time":3821.642269007,"data":"   diag=False rep 0: prompt 101/120 | 3645s\n"}
+,{"stream_name":"stdout","time":4109.530720105,"data":"   diag=False rep 1: prompt 1/120 | 3932s\n"}
+,{"stream_name":"stdout","time":5121.455012115,"data":"   diag=False rep 1: prompt 21/120 | 4944s\n"}
+,{"stream_name":"stdout","time":6122.217271548,"data":"   diag=False rep 1: prompt 41/120 | 5945s\n"}
+,{"stream_name":"stdout","time":7070.518469175,"data":"   diag=False rep 1: prompt 61/120 | 6893s\n"}
+,{"stream_name":"stdout","time":7441.287913245,"data":"   diag=False rep 1: prompt 81/120 | 7264s\n"}
+,{"stream_name":"stdout","time":7708.419343128,"data":"   diag=False rep 1: prompt 101/120 | 7531s\n"}
+,{"stream_name":"stdout","time":7959.510641217,"data":"   diag=True rep 0: prompt 1/24 | 7782s\n"}
+,{"stream_name":"stdout","time":8965.751725162,"data":"   diag=True rep 0: prompt 21/24 | 8789s\n"}
+,{"stream_name":"stdout","time":9168.341229648,"data":"   diag=True rep 1: prompt 1/24 | 8991s\n"}
+,{"stream_name":"stdout","time":10169.085486862,"data":"   diag=True rep 1: prompt 21/24 | 9992s\n"}
+,{"stream_name":"stdout","time":10317.396032582,"data":"[PASS] every (prompt, draft, gamma, repetition) has a speculative run AND its adjacent target-only run\n"}
+,{"stream_name":"stdout","time":10317.396080931,"data":"        intended: 5760\n"}
+,{"stream_name":"stdout","time":10317.396088987,"data":"        actual:   5760\n"}
+,{"stream_name":"stdout","time":10317.922423556,"data":"== Primary EOS-aware benchmark (64-token cap), all 120 prompts x 2 repetitions ==\n"}
+,{"stream_name":"stdout","time":10317.922460756,"data":"                       acc_examined  acc_proposed  mean_accept_per_round  target_passes_per_token  draft_passes_per_token    n_out  ratio_tok_s    tok_s  tok_s_target    peak_MB  peak_MB_target  eos_share  cap_share\n"}
+,{"stream_name":"stdout","time":10317.922479551,"data":"draft           gamma                                                                                                                                                                                                  \n"}
+,{"stream_name":"stdout","time":10317.922483286,"data":"offpolicy_s6304 2            0.8769        0.8338                 1.6614                   0.4219                  0.8410  40.4750       0.8871  21.6961       24.0518  8842.3822       8838.1707     0.4500     0.5500\n"}
+,{"stream_name":"stdout","time":10317.922487186,"data":"                4            0.8887        0.7747                 3.0657                   0.3173                  1.2576  40.0000       0.7966  19.6572       24.0670  8848.5322       8838.1902     0.4708     0.5292\n"}
+,{"stream_name":"stdout","time":10317.922490937,"data":"offpolicy_s6305 2            0.8857        0.8436                 1.6804                   0.4209                  0.8387  39.5208       0.8844  21.6672       24.0637  8842.2645       8838.0958     0.4542     0.5458\n"}
+,{"stream_name":"stdout","time":10317.922494792,"data":"                4            0.8925        0.7779                 3.0790                   0.3200                  1.2684  40.6708       0.7932  19.5317       24.0248  8848.5402       8838.1830     0.4625     0.5375\n"}
+,{"stream_name":"stdout","time":10317.922499233,"data":"onpolicy_s6304  2            0.8740        0.8291                 1.6495                   0.4222                  0.8403  39.8500       0.8885  21.7833       24.0721  8842.3330       8838.1109     0.4625     0.5375\n"}
+,{"stream_name":"stdout","time":10317.922503158,"data":"                4            0.8689        0.7384                 2.9202                   0.3320                  1.3151  40.1667       0.7728  19.0392       24.0553  8848.6571       8838.2512     0.4500     0.5500\n"}
+,{"stream_name":"stdout","time":10317.922506513,"data":"onpolicy_s6305  2            0.8883        0.8455                 1.6844                   0.4180                  0.8330  39.6875       0.8862  21.7258       24.0771  8842.3657       8838.2160     0.4542     0.5458\n"}
+,{"stream_name":"stdout","time":10317.922511647,"data":"                4            0.8899        0.7679                 3.0378                   0.3236                  1.2820  39.8792       0.7780  19.1330       24.0472  8848.4611       8838.1312     0.4625     0.5375\n"}
+,{"stream_name":"stdout","time":10317.922515161,"data":"original        2            0.8774        0.8337                 1.6605                   0.4207                  0.8383  40.3375       0.8852  21.6363       24.0513  8842.3936       8838.2180     0.4458     0.5542\n"}
+,{"stream_name":"stdout","time":10317.922518604,"data":"                4            0.8793        0.7542                 2.9862                   0.3226                  1.2793  39.1542       0.7789  19.1771       24.0968  8848.4208       8838.2062     0.4708     0.5292\n"}
+,{"stream_name":"stdout","time":10317.922522647,"data":"\n"}
+,{"stream_name":"stdout","time":10317.922526195,"data":"== by sub ==\n"}
+,{"stream_name":"stdout","time":10317.922529919,"data":"                      acc_examined                ratio_tok_s                target_passes_per_token               \n"}
+,{"stream_name":"stdout","time":10317.922533321,"data":"sub                       familiar   math shifted    familiar   math shifted                familiar   math shifted\n"}
+,{"stream_name":"stdout","time":10317.922536707,"data":"draft           gamma                                                                                              \n"}
+,{"stream_name":"stdout","time":10317.922540326,"data":"offpolicy_s6304 2            0.926  0.873   0.835       0.842  0.982   0.743                   0.431  0.388   0.482\n"}
+,{"stream_name":"stdout","time":10317.922544663,"data":"                4            0.930  0.891   0.843       0.718  0.916   0.637                   0.352  0.257   0.403\n"}
+,{"stream_name":"stdout","time":10317.92255261,"data":"offpolicy_s6305 2            0.939  0.875   0.854       0.843  0.981   0.732                   0.429  0.388   0.480\n"}
+,{"stream_name":"stdout","time":10317.922556107,"data":"                4            0.925  0.887   0.871       0.710  0.912   0.638                   0.364  0.259   0.398\n"}
+,{"stream_name":"stdout","time":10317.922559878,"data":"onpolicy_s6304  2            0.920  0.883   0.809       0.849  0.990   0.725                   0.431  0.382   0.493\n"}
+,{"stream_name":"stdout","time":10317.922563469,"data":"                4            0.911  0.872   0.820       0.701  0.883   0.623                   0.377  0.268   0.415\n"}
+,{"stream_name":"stdout","time":10317.922567089,"data":"onpolicy_s6305  2            0.924  0.878   0.873       0.839  0.986   0.735                   0.433  0.384   0.472\n"}
+,{"stream_name":"stdout","time":10317.922570737,"data":"                4            0.918  0.878   0.886       0.695  0.888   0.641                   0.368  0.266   0.394\n"}
+,{"stream_name":"stdout","time":10317.922574682,"data":"original        2            0.873  0.882   0.872       0.798  0.989   0.765                   0.458  0.382   0.460\n"}
+,{"stream_name":"stdout","time":10317.922578981,"data":"                4            0.871  0.885   0.876       0.620  0.907   0.682                   0.410  0.259   0.362\n"}
+,{"stream_name":"stdout","time":10317.922582689,"data":"\n"}
+,{"stream_name":"stdout","time":10317.922585842,"data":"== by len_bin ==\n"}
+,{"stream_name":"stdout","time":10317.92258921,"data":"                      acc_examined               ratio_tok_s               target_passes_per_token              \n"}
+,{"stream_name":"stdout","time":10317.922592811,"data":"len_bin                        1-8   9-32  33-64         1-8   9-32  33-64                     1-8   9-32  33-64\n"}
+,{"stream_name":"stdout","time":10317.922596552,"data":"draft           gamma                                                                                           \n"}
+,{"stream_name":"stdout","time":10317.922600206,"data":"offpolicy_s6304 2            0.910  0.825  0.870       0.688  0.878  0.983                   0.493  0.430  0.387\n"}
+,{"stream_name":"stdout","time":10317.922603824,"data":"                4            0.940  0.817  0.882       0.596  0.732  0.903                   0.433  0.325  0.263\n"}
+,{"stream_name":"stdout","time":10317.922607477,"data":"offpolicy_s6305 2            0.914  0.864  0.876       0.677  0.897  0.985                   0.495  0.415  0.386\n"}
+,{"stream_name":"stdout","time":10317.922611214,"data":"                4            0.960  0.839  0.873       0.588  0.766  0.891                   0.442  0.311  0.267\n"}
+,{"stream_name":"stdout","time":10317.922615272,"data":"onpolicy_s6304  2            0.896  0.829  0.876       0.681  0.895  0.985                   0.500  0.421  0.386\n"}
+,{"stream_name":"stdout","time":10317.922618892,"data":"                4            0.906  0.803  0.865       0.576  0.726  0.875                   0.461  0.330  0.272\n"}
+,{"stream_name":"stdout","time":10317.922622509,"data":"onpolicy_s6305  2            0.956  0.808  0.873       0.695  0.866  0.983                   0.477  0.436  0.386\n"}
+,{"stream_name":"stdout","time":10317.922626182,"data":"                4            0.978  0.790  0.869       0.610  0.703  0.876                   0.421  0.346  0.272\n"}
+,{"stream_name":"stdout","time":10317.922629709,"data":"original        2            0.927  0.816  0.867       0.703  0.855  0.980                   0.481  0.434  0.389\n"}
+,{"stream_name":"stdout","time":10317.92263331,"data":"                4            0.943  0.801  0.870       0.620  0.670  0.883                   0.418  0.356  0.269\n"}
+,{"stream_name":"stdout","time":10317.922640222,"data":"\n"}
+,{"stream_name":"stdout","time":10317.922643636,"data":"== fixed-64-token diagnostic (24 math prompts, EOS ignored for timing only) ==\n"}
+,{"stream_name":"stdout","time":10317.922647235,"data":"                       acc_examined  ratio_tok_s    tok_s  tok_s_target\n"}
+,{"stream_name":"stdout","time":10317.922650682,"data":"draft           gamma                                                  \n"}
+,{"stream_name":"stdout","time":10317.922654075,"data":"offpolicy_s6304 2            0.8689       0.9777  25.8187       26.4112\n"}
+,{"stream_name":"stdout","time":10317.922657508,"data":"                4            0.8944       0.9206  24.2848       26.3814\n"}
+,{"stream_name":"stdout","time":10317.922661211,"data":"offpolicy_s6305 2            0.8771       0.9861  26.0019       26.3690\n"}
+,{"stream_name":"stdout","time":10317.922665161,"data":"                4            0.8840       0.9051  23.8537       26.3598\n"}
+,{"stream_name":"stdout","time":10317.922668657,"data":"onpolicy_s6304  2            0.8767       0.9865  26.0750       26.4327\n"}
+,{"stream_name":"stdout","time":10317.922672287,"data":"                4            0.8709       0.8788  23.2617       26.4823\n"}
+,{"stream_name":"stdout","time":10317.922675747,"data":"onpolicy_s6305  2            0.8799       0.9921  26.2001       26.4099\n"}
+,{"stream_name":"stdout","time":10317.922679216,"data":"                4            0.8877       0.9037  23.8713       26.4200\n"}
+,{"stream_name":"stdout","time":10317.922682452,"data":"original        2            0.8823       0.9955  26.2524       26.3754\n"}
+,{"stream_name":"stdout","time":10317.922685954,"data":"                4            0.8778       0.8952  23.7191       26.4946\n"}
+,{"stream_name":"stdout","time":10317.92268936,"data":"\n"}
+,{"stream_name":"stdout","time":10317.922692604,"data":"== per-request time decomposition (s): draft proposals / target verification / accept+residual sampling / cache rollback+advance ==\n"}
+,{"stream_name":"stdout","time":10317.922696312,"data":"                       t_prefill  t_draft  t_verify  t_accept  t_cache  host_s  t_total\n"}
+,{"stream_name":"stdout","time":10317.922699919,"data":"draft           gamma                                                                  \n"}
+,{"stream_name":"stdout","time":10317.922703629,"data":"offpolicy_s6304 2         0.0789   0.9721    0.5685    0.0067   0.0019  0.0002   1.6283\n"}
+,{"stream_name":"stdout","time":10317.922707484,"data":"                4         0.0787   1.3112    0.3884    0.0056   0.0022  0.0001   1.7863\n"}
+,{"stream_name":"stdout","time":10317.922710999,"data":"offpolicy_s6305 2         0.0792   0.9464    0.5533    0.0065   0.0018  0.0002   1.5874\n"}
+,{"stream_name":"stdout","time":10317.922714522,"data":"                4         0.0790   1.3511    0.3997    0.0057   0.0024  0.0001   1.8381\n"}
+,{"stream_name":"stdout","time":10317.922718076,"data":"onpolicy_s6304  2         0.0789   0.9518    0.5583    0.0065   0.0018  0.0002   1.5976\n"}
+,{"stream_name":"stdout","time":10317.92272189,"data":"                4         0.0789   1.3632    0.4042    0.0058   0.0025  0.0001   1.8547\n"}
+,{"stream_name":"stdout","time":10317.922725511,"data":"onpolicy_s6305  2         0.0788   0.9486    0.5558    0.0065   0.0018  0.0002   1.5917\n"}
+,{"stream_name":"stdout","time":10317.922729137,"data":"                4         0.0790   1.3510    0.4000    0.0057   0.0025  0.0001   1.8383\n"}
+,{"stream_name":"stdout","time":10317.922732687,"data":"original        2         0.0790   0.9728    0.5698    0.0067   0.0020  0.0002   1.6304\n"}
+,{"stream_name":"stdout","time":10317.922736199,"data":"                4         0.0787   1.3121    0.3888    0.0056   0.0024  0.0001   1.7877\n"}
+,{"stream_name":"stdout","time":10317.922743116,"data":"\n"}
+,{"stream_name":"stdout","time":10317.922746406,"data":"== cost model (context 256): predicted vs measured speedup ==\n"}
+,{"stream_name":"stdout","time":10317.922750163,"data":"          draft  gamma  alpha_hat      c      v  predicted_S  measured_S  break_even_alpha\n"}
+,{"stream_name":"stdout","time":10317.922753817,"data":"offpolicy_s6304      2     0.8668 0.8153 0.9584       1.0113      0.8871            0.8561\n"}
+,{"stream_name":"stdout","time":10317.922757401,"data":"offpolicy_s6304      4     0.8784 0.8153 0.9775       0.9256      0.7966            0.9173\n"}
+,{"stream_name":"stdout","time":10317.922761437,"data":"offpolicy_s6305      2     0.8735 0.8310 0.9584       1.0061      0.8844            0.8677\n"}
+,{"stream_name":"stdout","time":10317.922764992,"data":"offpolicy_s6305      4     0.8727 0.8310 0.9775       0.9017      0.7932            0.9247\n"}
+,{"stream_name":"stdout","time":10317.922768438,"data":" onpolicy_s6304      2     0.8715 0.8417 0.9584       0.9959      0.8885            0.8754\n"}
+,{"stream_name":"stdout","time":10317.922772246,"data":" onpolicy_s6304      4     0.8623 0.8417 0.9775       0.8747      0.7728            0.9297\n"}
+,{"stream_name":"stdout","time":10317.922775799,"data":" onpolicy_s6305      2     0.8709 0.8462 0.9584       0.9919      0.8862            0.8787\n"}
+,{"stream_name":"stdout","time":10317.922779309,"data":" onpolicy_s6305      4     0.8669 0.8462 0.9775       0.8790      0.7780            0.9317\n"}
+,{"stream_name":"stdout","time":10317.92278285,"data":"       original      2     0.8629 0.8237 0.9584       1.0006      0.8852            0.8623\n"}
+,{"stream_name":"stdout","time":10317.922786473,"data":"       original      4     0.8675 0.8237 0.9775       0.8987      0.7789            0.9213\n"}
+,{"stream_name":"stderr","time":10317.946476153,"data":"/tmp/ipykernel_23/3392039870.py:31: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.\n"}
+,{"stream_name":"stderr","time":10317.946517112,"data":"  t = P.groupby([\"draft\", \"gamma\", by])[[\"acc_examined\", \"ratio_tok_s\", \"target_passes_per_token\"]].mean().unstack(by)\n"}
+,{"stream_name":"stderr","time":10317.946524603,"data":"\n"}
+,{"stream_name":"stderr","time":10317.946529263,"data":"/tmp/ipykernel_23/3392039870.py:31: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.\n"}
+,{"stream_name":"stderr","time":10317.946535031,"data":"  t = P.groupby([\"draft\", \"gamma\", by])[[\"acc_examined\", \"ratio_tok_s\", \"target_passes_per_token\"]].mean().unstack(by)\n"}
+,{"stream_name":"stdout","time":10318.222112562,"data":"\n"}
+,{"stream_name":"stdout","time":10318.222164447,"data":"== paired bootstrap 95% intervals over prompts ==\n"}
+,{"stream_name":"stdout","time":10318.2221706,"data":"                                                 comparison  gamma    diff      lo      hi   n\n"}
+,{"stream_name":"stdout","time":10318.222175082,"data":"       original speculative / target-only tokens-per-second      2  0.8852  0.8606  0.9087 120\n"}
+,{"stream_name":"stdout","time":10318.222179234,"data":"offpolicy_s6304 speculative / target-only tokens-per-second      2  0.8871  0.8611  0.9115 120\n"}
+,{"stream_name":"stdout","time":10318.222182704,"data":"                    offpolicy_s6304 - original: ratio_tok_s      2  0.0019 -0.0110  0.0144 120\n"}
+,{"stream_name":"stdout","time":10318.222186305,"data":"                   offpolicy_s6304 - original: acc_examined      2 -0.0005 -0.0173  0.0161 120\n"}
+,{"stream_name":"stdout","time":10318.222203704,"data":"offpolicy_s6305 speculative / target-only tokens-per-second      2  0.8844  0.8591  0.9096 120\n"}
+,{"stream_name":"stdout","time":10318.222207038,"data":"                    offpolicy_s6305 - original: ratio_tok_s      2 -0.0008 -0.0176  0.0155 120\n"}
+,{"stream_name":"stdout","time":10318.222210584,"data":"                   offpolicy_s6305 - original: acc_examined      2  0.0083 -0.0100  0.0255 120\n"}
+,{"stream_name":"stdout","time":10318.222214266,"data":" onpolicy_s6304 speculative / target-only tokens-per-second      2  0.8885  0.8623  0.9138 120\n"}
+,{"stream_name":"stdout","time":10318.222217455,"data":"                     onpolicy_s6304 - original: ratio_tok_s      2  0.0033 -0.0112  0.0180 120\n"}
+,{"stream_name":"stdout","time":10318.222220378,"data":"                    onpolicy_s6304 - original: acc_examined      2 -0.0034 -0.0204  0.0129 120\n"}
+,{"stream_name":"stdout","time":10318.222223719,"data":" onpolicy_s6305 speculative / target-only tokens-per-second      2  0.8862  0.8610  0.9108 120\n"}
+,{"stream_name":"stdout","time":10318.222226912,"data":"                     onpolicy_s6305 - original: ratio_tok_s      2  0.0011 -0.0126  0.0144 120\n"}
+,{"stream_name":"stdout","time":10318.222230255,"data":"                    onpolicy_s6305 - original: acc_examined      2  0.0109 -0.0036  0.0258 120\n"}
+,{"stream_name":"stdout","time":10318.222233218,"data":"              onpolicy_s6304 - offpolicy_s6304: ratio_tok_s      2  0.0014 -0.0089  0.0122 120\n"}
+,{"stream_name":"stdout","time":10318.222237067,"data":"             onpolicy_s6304 - offpolicy_s6304: acc_examined      2 -0.0029 -0.0180  0.0114 120\n"}
+,{"stream_name":"stdout","time":10318.222240322,"data":"              onpolicy_s6305 - offpolicy_s6305: ratio_tok_s      2  0.0018 -0.0102  0.0151 120\n"}
+,{"stream_name":"stdout","time":10318.222243795,"data":"             onpolicy_s6305 - offpolicy_s6305: acc_examined      2  0.0026 -0.0099  0.0172 120\n"}
+,{"stream_name":"stdout","time":10318.222247005,"data":"       original speculative / target-only tokens-per-second      4  0.7789  0.7475  0.8096 120\n"}
+,{"stream_name":"stdout","time":10318.222250514,"data":"offpolicy_s6304 speculative / target-only tokens-per-second      4  0.7966  0.7653  0.8293 120\n"}
+,{"stream_name":"stdout","time":10318.222254079,"data":"                    offpolicy_s6304 - original: ratio_tok_s      4  0.0177 -0.0003  0.0369 120\n"}
+,{"stream_name":"stdout","time":10318.222258581,"data":"                   offpolicy_s6304 - original: acc_examined      4  0.0094 -0.0011  0.0202 120\n"}
+,{"stream_name":"stdout","time":10318.22226247,"data":"offpolicy_s6305 speculative / target-only tokens-per-second      4  0.7932  0.7614  0.8248 120\n"}
+,{"stream_name":"stdout","time":10318.222265902,"data":"                    offpolicy_s6305 - original: ratio_tok_s      4  0.0143 -0.0062  0.0360 120\n"}
+,{"stream_name":"stdout","time":10318.222269395,"data":"                   offpolicy_s6305 - original: acc_examined      4  0.0132  0.0007  0.0264 120\n"}
+,{"stream_name":"stdout","time":10318.222272968,"data":" onpolicy_s6304 speculative / target-only tokens-per-second      4  0.7728  0.7425  0.8049 120\n"}
+,{"stream_name":"stdout","time":10318.22227659,"data":"                     onpolicy_s6304 - original: ratio_tok_s      4 -0.0060 -0.0273  0.0153 120\n"}
+,{"stream_name":"stdout","time":10318.222280163,"data":"                    onpolicy_s6304 - original: acc_examined      4 -0.0104 -0.0246  0.0034 120\n"}
+,{"stream_name":"stdout","time":10318.222284069,"data":" onpolicy_s6305 speculative / target-only tokens-per-second      4  0.7780  0.7473  0.8083 120\n"}
+,{"stream_name":"stdout","time":10318.222287767,"data":"                     onpolicy_s6305 - original: ratio_tok_s      4 -0.0008 -0.0201  0.0214 120\n"}
+,{"stream_name":"stdout","time":10318.222307998,"data":"                    onpolicy_s6305 - original: acc_examined      4  0.0105 -0.0039  0.0270 120\n"}
+,{"stream_name":"stdout","time":10318.222312092,"data":"              onpolicy_s6304 - offpolicy_s6304: ratio_tok_s      4 -0.0237 -0.0369 -0.0107 120\n"}
+,{"stream_name":"stdout","time":10318.22231575,"data":"             onpolicy_s6304 - offpolicy_s6304: acc_examined      4 -0.0198 -0.0325 -0.0087 120\n"}
+,{"stream_name":"stdout","time":10318.222321841,"data":"              onpolicy_s6305 - offpolicy_s6305: ratio_tok_s      4 -0.0151 -0.0265 -0.0028 120\n"}
+,{"stream_name":"stdout","time":10318.222325787,"data":"             onpolicy_s6305 - offpolicy_s6305: acc_examined      4 -0.0027 -0.0113  0.0071 120\n"}
+,{"stream_name":"stdout","time":10318.801274384,"data":"\n"}
+,{"stream_name":"stdout","time":10318.801337123,"data":"== matched-prompt speculative continuations (pre-fixed: first math and first shifted prompt, gamma = 4, repetition 0) ==\n"}
+,{"stream_name":"stdout","time":10318.801343073,"data":"   GSM8K-0000         original target_only: 64 tokens, stop=length, accepted nan of nan examined | ' eggs Janet eats and how many she sells.\\n3. Calculate the amount of money she makes per day from selling the eggs.\\n\\nStep'\n"}
+,{"stream_name":"stdout","time":10318.801347965,"data":"   GSM8K-0000         original        spec: 64 tokens, stop=length, accepted 46.0 of 55.0 examined | '2. Determine the number of eggs that are eaten for breakfast.\\n3. Determine the number of eggs that are used to bake muff'\n"}
+,{"stream_name":"stdout","time":10318.801351899,"data":"   GSM8K-0000  offpolicy_s6304 target_only: 64 tokens, stop=length, accepted nan of nan examined | ' eggs Janet eats and how many she sells.\\n3. Calculate the amount of money she makes per day from selling the eggs.\\n\\nStep'\n"}
+,{"stream_name":"stdout","time":10318.80135613,"data":"   GSM8K-0000  offpolicy_s6304        spec: 64 tokens, stop=length, accepted 46.0 of 56.0 examined | ' number of eggs she consumes for breakfast and the number she bakes for her friends.\\n\\nJanet’s ducks lay 16 eggs per day.'\n"}
+,{"stream_name":"stdout","time":10318.801360794,"data":"   GSM8K-0000  offpolicy_s6305 target_only: 64 tokens, stop=length, accepted nan of nan examined | ' eggs Janet eats and how many she sells.\\n3. Calculate the amount of money she makes per day from selling the eggs.\\n\\nStep'\n"}
+,{"stream_name":"stdout","time":10318.801364481,"data":"   GSM8K-0000  offpolicy_s6305        spec: 64 tokens, stop=length, accepted 43.0 of 56.0 examined | \"r of eggs she consumes herself and the number given to her friends for baking.\\n\\nJanet's ducks lay 16 eggs per day. Since\"\n"}
+,{"stream_name":"stdout","time":10318.801369011,"data":"   GSM8K-0000   onpolicy_s6304 target_only: 64 tokens, stop=length, accepted nan of nan examined | ' eggs Janet eats and how many she sells.\\n3. Calculate the amount of money she makes per day from selling the eggs.\\n\\nStep'\n"}
+,{"stream_name":"stdout","time":10318.801373299,"data":"   GSM8K-0000   onpolicy_s6304        spec: 64 tokens, stop=length, accepted 46.0 of 57.0 examined | ' eggs used for breakfast and to bake muffins for her friends.\\n\\n1. Calculate the total number of eggs laid each day:\\n   \\\\'\n"}
+,{"stream_name":"stdout","time":10318.801378532,"data":"   GSM8K-0000   onpolicy_s6305 target_only: 64 tokens, stop=length, accepted nan of nan examined | ' eggs Janet eats and how many she sells.\\n3. Calculate the amount of money she makes per day from selling the eggs.\\n\\nStep'\n"}
+,{"stream_name":"stdout","time":10318.80138294,"data":"   GSM8K-0000   onpolicy_s6305        spec: 64 tokens, stop=length, accepted 47.0 of 57.0 examined | 'f eggs she eats or uses for muffins, leaving her with the eggs to sell.\\n\\n1. Calculate the total number of eggs laid each'\n"}
+,{"stream_name":"stdout","time":10318.801399759,"data":"   SHORT-shifted-0000         original target_only: 2 tokens, stop=eos, accepted nan of nan examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801403794,"data":"   SHORT-shifted-0000         original        spec: 2 tokens, stop=eos, accepted 4.0 of 4.0 examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801407266,"data":"   SHORT-shifted-0000  offpolicy_s6304 target_only: 2 tokens, stop=eos, accepted nan of nan examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801410707,"data":"   SHORT-shifted-0000  offpolicy_s6304        spec: 2 tokens, stop=eos, accepted 4.0 of 4.0 examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801414239,"data":"   SHORT-shifted-0000  offpolicy_s6305 target_only: 2 tokens, stop=eos, accepted nan of nan examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801417404,"data":"   SHORT-shifted-0000  offpolicy_s6305        spec: 2 tokens, stop=eos, accepted 4.0 of 4.0 examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801420769,"data":"   SHORT-shifted-0000   onpolicy_s6304 target_only: 2 tokens, stop=eos, accepted nan of nan examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801424342,"data":"   SHORT-shifted-0000   onpolicy_s6304        spec: 2 tokens, stop=eos, accepted 4.0 of 4.0 examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801427724,"data":"   SHORT-shifted-0000   onpolicy_s6305 target_only: 2 tokens, stop=eos, accepted nan of nan examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801431117,"data":"   SHORT-shifted-0000   onpolicy_s6305        spec: 2 tokens, stop=eos, accepted 4.0 of 4.0 examined | 'October'\n"}
+,{"stream_name":"stdout","time":10318.801434501,"data":"14/15 checks passed\n"}
+,{"stream_name":"stderr","time":10325.002213553,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10325.002251412,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10325.156006223,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10325.156042423,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10325.950799697,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":10326.062423847,"data":"[NbConvertApp] Writing 340200 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":10328.530611645,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10329.315237383,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":10329.315278857,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10329.315727269,"data":"[NbConvertApp] Writing 734305 bytes to __results__.html\n"}
+]

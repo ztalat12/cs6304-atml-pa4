@@ -1,0 +1,30 @@
+{
+ "offpolicy_s6304": {
+  "merge_s": 0.04109563000002936,
+  "max_abs_logit_diff": 0.189453125,
+  "max_abs_prob_diff": 0.019118070602416992,
+  "top1_agreement": 0.9999999701976776,
+  "dtype": "torch.float16"
+ },
+ "offpolicy_s6305": {
+  "merge_s": 0.03974948600000516,
+  "max_abs_logit_diff": 0.2109375,
+  "max_abs_prob_diff": 0.01153033971786499,
+  "top1_agreement": 0.9999999701976776,
+  "dtype": "torch.float16"
+ },
+ "onpolicy_s6304": {
+  "merge_s": 0.03883915100004742,
+  "max_abs_logit_diff": 0.2109375,
+  "max_abs_prob_diff": 0.01043689250946045,
+  "top1_agreement": 0.9999999701976776,
+  "dtype": "torch.float16"
+ },
+ "onpolicy_s6305": {
+  "merge_s": 0.039834576000032484,
+  "max_abs_logit_diff": 0.2890625,
+  "max_abs_prob_diff": 0.01920720934867859,
+  "top1_agreement": 0.9973403960466385,
+  "dtype": "torch.float16"
+ }
+}
