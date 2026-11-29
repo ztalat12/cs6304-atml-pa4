@@ -70,7 +70,48 @@ Generated from the files in this repository by a script; every row below was che
 | task 2 C | `paired_bootstrap.csv` | **present** |  |
 | task 2 C | `per_prompt_long.csv` | **present** |  |
 | task 2 C | 2 figures | **present** | C_accuracy_by_factor.png, C_selection_masks.png |
-| task 3 | Task 3 (distillation for speculative decoding) | **not done** | not done yet; its data (GSM8K rows, prefix banks) are prepared |
+| task 3A | `environment.json` | **present** |  |
+| task 3A | `checks.json` | **failed** | 25/26 checks ok |
+| task 3A | Markov χ² test, 100,000 sequences (correct samplers not rejected, wrong sampler rejected) | **present** | 5 correct samplers p = 0.083–0.988; wrong sampler χ² = 19303, p = 0 |
+| task 3A | `toy_joint_sequence_probabilities.csv` | **present** |  |
+| task 3A | `real_model_checks.json` | **present** |  |
+| task 3A | `teacher_collection.json` | **present** |  |
+| task 3A | `distillation_summary.csv` | **present** |  |
+| task 3A | `train_*.json`: 4 students, each exactly 30,000 math + 10,000 short-form teacher-scored tokens | **present** | 4/4 |
+| task 3A | `adapters/`: 4 LoRA adapters (weights + config, kept in git) | **present** | 4/4, 16.6 MB |
+| task 3A | figure | **present** | T3_distillation_curves.png |
+| task 3A | check not ok | **failed** | draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path — intended: acceptance > 0.95, bonus rounds > 0 — actual: acceptance 0.889, bonus rounds 8 |
+| task 3B | `checks.json` | **failed** | 14/15 checks ok |
+| task 3B | `merge_checks.json`: 4 merged drafts vs unmerged | **present** | top-1 agreement ≥ 0.9973, max |Δlogit| ≤ 0.289 |
+| task 3B | `prefix_banks_generated.jsonl.gz` (exact-speculative, our temperature-1 teacher, 4 student banks) | **present** |  |
+| task 3B | `bank_metrics.csv`: every draft on every bank | **present** | 8 banks: exact_spec_original_gamma4, original_draft, student_offpolicy_s6304, student_offpolicy_s6305, student_onpolicy_s6304, student_onpolicy_s6305, teacher, teacher_T1_ours |
+| task 3B | `bank_metrics_main_table.csv` | **present** |  |
+| task 3B | `bank_exp_accept_by_sub.csv` | **present** |  |
+| task 3B | `bank_exp_accept_by_bin.csv` | **present** |  |
+| task 3B | `bank_seed_dispersion.csv` | **present** |  |
+| task 3B | `consistency_spec_vs_teacher.csv` | **present** |  |
+| task 3B | `standalone_accuracy.jsonl` | **present** |  |
+| task 3B | `standalone_accuracy_summary.csv` | **present** |  |
+| task 3B | figure | **present** | T3_bank_alignment.png |
+| task 3B | check not ok | **failed** | draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path — intended: acceptance > 0.95, bonus rounds > 0 — actual: acceptance 0.889, bonus rounds 8 |
+| task 3C | `checks.json` | **failed** | 14/15 checks ok |
+| task 3C | `spec_bench.jsonl`: 5 drafts × γ ∈ {2, 4} × 2 repetitions × (120 prompts + 24 fixed-64 prompts), speculative + adjacent target-only | **present** | 5760 runs |
+| task 3C | `isolated_costs.json` | **present** |  |
+| task 3C | `cost_model_c_v_breakeven.csv` | **present** |  |
+| task 3C | `spec_main_table.csv` | **present** |  |
+| task 3C | `spec_by_sub.csv` | **present** |  |
+| task 3C | `spec_by_len_bin.csv` | **present** |  |
+| task 3C | `spec_fixed64_diagnostic.csv` | **present** |  |
+| task 3C | `spec_time_decomposition.csv` | **present** |  |
+| task 3C | `spec_predicted_vs_measured.csv` | **present** |  |
+| task 3C | `spec_bootstrap.csv` | **present** |  |
+| task 3C | `spec_bench_paired.csv` | **present** |  |
+| task 3C | `merge_checks.json` | **present** |  |
+| task 3C | figure | **present** | T3_speculative_benchmark.png |
+| task 3C | check not ok | **failed** | draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path — intended: acceptance > 0.95, bonus rounds > 0 — actual: acceptance 0.889, bonus rounds 8 |
+| task 3D | `expected_vs_empirical_acceptance.csv` | **present** |  |
+| task 3D | `amortised_cost.csv` | **present** |  |
+| task 3D | `T3_expected_vs_empirical.png` | **present** |  |
 
 ## Archive
 

@@ -4,9 +4,11 @@ transformers==4.57.1
 huggingface_hub==0.36.2
 # From the course data repository's requirements-public.txt:
 datasets>=3,<5
+# Task 3 (LoRA adapters), as installed by the Task 3 notebooks:
+peft==0.17.1
 #
 # torch is NOT pinned here: use the CUDA build preinstalled on the Kaggle image.
 # Versions recorded by the runs in this repository (environment.json files and the notebook 0 log):
 #   torch 2.11.0+cu130, CUDA 13.0, Python 3.13.16, GPU Tesla T4
 #   transformers 4.57.1, huggingface_hub 0.36.2, datasets 4.8.5 (notebook 0)
-# Other packages come from the Kaggle image: numpy, pandas, matplotlib.
+# Other packages come from the Kaggle image: numpy, pandas, matplotlib, scipy (Task 3 chi-square test).

@@ -10,7 +10,7 @@ supplied by the course data repository, prepared with that repository's own scri
 | Task 2 B — associative recall (B1, B2) | run |
 | Task 2 B3 — controlled intervention | run (reachable-first curriculum at K = 16 for the window and local/dilated models) |
 | Task 2 C — KV-cache compression | run |
-| Task 3 — draft-model distillation for speculative decoding | **not done yet** (its data, including the prefix banks, are prepared) |
+| Task 3 — draft-model distillation for speculative decoding | run (3A sampler + distillation, 3B alignment + accuracy, 3C speculative benchmark, 3D joint analysis) |
 
 [`STATUS.md`](STATUS.md) lists every required output as present / missing / failed, checked against the files.
 
@@ -25,12 +25,17 @@ results/task2ab/           Task 2 A+B outputs (t2ab_outputs/), incl. the 39 fina
 results/task2c/            Task 2 C outputs (t2c_outputs/)
 results/task2b_diagnostic/ Task 2 B diagnostic (not a PA4 condition): mask checks, near-only dilated runs
 results/task2b3/           Task 2 B3 outputs (t2b3_outputs/), incl. the 6 final checkpoints
+results/task3a/            Task 3A outputs (t3_outputs/): sampler tests, teacher collection, training logs, the 4 LoRA adapters
+results/task3b/            Task 3B outputs (t3b_outputs/): generated prefix banks, bank metrics, consistency control, accuracy
+results/task3c/            Task 3C outputs (t3c_outputs/): speculative benchmark, cost model, time decomposition
+results/task3d/            Task 3D outputs (t3d_outputs/): expected vs empirical acceptance, amortised cost
 archive/superseded_task1_selfbuilt_data/   an earlier Task 1 run on self-built data: NOT for reporting (see its NOTE.md)
 requirements.txt           dependency specification
 STATUS.md                  completeness of every required output
 ```
 
-Raw datasets and model weights are not committed (`.gitignore`). The IDs and windows actually used are recorded instead:
+Raw datasets and model weights are not committed (`.gitignore`), except the four Task 3 LoRA adapters (4.35 MB each; merged
+checkpoints are rebuilt by merging them into the base model at the locked revision). The IDs and windows actually used are recorded instead:
 `results/task1/manifests/data_used.json` (Task 1 calibration/development rows, evaluation windows, HellaSwag rows),
 `results/task2ab/mqar_sets.json` and `results/task2c/prompt_lengths.json` (Task 2 uses the frozen files bundled in the course
 repository at the commit below), and `results/data_setup/data_files_sha256.json` (SHA-256 of every prepared data file).
@@ -44,6 +49,10 @@ repository at the commit below), and `results/data_setup/data_files_sha256.json`
 | [`ATML_PA4_Task2_AB_Attention_MQAR.ipynb`](notebooks/ATML_PA4_Task2_AB_Attention_MQAR.ipynb) | Part A: dense, tiled online-softmax and SDPA causal attention (correctness, gradients, latency, memory, dispatched backend). Part B: two-layer Transformers trained from scratch on the supplied MQAR data (dense, sliding window, ELU+1 linear, local/dilated) for seeds 6304–6306, test-time mask controls, theoretical vs measured costs. |
 | [`ATML_PA4_Task2_B_Diagnostic.ipynb`](notebooks/ATML_PA4_Task2_B_Diagnostic.ipynb) | Not a PA4 condition. Built from the Task 2 A+B notebook's own cells: checks that the window and dilated masks give exactly the manual's access sets, trains the same local/dilated model on near-only data (seed 6304, K = 4 and 16), and evaluates the trained dense models with the dilated mask imposed at test time only. It shows that the B1/B2 failures to learn are not a code bug. |
 | [`ATML_PA4_Task2_B3_Curriculum.ipynb`](notebooks/ATML_PA4_Task2_B3_Curriculum.ipynb) | B3, the controlled intervention: a reachable-first curriculum at K = 16 (near-only examples for updates 1–1,000, a linear ramp to mixed by 2,000, then the baseline's mixed examples) for the W = 64 window and local/dilated models, seeds 6304–6306, with everything else as in B1/B2. Writes its prediction before training, then compares with the B1/B2 baselines. |
+| [`ATML_PA4_Task3A_Sampler_Distillation.ipynb`](notebooks/ATML_PA4_Task3A_Sampler_Distillation.ipynb) | Task 3 Steps 1, 3, 4: the exact speculative sampler (one implementation for a toy Markov chain and the real models) with the 100,000-sequence χ² test and its negative control, real-model cache / EOS / truncation / padding checks; the frozen teacher-response collection; off-policy and on-policy forward-KL LoRA distillation of `Qwen2.5-0.5B-Instruct` toward `Qwen2.5-1.5B-Instruct`, seeds 6304 and 6305, 40,000 teacher-scored tokens each. |
+| [`ATML_PA4_Task3B_Alignment_Accuracy.ipynb`](notebooks/ATML_PA4_Task3B_Alignment_Accuracy.ipynb) | Steps 5 and 7a: merges every adapter into a fresh FP16 backbone (merged vs unmerged check); generates the exact-speculative bank, a pure temperature-1 teacher bank and each student's own rollout bank; forward / reverse KL, TV, greedy agreement and expected acceptance of every draft on every bank at identical prefixes; the speculative-vs-teacher consistency control; standalone accuracy of every draft. |
+| [`ATML_PA4_Task3C_Speculative_Benchmark.ipynb`](notebooks/ATML_PA4_Task3C_Speculative_Benchmark.ipynb) | Steps 2 and 6: isolated single-step costs (c, v_γ, break-even α), the EOS-aware 64-token benchmark of the original and four merged drafts at γ = 2, 4 with two paired repetitions and an adjacent target-only run each, the fixed-64-token diagnostic, the four-part time decomposition, predicted vs measured speedup, paired bootstrap intervals. Resumes from its own attached output. |
+| [`ATML_PA4_Task3D_Joint_Analysis.ipynb`](notebooks/ATML_PA4_Task3D_Joint_Analysis.ipynb) | Step 7 (CPU): expected acceptance on the common banks vs empirical acceptance along speculative trajectories, and the amortised deployment break-even including distillation and merging cost. |
 | [`ATML_PA4_Task2_C_KVcache.ipynb`](notebooks/ATML_PA4_Task2_C_KVcache.ipynb) | Part C on `Qwen/Qwen2.5-1.5B-Instruct`: validated cache editing, then sink+recent and question-aware FP16 eviction, token-wise and KIVI-layout INT4, and an FP16/INT2 hybrid, all at one matched INT4 byte budget per prompt on the 180 frozen retrieval prompts; packed-cache encode/decode benchmark. |
 
 ## Data: course repository and locked revisions
@@ -73,6 +82,8 @@ Every notebook: **Accelerator GPU T4, Internet ON, *Save Version → Save & Run 
 2. **Then the task notebooks.** For Task 1, Task 2 A+B and Task 2 C: *Add Input → Your Work →* the output of notebook 0, then
    run. Task 2 A+B and Task 2 C can run at the same time (Kaggle allows two GPU sessions).
    **Task 2 B3** and the Task 2 B diagnostic also need the output of Task 2 A+B (the B1/B2 baselines) as a second input.
+   **Task 3:** 3A needs notebook 0's output; 3B and 3C also need 3A's output (they can run together); 3D runs on CPU with the
+   outputs of 3A, 3B and 3C. If a 3A/3B/3C session stops early, attach its own output as an extra input and run it again.
 3. Download each notebook's output folder (`t1_outputs/`, `t2ab_outputs/`, `t2c_outputs/`) into `results/task1`,
    `results/task2ab`, `results/task2c`.
 
@@ -91,6 +102,10 @@ Runs that produced the committed results:
 | Task 2 C — KV cache | `atml-pa4-task2-c` | 2 | 25 min | `results/task2c/` |
 | Task 2 B diagnostic (not a PA4 condition) | `atml-pa4-task2-b-diag` | 1 | 3 min | `results/task2b_diagnostic/` |
 | Task 2 B3 — curriculum intervention | `atml-pa4-task2-b3` | 1 | 13 min | `results/task2b3/` |
+| Task 3A — exact sampler, distillation | `atml-pa4-task3a` | 1 | 1.5 h | `results/task3a/` |
+| Task 3B — alignment on prefix banks, standalone accuracy | `atml-pa4-task3b` | 1 | 35 min | `results/task3b/` |
+| Task 3C — speculative benchmark, cost model | `atml-pa4-task3c` | 1 | 2.9 h | `results/task3c/` |
+| Task 3D — joint analysis (CPU) | `atml-pa4-task3d` | 1 | 0 min | `results/task3d/` |
 
 `atml-pa4-task2-c` version 1 is superseded by version 2. Its packed-cache benchmark ran decode steps with autograd enabled and
 completed only one of the four required shapes. All its accuracy results were identical to version 2.
@@ -121,6 +136,14 @@ Each change is a separate commit on this branch.
     sequences, the same IDs as Wanda/AWQ.
 * **Task 2 A+B:** the distance-by-load heatmap keeps the near-trained and mixed-trained window models apart.
 * **Task 2 C:** the packed-cache benchmark's decode steps run under `torch.no_grad()`.
+* **Task 3** (the four notebooks are first committed as uploaded, then changed in separate commits):
+  - every batched `generate()` passes `repetition_penalty=1.0`. The locked Qwen2.5-Instruct checkpoints' `generation_config` sets
+    1.1, and `generate()` kept it, so the off-policy teacher collection and the student rollout / accuracy runs would not have been
+    the manual's temperature-1, top-p-1 samples. A check in 3A/3B/3C confirms no logits processor remains;
+  - 3B adds a teacher bank drawn with its own target-only sampler at pure temperature 1 (`teacher_T1_ours`) as the clean
+    reference for the consistency control; the supplied banks are used unchanged (see the known notes);
+  - 3B/3C/3D find attached outputs with recursive globs (Kaggle mounts them one level deeper than the original patterns); 3A can
+    resume from its own attached output; 3B/3C save the counts of the draft = target check run.
 
 ## Known notes
 
@@ -136,6 +159,14 @@ Each change is a separate commit on this branch.
   kernels are used. Storage is therefore the packed / sparse-format size, while latency and peak memory stay at the FP16
   baseline level (prefill-2048 730–779 ms, decode 34.8–36.5 ms/token; peak memory within
   3.0 MB of the baseline, from `results/task1/summary_all_conditions.csv` and `checks.json`). These are not measured speedups.
+
+* Task 3 data: the supplied teacher and original-draft prefix banks were generated by the course's `setup_data.py`, which calls
+  `generate()` without overriding the checkpoint's `repetition_penalty` 1.1, so they are not pure temperature-1 samples. They are
+  used unchanged as the manual requires; 3B measures the effect against its own temperature-1 teacher bank.
+* Task 3, check not ok in 3A, 3B and 3C (reported as written): "draft = target on the real model: (almost) every proposal accepted
+  and fully-accepted rounds use the bonus path", actual "acceptance 0.889, bonus rounds 8". The saved counts (rounds 9, proposed
+  36, examined 33, accepted 32) show one rejection, from FP16 differences between the target's single-token and 5-token passes;
+  the check divides by proposed, not examined, proposals. The exact Markov χ² test and every cache test pass.
 
 ## Attribution
 
@@ -153,6 +184,8 @@ Each change is a separate commit on this branch.
   - causal ELU+1 linear attention (Katharopoulos et al., 2020);
   - MQAR (Arora et al., 2024);
   - SnapKV-inspired question-aware scoring (Li et al., 2024), a simplified fixed policy;
-  - the KIVI channel-wise-K / token-wise-V layout (Liu et al., 2024).
+  - the KIVI channel-wise-K / token-wise-V layout (Liu et al., 2024);
+  - exact speculative sampling (Leviathan et al., 2023), forward-KL draft distillation as in DistillSpec (Zhou et al., 2024),
+    LoRA (Hu et al., 2022) through the PEFT library.
 * Libraries: PyTorch, Hugging Face Transformers / Datasets / Hub (including `apply_rotary_pos_emb` and `repeat_kv` from
-  Transformers' Qwen2 code), NumPy, pandas, Matplotlib. Models: Qwen2.5-1.5B, Qwen2.5-1.5B-Instruct, Qwen2.5-0.5B-Instruct.
+  Transformers' Qwen2 code), PEFT, NumPy, SciPy, pandas, Matplotlib. Models: Qwen2.5-1.5B, Qwen2.5-1.5B-Instruct, Qwen2.5-0.5B-Instruct.
