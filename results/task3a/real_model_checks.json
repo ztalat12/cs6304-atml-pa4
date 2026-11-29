@@ -1,0 +1,31 @@
+{
+ "real_checks": {
+  "split_prefill_0": 0.0007584691047668457,
+  "cache_target_0": 7.62939453125e-06,
+  "cache_draft_0": 2.2351741790771484e-05,
+  "rounds_0": {
+   "rounds": 9,
+   "accepted": 32,
+   "proposed": 36,
+   "full_accept": 8
+  },
+  "split_prefill_1": 0.0019897520542144775,
+  "cache_target_1": 0.0007188916206359863,
+  "cache_draft_1": 0.00010961294174194336,
+  "rounds_1": {
+   "rounds": 16,
+   "accepted": 25,
+   "proposed": 58,
+   "full_accept": 4
+  },
+  "split_prefill_2": 0.003606140613555908,
+  "cache_target_2": 0.003560483455657959,
+  "cache_draft_2": 0.0016128867864608765,
+  "rounds_2": {
+   "rounds": 12,
+   "accepted": 29,
+   "proposed": 48,
+   "full_accept": 7
+  }
+ }
+}

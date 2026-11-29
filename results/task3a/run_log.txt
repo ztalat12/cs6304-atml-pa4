@@ -1,0 +1,215 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets
+locked upstream revisions: {
+ "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+ "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+ "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+ "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+ "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+ "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+}
+train pool: 500 GSM8K + 300 short-form | test: 60 GSM8K + 60 short-form (Counter({'familiar': 30, 'shifted': 30})) | supplied bank records: Counter({'original_draft': 3921, 'teacher': 3728})
+                                              speculative gamma=2: chi2 =    36.49, p = 0.083 | {'rounds': 159772, 'full_accept_rounds': 84834, 'bonus': 84834, 'proposed': 289840, 'accepted': 175956}
+                           speculative gamma=1 (one-token rounds): chi2 =    28.92, p = 0.315 | {'rounds': 208921, 'full_accept_rounds': 146366, 'bonus': 146366, 'proposed': 208921, 'accepted': 146366}
+                     speculative gamma=4 (final-round truncation): chi2 =    12.48, p = 0.988 | {'rounds': 159974, 'full_accept_rounds': 70068, 'bonus': 70068, 'proposed': 389904, 'accepted': 210094}
+   speculative, draft = target (every round fully accepted + bonus): chi2 =    31.90, p = 0.196 | {'rounds': 100000, 'full_accept_rounds': 100000, 'bonus': 100000, 'proposed': 200000, 'accepted': 200000}
+                                              target-only sampler: chi2 =    19.41, p = 0.819 | {}
+         WRONG sampler: residual replaced by p (negative control): chi2 = 19302.68, p = 0 | {'rounds': 160230, 'full_accept_rounds': 84762, 'bonus': 84762, 'proposed': 290465, 'accepted': 175636}
+toy test time 169s
+[PASS] every expected category count >= 10
+        intended: >= 10
+        actual:   600
+[PASS] chi-square does NOT reject: speculative gamma=2
+        intended: p >= 0.01
+        actual:   p = 0.083
+[PASS] chi-square does NOT reject: speculative gamma=1 (one-token rounds)
+        intended: p >= 0.01
+        actual:   p = 0.315
+[PASS] chi-square does NOT reject: speculative gamma=4 (final-round truncation)
+        intended: p >= 0.01
+        actual:   p = 0.988
+[PASS] chi-square does NOT reject: speculative, draft = target (every round fully accepted + bonus)
+        intended: p >= 0.01
+        actual:   p = 0.196
+[PASS] chi-square does NOT reject: target-only sampler
+        intended: p >= 0.01
+        actual:   p = 0.819
+[PASS] chi-square REJECTS the incorrect sampler (WRONG sampler: residual replaced by p (negative control)) at p < 0.01
+        intended: p < 0.01
+        actual:   p = 0.00e+00
+[PASS] draft = target: every proposal accepted, every round ends with the bonus token
+        intended: True
+        actual:   True
+sequence  exact_target_prob  empirical: speculative gamma=2  empirical: speculative gamma=1 (one-token rounds)  empirical: speculative gamma=4 (final-round truncation)  empirical: speculative, draft = target (every round fully accepted + bonus)  empirical: target-only sampler  empirical: WRONG sampler: residual replaced by p (negative control)
+     000              0.180                          0.1780                                             0.1796                                                   0.1795                                                                       0.1797                          0.1811                                                               0.0872
+     001              0.090                          0.0916                                             0.0911                                                   0.0895                                                                       0.0924                          0.0912                                                               0.0600
+     002              0.030                          0.0306                                             0.0301                                                   0.0294                                                                       0.0292                          0.0305                                                               0.0203
+     010              0.030                          0.0305                                             0.0298                                                   0.0302                                                                       0.0296                          0.0296                                                               0.0320
+     011              0.075                          0.0752                                             0.0753                                                   0.0742                                                                       0.0758                          0.0753                                                               0.0581
+     012              0.045                          0.0460                                             0.0445                                                   0.0446                                                                       0.0457                          0.0444                                                               0.0482
+     020              0.015                          0.0155                                             0.0146                                                   0.0153                                                                       0.0146                          0.0149                                                               0.0111
+     021              0.015                          0.0150                                             0.0145                                                   0.0149                                                                       0.0151                          0.0145                                                               0.0159
+     022              0.020                          0.0202                                             0.0199                                                   0.0203                                                                       0.0195                          0.0200                                                               0.0190
+     100              0.036                          0.0352                                             0.0360                                                   0.0362                                                                       0.0353                          0.0358                                                               0.0560
+     101              0.018                          0.0185                                             0.0180                                                   0.0177                                                                       0.0188                          0.0181                                                               0.0347
+     102              0.006                          0.0059                                             0.0063                                                   0.0061                                                                       0.0061                          0.0060                                                               0.0112
+     110              0.030                          0.0280                                             0.0297                                                   0.0296                                                                       0.0303                          0.0298                                                               0.0319
+     111              0.075                          0.0747                                             0.0758                                                   0.0744                                                                       0.0749                          0.0749                                                               0.0560
+     112              0.045                          0.0448                                             0.0450                                                   0.0459                                                                       0.0447                          0.0448                                                               0.0470
+     120              0.027                          0.0271                                             0.0266                                                   0.0270                                                                       0.0265                          0.0274                                                               0.0385
+     121              0.027                          0.0268                                             0.0266                                                   0.0268                                                                       0.0276                          0.0273                                                               0.0504
+     122              0.036                          0.0367                                             0.0358                                                   0.0366                                                                       0.0359                          0.0343                                                               0.0632
+     200              0.036                          0.0357                                             0.0359                                                   0.0362                                                                       0.0368                          0.0362                                                               0.0260
+     201              0.018                          0.0180                                             0.0182                                                   0.0179                                                                       0.0179                          0.0175                                                               0.0175
+     202              0.006                          0.0056                                             0.0061                                                   0.0061                                                                       0.0059                          0.0059                                                               0.0058
+     210              0.012                          0.0123                                             0.0126                                                   0.0122                                                                       0.0118                          0.0124                                                               0.0226
+     211              0.030                          0.0294                                             0.0284                                                   0.0302                                                                       0.0296                          0.0302                                                               0.0440
+     212              0.018                          0.0181                                             0.0174                                                   0.0184                                                                       0.0172                          0.0180                                                               0.0333
+     220              0.024                          0.0238                                             0.0250                                                   0.0238                                                                       0.0242                          0.0243                                                               0.0276
+     221              0.024                          0.0245                                             0.0246                                                   0.0246                                                                       0.0240                          0.0240                                                               0.0372
+     222              0.032                          0.0321                                             0.0324                                                   0.0324                                                                       0.0308                          0.0316                                                               0.0451
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795966528.719862      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795966528.719862      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795966528.719862      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+[PASS] target and draft give identical chat-template token IDs on 142 fixed prompts
+        intended: True
+        actual:   True
+[PASS] same EOS treatment for target and draft
+        intended: (151643, 151645)
+        actual:   (151643, 151645)
+[PASS] common full vocabulary (logit width) for target and draft
+        intended: 151936
+        actual:   151936
+[PASS] batched generate() on the target samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)
+        intended: []
+        actual:   []
+[PASS] batched generate() on the draft samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)
+        intended: []
+        actual:   []
+without the override, generate() would apply: ['RepetitionPenaltyLogitsProcessor']
+{'target': 'Qwen/Qwen2.5-1.5B-Instruct', 'target_revision': '989aa7980e4cf806f80c7fef2b1adb7bc71aa306', 'draft': 'Qwen/Qwen2.5-0.5B-Instruct', 'draft_revision': '7ae557604adf67be50417f59c2c2f167def9a775', 'eos_ids': (151643, 151645), 'pad_id': 151643, 'vocab': 151936, 'torch': '2.11.0+cu130', 'transformers': '4.57.1', 'gpu': 'Tesla T4', 'prompt_format': 'single user turn with the raw question/input, Qwen chat template, add_generation_prompt=True (as setup_data.py)', 'sampling': 'temperature 1, top-p 1 (full softmax, no top-k)', 'peft': '0.17.1', 'checkpoint_default_repetition_penalty': {'target': 1.1, 'draft': 1.1}}
+{
+ "split_prefill_0": 0.0007584691047668457,
+ "cache_target_0": 7.62939453125e-06,
+ "cache_draft_0": 2.2351741790771484e-05,
+ "rounds_0": {
+  "rounds": 9,
+  "accepted": 32,
+  "proposed": 36,
+  "full_accept": 8
+ },
+ "split_prefill_1": 0.0019897520542144775,
+ "cache_target_1": 0.0007188916206359863,
+ "cache_draft_1": 0.00010961294174194336,
+ "rounds_1": {
+  "rounds": 16,
+  "accepted": 25,
+  "proposed": 58,
+  "full_accept": 4
+ },
+ "split_prefill_2": 0.003606140613555908,
+ "cache_target_2": 0.003560483455657959,
+ "cache_draft_2": 0.0016128867864608765,
+ "rounds_2": {
+  "rounds": 12,
+  "accepted": 29,
+  "proposed": 48,
+  "full_accept": 7
+ }
+}
+[PASS] split prefill + cached continuation == one full forward (FP16, max |dprob|)
+        intended: < 1e-2
+        actual:   [0.00076, 0.00199, 0.00361]
+[PASS] after speculative rounds with rejections, cached TARGET next-token probs == fresh recomputation
+        intended: < 1e-2
+        actual:   [1e-05, 0.00072, 0.00356]
+[PASS] after speculative rounds with rejections, cached DRAFT next-token probs == fresh recomputation
+        intended: < 1e-2
+        actual:   [2e-05, 0.00011, 0.00161]
+[FAIL] draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path
+        intended: acceptance > 0.95, bonus rounds > 0
+        actual:   acceptance 0.889, bonus rounds 8
+[PASS] gamma = 1 (one-token rounds) runs and emits exactly the cap
+        intended: 20
+        actual:   20
+[PASS] final-round truncation: gamma = 4 with a 7-token cap emits exactly 7 tokens
+        intended: 7
+        actual:   7
+[PASS] EOS: generation stops AT the first EOS (never continues past it); otherwise exactly the cap
+        intended: True
+        actual:   True
+   7/10 short-form speculative generations ended with EOS
+[PASS] left-padded batched forward (used for batched generation) == unpadded single-prompt forward
+        intended: max |dprob| < 1e-2
+        actual:   2.75e-03
+Padding note: the speculative sampler itself runs at batch 1, so it never pads.
+teacher collection: {'teacher_generation_s': 291.235419613, 'peak': {'alloc_MB': 4353.6298828125, 'reserved_MB': 4702.0}, 'tokens': {'math': 90447, 'short': 4395}, 'cap_hits': {'math': 371, 'short': 70}}
+[PASS] teacher collection covers all 800 training prompts (500 math + 300 short)
+        intended: (500, 300)
+        actual:   (500, 300)
+/tmp/ipykernel_24/985501218.py:132: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  acc_tok += m; acc_cat[cat] += m; acc_loss += float(loss); pos += m
+
+/tmp/ipykernel_24/985501218.py:132: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  acc_tok += m; acc_cat[cat] += m; acc_loss += float(loss); pos += m
+   offpolicy_s6304: 200 presentations | scored math 6,801/30,000 short 2,259/10,000 | updates 35 | last mean KL 0.1127 | 44s
+   offpolicy_s6304: 400 presentations | scored math 14,045/30,000 short 4,655/10,000 | updates 73 | last mean KL 0.1454 | 87s
+   offpolicy_s6304: 600 presentations | scored math 21,035/30,000 short 6,994/10,000 | updates 109 | last mean KL 0.1034 | 129s
+   offpolicy_s6304: 800 presentations | scored math 28,421/30,000 short 9,429/10,000 | updates 147 | last mean KL 0.1193 | 172s
+offpolicy_s6304: 856 presentations, 157 updates (8 skipped), scored {'math': 30000, 'short': 10000}, 183s, adapter params 1,081,344 of 495,114,112
+   offpolicy_s6305: 200 presentations | scored math 7,023/30,000 short 2,349/10,000 | updates 36 | last mean KL 0.1056 | 43s
+   offpolicy_s6305: 400 presentations | scored math 14,287/30,000 short 4,738/10,000 | updates 74 | last mean KL 0.0846 | 86s
+   offpolicy_s6305: 600 presentations | scored math 21,426/30,000 short 7,152/10,000 | updates 111 | last mean KL 0.1365 | 128s
+   offpolicy_s6305: 800 presentations | scored math 28,488/30,000 short 9,492/10,000 | updates 148 | last mean KL 0.1092 | 170s
+offpolicy_s6305: 849 presentations, 157 updates (7 skipped), scored {'math': 30000, 'short': 10000}, 180s, adapter params 1,081,344 of 495,114,112
+   onpolicy_s6304: 200 presentations | scored math 7,437/30,000 short 2,445/10,000 | updates 38 | last mean KL 0.1690 | 544s
+   onpolicy_s6304: 400 presentations | scored math 14,317/30,000 short 4,776/10,000 | updates 74 | last mean KL 0.2224 | 1053s
+   onpolicy_s6304: 600 presentations | scored math 21,789/30,000 short 7,208/10,000 | updates 113 | last mean KL 0.1989 | 1597s
+   onpolicy_s6304: 800 presentations | scored math 29,596/30,000 short 9,837/10,000 | updates 154 | last mean KL 0.0866 | 2169s
+onpolicy_s6304: 815 presentations, 157 updates (8 skipped), scored {'math': 30000, 'short': 10000}, 2202s, adapter params 1,081,344 of 495,114,112
+   onpolicy_s6305: 200 presentations | scored math 7,718/30,000 short 2,590/10,000 | updates 40 | last mean KL 0.1439 | 568s
+   onpolicy_s6305: 400 presentations | scored math 14,885/30,000 short 4,971/10,000 | updates 77 | last mean KL 0.1469 | 1101s
+   onpolicy_s6305: 600 presentations | scored math 22,843/30,000 short 7,570/10,000 | updates 118 | last mean KL 0.2130 | 1683s
+   onpolicy_s6305: 800 presentations | scored math 29,675/30,000 short 9,844/10,000 | updates 154 | last mean KL 0.1878 | 2191s
+onpolicy_s6305: 816 presentations, 157 updates (8 skipped), scored {'math': 30000, 'short': 10000}, 2223s, adapter params 1,081,344 of 495,114,112
+[PASS] offpolicy_s6304: teacher-scored tokens exactly equal the quota
+        intended: {'math': 30000, 'short': 10000}
+        actual:   {'math': 30000, 'short': 10000}
+[PASS] offpolicy_s6305: teacher-scored tokens exactly equal the quota
+        intended: {'math': 30000, 'short': 10000}
+        actual:   {'math': 30000, 'short': 10000}
+[PASS] onpolicy_s6304: teacher-scored tokens exactly equal the quota
+        intended: {'math': 30000, 'short': 10000}
+        actual:   {'math': 30000, 'short': 10000}
+[PASS] onpolicy_s6305: teacher-scored tokens exactly equal the quota
+        intended: {'math': 30000, 'short': 10000}
+        actual:   {'math': 30000, 'short': 10000}
+                 presentations  updates  skipped  math_tokens  short_tokens  mean_len_math  mean_len_short  cap_share_math  quota_truncations  student_rollout_s  teacher_scoring_s  train_s    wall_s  teacher_collection_s  peak_alloc_MB  adapter_params  total_params  final_mean_kl
+run                                                                                                                                                                                                                                                                                     
+offpolicy_s6304            856      157        8        30000         10000        182.097          14.475           0.745                  2              0.000             40.405  140.173   183.258               291.235       6171.820         1081344     495114112          0.124
+offpolicy_s6305            849      157        7        30000         10000        179.530          14.721           0.714                  2              0.000             39.637  138.555   180.343               291.235       6101.796         1081344     495114112          0.095
+onpolicy_s6304             815      157        8        30000         10000        184.245          15.340           0.834                  2           2015.945             43.257  134.740  2202.497                 0.000       6157.761         1081344     495114112          0.172
+onpolicy_s6305             816      157        8        30000         10000        183.287          15.348           0.817                  2           2034.100             43.374  136.501  2222.720                 0.000       6143.578         1081344     495114112          0.166
+Note: the off-policy teacher collection is prepared ONCE and shared by both off-policy seeds; its time is shown on each off-policy row and must be counted once in a total.
+25/26 checks passed
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 530137 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 677036 bytes to __results__.html
