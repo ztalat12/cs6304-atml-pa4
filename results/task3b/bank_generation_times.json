@@ -1,0 +1,8 @@
+{
+ "exact_spec_original_gamma4": 512.4952678259999,
+ "teacher_T1_ours": 457.8825895020001,
+ "student_offpolicy_s6304": 38.82042834999993,
+ "student_offpolicy_s6305": 39.81375450700011,
+ "student_onpolicy_s6304": 39.051371174999986,
+ "student_onpolicy_s6305": 38.07637837900006
+}

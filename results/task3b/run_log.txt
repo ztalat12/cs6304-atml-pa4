@@ -1,0 +1,309 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+course data repository: /kaggle/input/notebooks/zylah628/atml-pa4-0-data-setup/atml-pa4-datasets
+locked upstream revisions: {
+ "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+ "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+ "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+ "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+ "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+ "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+}
+train pool: 500 GSM8K + 300 short-form | test: 60 GSM8K + 60 short-form (Counter({'familiar': 30, 'shifted': 30})) | supplied bank records: Counter({'original_draft': 3921, 'teacher': 3728})
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795971798.787751      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795971798.787751      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795971798.787751      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+[PASS] target and draft give identical chat-template token IDs on 142 fixed prompts
+        intended: True
+        actual:   True
+[PASS] same EOS treatment for target and draft
+        intended: (151643, 151645)
+        actual:   (151643, 151645)
+[PASS] common full vocabulary (logit width) for target and draft
+        intended: 151936
+        actual:   151936
+[PASS] batched generate() on the target samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)
+        intended: []
+        actual:   []
+[PASS] batched generate() on the draft samples at pure temperature 1 (no logits processor; repetition_penalty overridden to 1.0)
+        intended: []
+        actual:   []
+without the override, generate() would apply: ['RepetitionPenaltyLogitsProcessor']
+{'target': 'Qwen/Qwen2.5-1.5B-Instruct', 'target_revision': '989aa7980e4cf806f80c7fef2b1adb7bc71aa306', 'draft': 'Qwen/Qwen2.5-0.5B-Instruct', 'draft_revision': '7ae557604adf67be50417f59c2c2f167def9a775', 'eos_ids': (151643, 151645), 'pad_id': 151643, 'vocab': 151936, 'torch': '2.11.0+cu130', 'transformers': '4.57.1', 'gpu': 'Tesla T4', 'prompt_format': 'single user turn with the raw question/input, Qwen chat template, add_generation_prompt=True (as setup_data.py)', 'sampling': 'temperature 1, top-p 1 (full softmax, no top-k)', 'peft': '0.17.1', 'checkpoint_default_repetition_penalty': {'target': 1.1, 'draft': 1.1}}
+{
+ "split_prefill_0": 0.0007584691047668457,
+ "cache_target_0": 7.62939453125e-06,
+ "cache_draft_0": 2.2351741790771484e-05,
+ "rounds_0": {
+  "rounds": 9,
+  "accepted": 32,
+  "proposed": 36,
+  "full_accept": 8
+ },
+ "split_prefill_1": 0.0019897520542144775,
+ "cache_target_1": 0.0007188916206359863,
+ "cache_draft_1": 0.00010961294174194336,
+ "rounds_1": {
+  "rounds": 16,
+  "accepted": 25,
+  "proposed": 58,
+  "full_accept": 4
+ },
+ "split_prefill_2": 0.003606140613555908,
+ "cache_target_2": 0.003560483455657959,
+ "cache_draft_2": 0.0016128867864608765,
+ "rounds_2": {
+  "rounds": 12,
+  "accepted": 29,
+  "proposed": 48,
+  "full_accept": 7
+ }
+}
+[PASS] split prefill + cached continuation == one full forward (FP16, max |dprob|)
+        intended: < 1e-2
+        actual:   [0.00076, 0.00199, 0.00361]
+[PASS] after speculative rounds with rejections, cached TARGET next-token probs == fresh recomputation
+        intended: < 1e-2
+        actual:   [1e-05, 0.00072, 0.00356]
+[PASS] after speculative rounds with rejections, cached DRAFT next-token probs == fresh recomputation
+        intended: < 1e-2
+        actual:   [2e-05, 0.00011, 0.00161]
+draft = target counts: {'rounds': 9, 'proposed': 36, 'examined': 33, 'accepted': 32, 'bonus': 8, 'full_accept_rounds': 8}
+[FAIL] draft = target on the real model: (almost) every proposal accepted and fully-accepted rounds use the bonus path
+        intended: acceptance > 0.95, bonus rounds > 0
+        actual:   acceptance 0.889, bonus rounds 8
+[PASS] gamma = 1 (one-token rounds) runs and emits exactly the cap
+        intended: 20
+        actual:   20
+[PASS] final-round truncation: gamma = 4 with a 7-token cap emits exactly 7 tokens
+        intended: 7
+        actual:   7
+[PASS] EOS: generation stops AT the first EOS (never continues past it); otherwise exactly the cap
+        intended: True
+        actual:   True
+   7/10 short-form speculative generations ended with EOS
+[PASS] left-padded batched forward (used for batched generation) == unpadded single-prompt forward
+        intended: max |dprob| < 1e-2
+        actual:   2.75e-03
+Padding note: the speculative sampler itself runs at batch 1, so it never pads.
+Task 3A outputs: /kaggle/input/notebooks/zylah628/atml-pa4-task3a/t3_outputs | adapters: ['offpolicy_s6304', 'offpolicy_s6305', 'onpolicy_s6304', 'onpolicy_s6305']
+   merged offpolicy_s6304: {'merge_s': 0.04131340000003547, 'max_abs_logit_diff': 0.189453125, 'max_abs_prob_diff': 0.019118070602416992, 'top1_agreement': 0.9999999701976776, 'dtype': 'torch.float16'}
+   merged offpolicy_s6305: {'merge_s': 0.03913136200003464, 'max_abs_logit_diff': 0.2109375, 'max_abs_prob_diff': 0.01153033971786499, 'top1_agreement': 0.9999999701976776, 'dtype': 'torch.float16'}
+   merged onpolicy_s6304: {'merge_s': 0.03754460300001483, 'max_abs_logit_diff': 0.2109375, 'max_abs_prob_diff': 0.01043689250946045, 'top1_agreement': 0.9999999701976776, 'dtype': 'torch.float16'}
+   merged onpolicy_s6305: {'merge_s': 0.039371218999974644, 'max_abs_logit_diff': 0.2890625, 'max_abs_prob_diff': 0.01920720934867859, 'top1_agreement': 0.9973403960466385, 'dtype': 'torch.float16'}
+[PASS] merged vs unmerged adapters: same next-token predictions on the fixed prompt batch
+        intended: top-1 agreement >= 0.98 for every student
+        actual:   {'offpolicy_s6304': 1.0, 'offpolicy_s6305': 1.0, 'onpolicy_s6304': 1.0, 'onpolicy_s6305': 0.9973}
+bank records: Counter({'original_draft': 3921, 'teacher': 3728, 'student_onpolicy_s6304': 3581, 'teacher_T1_ours': 3499, 'exact_spec_original_gamma4': 3449, 'student_offpolicy_s6304': 3435, 'student_onpolicy_s6305': 3416, 'student_offpolicy_s6305': 3274})
+   0/960 (bank, prompt) groups | 0s
+   100/960 (bank, prompt) groups | 30s
+   200/960 (bank, prompt) groups | 59s
+   300/960 (bank, prompt) groups | 88s
+   400/960 (bank, prompt) groups | 115s
+   500/960 (bank, prompt) groups | 142s
+   600/960 (bank, prompt) groups | 169s
+   700/960 (bank, prompt) groups | 198s
+   800/960 (bank, prompt) groups | 226s
+   900/960 (bank, prompt) groups | 255s
+[PASS] every draft is scored on exactly the same prefix records of every bank (identical denominators)
+        intended: True
+        actual:   True
+draft                       offpolicy_s6304  offpolicy_s6305  onpolicy_s6304  onpolicy_s6305  original
+bank                                                                                                  
+exact_spec_original_gamma4             3449             3449            3449            3449      3449
+original_draft                         3921             3921            3921            3921      3921
+student_offpolicy_s6304                3435             3435            3435            3435      3435
+student_offpolicy_s6305                3274             3274            3274            3274      3274
+student_onpolicy_s6304                 3581             3581            3581            3581      3581
+student_onpolicy_s6305                 3416             3416            3416            3416      3416
+teacher                                3728             3728            3728            3728      3728
+teacher_T1_ours                        3499             3499            3499            3499      3499
+   original rep 0: 41s
+   original rep 1: 41s
+   offpolicy_s6304 rep 0: 41s
+   offpolicy_s6304 rep 1: 41s
+   offpolicy_s6305 rep 0: 41s
+   offpolicy_s6305 rep 1: 41s
+   onpolicy_s6304 rep 0: 42s
+   onpolicy_s6304 rep 1: 41s
+   onpolicy_s6305 rep 0: 40s
+   onpolicy_s6305 rep 1: 41s
+   target (reference) rep 0: 65s
+   target (reference) rep 1: 67s
+                   accuracy                extractable              truncated                       n             
+sub                familiar   math shifted    familiar math shifted  familiar   math shifted familiar math shifted
+model                                                                                                             
+offpolicy_s6304        0.35  0.258   0.867         1.0  1.0     1.0     0.283  0.150   0.000       60  120      60
+offpolicy_s6305        0.35  0.292   0.917         1.0  1.0     1.0     0.217  0.125   0.000       60  120      60
+onpolicy_s6304         0.35  0.242   0.767         1.0  1.0     1.0     0.250  0.217   0.050       60  120      60
+onpolicy_s6305         0.35  0.242   0.950         1.0  1.0     1.0     0.233  0.150   0.000       60  120      60
+original               0.30  0.358   0.900         1.0  1.0     1.0     0.417  0.100   0.000       60  120      60
+target (reference)     0.35  0.658   0.683         1.0  1.0     1.0     0.233  0.025   0.117       60  120      60
+
+strict extraction-format compliance (output == answer exactly):
+sub                familiar   shifted
+model                                
+offpolicy_s6304        0.35       0.8
+offpolicy_s6305        0.35  0.866667
+onpolicy_s6304         0.35  0.683333
+onpolicy_s6305         0.35  0.933333
+original                0.3  0.816667
+target (reference)     0.35  0.666667
+
+== matched-prompt standalone continuations (pre-fixed: first math, first familiar, first shifted prompt; repetition 0) ==
+--- GSM8K-0000 (gold '18')
+               original: pred         '56' correct=False truncated=False | "text{ eggs per day} \\times 2 \\text{ dollars per egg} = 56 \\text{ dollars per day} \\]\n\nThus, Janet makes \\(\\boxed{56}\\) dollars every day at the farmers' market."
+        offpolicy_s6304: pred        '182' correct=False truncated=False | "be calculated as:\n\\[ \\text{Revenue} = 91 \\times 2 = 182 \\]\n\nSo, Janet makes $182 every day at the farmers' market from selling the fresh eggs laid by her ducks."
+        offpolicy_s6305: pred         '48' correct=False truncated=False | " from muffins:\n\\[\n\\text{Total earnings per day} = 48 \\text{ dollars/day}\n\\]\n\n### Conclusion:\nJanet makes a total of 48 dollars every day at the farmers' market."
+         onpolicy_s6304: pred        '142' correct=False truncated=False | "itute the known values into this equation:\n\\[\n\\text{Total earnings} = 180 + 25 - 3 - 4 - 2 = 142\n\\]\n\nTherefore, Janet makes $142 per day at the farmers' market."
+         onpolicy_s6305: pred          '5' correct=False truncated=True | 't off the frapped some array will:\n\nShe makes strategic eat²eggs daily berg\n\n• 4 hrs EA nd remove drum kesse\n\n- At any a { fresh =  5 files if factors -- cart y'
+     target (reference): pred         '18' correct=True truncated=False | "' market is:\n\\[9 \\text{ eggs} \\times \\$2 \\text{ per egg} = \\$18\\]\n\nTherefore, Janet makes \\$18 every day at the farmers' market. The answer is:\n\\[\n\\boxed{18}\n\\]"
+--- SHORT-familiar-0000 (gold 'May')
+               original: pred        'May' correct=True truncated=False | 'May'
+        offpolicy_s6304: pred        'May' correct=True truncated=False | 'May'
+        offpolicy_s6305: pred        'May' correct=True truncated=False | 'May'
+         onpolicy_s6304: pred        'May' correct=True truncated=False | 'May'
+         onpolicy_s6305: pred        'May' correct=True truncated=False | 'May'
+     target (reference): pred        'May' correct=True truncated=False | 'May'
+--- SHORT-shifted-0000 (gold 'October')
+               original: pred   'October.' correct=True truncated=False | 'October.'
+        offpolicy_s6304: pred    'October' correct=True truncated=False | 'October'
+        offpolicy_s6305: pred    'October' correct=True truncated=False | 'October'
+         onpolicy_s6304: pred   'October.' correct=True truncated=False | 'October.'
+         onpolicy_s6305: pred    'October' correct=True truncated=False | 'October'
+     target (reference): pred    'October' correct=True truncated=False | 'October'
+== Positions 1-64, token-weighted means over the SAME prefixes (rows: draft) ==
+                                       fkl                                                                                                                                                             rkl                                                                                                                                                              tv                                                                                                                                                    greedy_agree                                                                                                                                                      exp_accept                                                                                                                                     
+bank            exact_spec_original_gamma4 original_draft student_offpolicy_s6304 student_offpolicy_s6305 student_onpolicy_s6304 student_onpolicy_s6305 teacher teacher_T1_ours exact_spec_original_gamma4 original_draft student_offpolicy_s6304 student_offpolicy_s6305 student_onpolicy_s6304 student_onpolicy_s6305 teacher teacher_T1_ours exact_spec_original_gamma4 original_draft student_offpolicy_s6304 student_offpolicy_s6305 student_onpolicy_s6304 student_onpolicy_s6305 teacher teacher_T1_ours exact_spec_original_gamma4 original_draft student_offpolicy_s6304 student_offpolicy_s6305 student_onpolicy_s6304 student_onpolicy_s6305 teacher teacher_T1_ours exact_spec_original_gamma4 original_draft student_offpolicy_s6304 student_offpolicy_s6305 student_onpolicy_s6304 student_onpolicy_s6305 teacher teacher_T1_ours
+draft                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+offpolicy_s6304                     0.1407         0.2397                  0.1914                  0.2252                 0.2293                 0.1999  0.1846          0.1859                     0.1983         0.2753                  0.2386                  0.2596                 0.2728                 0.2321  0.2497          0.2423                     0.1116         0.1593                  0.1364                  0.1448                 0.1544                 0.1352  0.1375          0.1282                     0.9070         0.8424                  0.8739                  0.8550                 0.8569                 0.8738  0.8777          0.8768                     0.8884         0.8407                  0.8636                  0.8552                 0.8456                 0.8648  0.8625          0.8718
+offpolicy_s6305                     0.1414         0.2428                  0.1930                  0.2315                 0.2302                 0.2041  0.1826          0.1875                     0.1906         0.2667                  0.2341                  0.2534                 0.2626                 0.2279  0.2342          0.2357                     0.1098         0.1582                  0.1362                  0.1439                 0.1519                 0.1345  0.1339          0.1259                     0.9082         0.8506                  0.8698                  0.8559                 0.8620                 0.8717  0.8758          0.8788                     0.8902         0.8418                  0.8638                  0.8561                 0.8481                 0.8655  0.8661          0.8741
+onpolicy_s6304                      0.1435         0.2293                  0.1879                  0.2184                 0.2208                 0.1954  0.1831          0.1883                     0.2212         0.2825                  0.2573                  0.2702                 0.2843                 0.2491  0.2671          0.2699                     0.1173         0.1608                  0.1419                  0.1479                 0.1576                 0.1392  0.1426          0.1338                     0.9050         0.8458                  0.8677                  0.8593                 0.8585                 0.8738  0.8747          0.8816                     0.8827         0.8392                  0.8581                  0.8521                 0.8424                 0.8608  0.8574          0.8662
+onpolicy_s6305                      0.1412         0.2329                  0.1909                  0.2194                 0.2191                 0.1913  0.1849          0.1886                     0.2040         0.2730                  0.2506                  0.2613                 0.2719                 0.2340  0.2577          0.2572                     0.1119         0.1593                  0.1390                  0.1453                 0.1534                 0.1354  0.1395          0.1311                     0.9091         0.8443                  0.8776                  0.8649                 0.8628                 0.8759  0.8732          0.8731                     0.8881         0.8407                  0.8610                  0.8547                 0.8466                 0.8646  0.8605          0.8689
+original                            0.1769         0.2914                  0.2408                  0.2810                 0.2668                 0.2473  0.2243          0.2210                     0.2106         0.2874                  0.2679                  0.2824                 0.2826                 0.2533  0.2536          0.2533                     0.1199         0.1692                  0.1489                  0.1566                 0.1623                 0.1448  0.1435          0.1352                     0.8910         0.8339                  0.8529                  0.8421                 0.8494                 0.8600  0.8647          0.8634                     0.8801         0.8308                  0.8511                  0.8434                 0.8377                 0.8552  0.8565          0.8648
+
+== expected one-token acceptance (1 - TV) by sub, teacher + speculative + original-draft banks ==
+sub              familiar    math  shifted
+draft                                     
+offpolicy_s6304    0.8258  0.8769   0.8130
+offpolicy_s6305    0.8278  0.8791   0.8185
+onpolicy_s6304     0.8208  0.8740   0.8073
+onpolicy_s6305     0.8226  0.8761   0.8186
+original           0.7799  0.8781   0.8202
+
+== expected one-token acceptance (1 - TV) by bin, teacher + speculative + original-draft banks ==
+bin                1-16   17-32   33-64  65-192
+draft                                          
+offpolicy_s6304  0.8861  0.8494  0.8548  0.8679
+offpolicy_s6305  0.8865  0.8495  0.8593  0.8708
+onpolicy_s6304   0.8826  0.8451  0.8506  0.8658
+onpolicy_s6305   0.8861  0.8472  0.8543  0.8674
+original         0.8637  0.8437  0.8552  0.8687
+
+== training-seed dispersion of expected acceptance (positions 1-64) ==
+   method                       bank  seed6304  seed6305  spread
+offpolicy exact_spec_original_gamma4    0.8884    0.8902  0.0019
+offpolicy             original_draft    0.8407    0.8418  0.0012
+offpolicy    student_offpolicy_s6304    0.8636    0.8638  0.0001
+offpolicy    student_offpolicy_s6305    0.8552    0.8561  0.0010
+offpolicy     student_onpolicy_s6304    0.8456    0.8481  0.0026
+offpolicy     student_onpolicy_s6305    0.8648    0.8655  0.0007
+offpolicy                    teacher    0.8625    0.8661  0.0036
+offpolicy            teacher_T1_ours    0.8718    0.8741  0.0023
+ onpolicy exact_spec_original_gamma4    0.8827    0.8881  0.0054
+ onpolicy             original_draft    0.8392    0.8407  0.0015
+ onpolicy    student_offpolicy_s6304    0.8581    0.8610  0.0029
+ onpolicy    student_offpolicy_s6305    0.8521    0.8547  0.0026
+ onpolicy     student_onpolicy_s6304    0.8424    0.8466  0.0042
+ onpolicy     student_onpolicy_s6305    0.8608    0.8646  0.0038
+ onpolicy                    teacher    0.8574    0.8605  0.0031
+ onpolicy            teacher_T1_ours    0.8662    0.8689  0.0027
+
+== distributional-consistency control (paired over prompts): exact-speculative vs our pure-T=1 teacher bank, vs the supplied teacher bank, and supplied vs ours ==
+                                  comparison           draft          metric    diff      lo      hi  n_prompts
+exact_spec_original_gamma4 - teacher_T1_ours        original      exp_accept  0.0039 -0.0070  0.0141        120
+exact_spec_original_gamma4 - teacher_T1_ours        original teacher_entropy -0.0201 -0.0634  0.0202        120
+exact_spec_original_gamma4 - teacher_T1_ours        original             fkl -0.0219 -0.0471  0.0044        120
+exact_spec_original_gamma4 - teacher_T1_ours offpolicy_s6304      exp_accept  0.0070 -0.0036  0.0172        120
+exact_spec_original_gamma4 - teacher_T1_ours offpolicy_s6304 teacher_entropy -0.0201 -0.0634  0.0202        120
+exact_spec_original_gamma4 - teacher_T1_ours offpolicy_s6304             fkl -0.0264 -0.0493 -0.0026        120
+exact_spec_original_gamma4 - teacher_T1_ours offpolicy_s6305      exp_accept  0.0064 -0.0040  0.0161        120
+exact_spec_original_gamma4 - teacher_T1_ours offpolicy_s6305 teacher_entropy -0.0201 -0.0634  0.0202        120
+exact_spec_original_gamma4 - teacher_T1_ours offpolicy_s6305             fkl -0.0226 -0.0468  0.0010        120
+exact_spec_original_gamma4 - teacher_T1_ours  onpolicy_s6304      exp_accept  0.0072 -0.0035  0.0173        120
+exact_spec_original_gamma4 - teacher_T1_ours  onpolicy_s6304 teacher_entropy -0.0201 -0.0634  0.0202        120
+exact_spec_original_gamma4 - teacher_T1_ours  onpolicy_s6304             fkl -0.0277 -0.0514 -0.0025        120
+exact_spec_original_gamma4 - teacher_T1_ours  onpolicy_s6305      exp_accept  0.0095 -0.0012  0.0198        120
+exact_spec_original_gamma4 - teacher_T1_ours  onpolicy_s6305 teacher_entropy -0.0201 -0.0634  0.0202        120
+exact_spec_original_gamma4 - teacher_T1_ours  onpolicy_s6305             fkl -0.0265 -0.0496 -0.0030        120
+        exact_spec_original_gamma4 - teacher        original      exp_accept  0.0127  0.0004  0.0247        120
+        exact_spec_original_gamma4 - teacher        original teacher_entropy -0.0863 -0.1390 -0.0389        120
+        exact_spec_original_gamma4 - teacher        original             fkl -0.0276 -0.0608  0.0056        120
+        exact_spec_original_gamma4 - teacher offpolicy_s6304      exp_accept  0.0188  0.0071  0.0308        120
+        exact_spec_original_gamma4 - teacher offpolicy_s6304 teacher_entropy -0.0863 -0.1390 -0.0389        120
+        exact_spec_original_gamma4 - teacher offpolicy_s6304             fkl -0.0269 -0.0546  0.0022        120
+        exact_spec_original_gamma4 - teacher offpolicy_s6305      exp_accept  0.0165  0.0051  0.0283        120
+        exact_spec_original_gamma4 - teacher offpolicy_s6305 teacher_entropy -0.0863 -0.1390 -0.0389        120
+        exact_spec_original_gamma4 - teacher offpolicy_s6305             fkl -0.0250 -0.0566  0.0079        120
+        exact_spec_original_gamma4 - teacher  onpolicy_s6304      exp_accept  0.0187  0.0072  0.0310        120
+        exact_spec_original_gamma4 - teacher  onpolicy_s6304 teacher_entropy -0.0863 -0.1390 -0.0389        120
+        exact_spec_original_gamma4 - teacher  onpolicy_s6304             fkl -0.0237 -0.0490  0.0026        120
+        exact_spec_original_gamma4 - teacher  onpolicy_s6305      exp_accept  0.0202  0.0084  0.0323        120
+        exact_spec_original_gamma4 - teacher  onpolicy_s6305 teacher_entropy -0.0863 -0.1390 -0.0389        120
+        exact_spec_original_gamma4 - teacher  onpolicy_s6305             fkl -0.0277 -0.0561  0.0021        120
+                   teacher - teacher_T1_ours        original      exp_accept -0.0087 -0.0214  0.0034        120
+                   teacher - teacher_T1_ours        original teacher_entropy  0.0661  0.0032  0.1283        120
+                   teacher - teacher_T1_ours        original             fkl  0.0057 -0.0254  0.0376        120
+                   teacher - teacher_T1_ours offpolicy_s6304      exp_accept -0.0118 -0.0254  0.0015        120
+                   teacher - teacher_T1_ours offpolicy_s6304 teacher_entropy  0.0661  0.0032  0.1283        120
+                   teacher - teacher_T1_ours offpolicy_s6304             fkl  0.0005 -0.0295  0.0301        120
+                   teacher - teacher_T1_ours offpolicy_s6305      exp_accept -0.0102 -0.0237  0.0031        120
+                   teacher - teacher_T1_ours offpolicy_s6305 teacher_entropy  0.0661  0.0032  0.1283        120
+                   teacher - teacher_T1_ours offpolicy_s6305             fkl  0.0023 -0.0278  0.0331        120
+                   teacher - teacher_T1_ours  onpolicy_s6304      exp_accept -0.0115 -0.0255  0.0019        120
+                   teacher - teacher_T1_ours  onpolicy_s6304 teacher_entropy  0.0661  0.0032  0.1283        120
+                   teacher - teacher_T1_ours  onpolicy_s6304             fkl -0.0040 -0.0314  0.0224        120
+                   teacher - teacher_T1_ours  onpolicy_s6305      exp_accept -0.0107 -0.0246  0.0030        120
+                   teacher - teacher_T1_ours  onpolicy_s6305 teacher_entropy  0.0661  0.0032  0.1283        120
+                   teacher - teacher_T1_ours  onpolicy_s6305             fkl  0.0012 -0.0294  0.0317        120
+
+response length of the bank sources (mean / share at the 192 cap):
+                               mean  <lambda_0>
+bank                                           
+exact_spec_original_gamma4  100.158       0.392
+original_draft              118.150       0.517
+student_offpolicy_s6304      97.975       0.392
+student_offpolicy_s6305      96.083       0.408
+student_onpolicy_s6304      104.433       0.425
+student_onpolicy_s6305      100.600       0.425
+teacher                     104.667       0.417
+teacher_T1_ours              98.383       0.383
+
+== aligned prefix-level disagreements (teacher bank) ==
+SHORT-familiar-0009 pos 3 | ...'May ' | teacher top '<|im_end|>' | original: TV 0.97 top '1' | offpolicy_s6304: TV 0.91 top '1' | offpolicy_s6305: TV 0.97 top '1' | onpolicy_s6304: TV 0.03 top '<|im_end|>' | onpolicy_s6305: TV 0.96 top '1'
+SHORT-familiar-0020 pos 6 | ...'The shipping label specifies "' | teacher top 'destination' | original: TV 0.25 top 'destination' | offpolicy_s6304: TV 0.77 top 'PK' | offpolicy_s6305: TV 0.57 top 'PK' | onpolicy_s6304: TV 0.09 top 'destination' | onpolicy_s6305: TV 0.03 top 'destination'
+SHORT-shifted-0005 pos 1 | ...'' | teacher top 'The' | original: TV 0.57 top 'US' | offpolicy_s6304: TV 0.83 top 'US' | offpolicy_s6305: TV 0.90 top 'US' | onpolicy_s6304: TV 0.45 top 'The' | onpolicy_s6305: TV 0.81 top 'US'
+SHORT-familiar-0016 pos 25 | ...' analyze the given information:\n\n1. The invoice states that "' | teacher top 'p' | original: TV 0.12 top 'p' | offpolicy_s6304: TV 0.05 top 'p' | offpolicy_s6305: TV 0.07 top 'p' | onpolicy_s6304: TV 0.39 top 'p' | onpolicy_s6305: TV 0.41 top 'p'
+SHORT-shifted-0025 pos 2 | ...'9' | teacher top '<|im_end|>' | original: TV 0.48 top '<|im_end|>' | offpolicy_s6304: TV 0.24 top '<|im_end|>' | offpolicy_s6305: TV 0.12 top '<|im_end|>' | onpolicy_s6304: TV 0.54 top '<|im_end|>' | onpolicy_s6305: TV 0.27 top '<|im_end|>'
+SHORT-familiar-0002 pos 19 | ...'PK". The serial number provided (253) is' | teacher top ' not' | original: TV 0.41 top ' not' | offpolicy_s6304: TV 0.46 top ' not' | offpolicy_s6305: TV 0.44 top ' not' | onpolicy_s6304: TV 0.17 top ' not' | onpolicy_s6305: TV 0.22 top ' not'
+GSM8K-0039 pos 82 | ...'text{Water in the tank} = \\frac{1' | teacher top '0' | original: TV 0.11 top '0' | offpolicy_s6304: TV 0.05 top '0' | offpolicy_s6305: TV 0.03 top '0' | onpolicy_s6304: TV 0.33 top '0' | onpolicy_s6305: TV 0.30 top '0'
+GSM8K-0057 pos 49 | ...' it\'s expected to rain "1 more inch than twice"' | teacher top ' of' | original: TV 0.12 top ' of' | offpolicy_s6304: TV 0.09 top ' of' | offpolicy_s6305: TV 0.21 top ' of' | onpolicy_s6304: TV 0.36 top ' of' | onpolicy_s6305: TV 0.26 top ' of'
+14/15 checks passed
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 420075 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 742339 bytes to __results__.html
