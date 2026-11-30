@@ -1,0 +1,802 @@
+model,rep,prompt_id,sub,n_tokens,termination,pred,extractable,correct,truncated,format_compliant,gold,gold_type,extracted,content_correct,contains_gold,strict_exact
+original,0,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+original,0,SHORT-familiar-0001,familiar,32,cap,"To determine the number of crates purchased based on the total number of crates taken and the paid payment, you can set up a simple division problem. The idea is",True,False,True,0.0,888,integer,,False,False,False
+original,0,SHORT-familiar-0002,familiar,32,cap,"The destination code you've provided is:
+
+P
+
+This appears to be the delivery destination code, which is typically found on package labels and used for tracking purposes.",True,False,True,0.0,PK,code,,False,False,False
+original,0,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+original,0,SHORT-familiar-0004,familiar,32,cap,"To determine the total number of crates purchased, we can directly add the number of crates purchased to the number paid. Here's the breakdown:
+
+- The number of",True,False,True,0.0,3761,integer,,False,False,False
+original,0,SHORT-familiar-0005,familiar,12,eos,The destination code provided in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+original,0,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+original,0,SHORT-familiar-0007,familiar,32,cap,"To determine the number of crates purchased, you need more information than just encrypted values, as the payment method, such as a transfer, is not normally disclosed in",True,False,True,0.0,1691,integer,,False,False,False
+original,0,SHORT-familiar-0008,familiar,32,cap,"The destination code GB refers to the European Union country, not a shipping label. If you're referring to a different shipping code, you need to specify it instead",True,False,True,0.0,GB,code,GB,True,True,False
+original,0,SHORT-familiar-0009,familiar,3,eos,05,True,False,False,0.0,May,month,,False,False,False
+original,0,SHORT-familiar-0010,familiar,32,cap,"Certainly! To help you with the calculation, I'll denote the total number of crates purchased as \( X \). Since the payment was made by transfer, we",True,False,True,0.0,9223,integer,,False,False,False
+original,0,SHORT-familiar-0011,familiar,32,cap,"The destination code DE is typically found on shipping labels in Germany and other German-speaking countries. In the format shown (216), ""16"" in",True,False,True,0.0,DE,code,DE,True,True,False
+original,0,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+original,0,SHORT-familiar-0013,familiar,32,cap,"To determine the number of crates purchased, you can use the following formula:
+
+Number of crates purchased = Number of acquisitions / Item purchase price
+
+In this case,",True,False,True,0.0,3446,integer,,False,False,False
+original,0,SHORT-familiar-0014,familiar,11,eos,"The destination code for the US is ""US"".",True,False,False,0.0,US,code,US,True,True,False
+original,0,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+original,0,SHORT-familiar-0016,familiar,32,cap,"To determine the number of crates purchased, we start with the information given in the invoice, which states that purchased 5638 crates.
+
+Postal freight charges",True,False,True,0.0,5638,integer,5638,True,True,False
+original,0,SHORT-familiar-0017,familiar,12,eos,"The destination code in the shipping label is ""JP"".",True,False,False,0.0,JP,code,JP,True,True,False
+original,0,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+original,0,SHORT-familiar-0019,familiar,32,cap,"To determine the number of crates purchased, you need to know the total number of crates purchased. The number of crates you purchased was 2855 crates",True,False,True,0.0,2855,integer,2855,True,True,False
+original,0,SHORT-familiar-0020,familiar,10,eos,"The destination code you provided is ""PK"".",True,False,False,0.0,PK,code,PK,True,True,False
+original,0,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+original,0,SHORT-familiar-0022,familiar,32,cap,"To determine the number of crates purchased, we need to understand that the purchase was made by transferring 8452 crates, not by paying for them directly",True,False,True,0.0,8452,integer,8452,True,True,False
+original,0,SHORT-familiar-0023,familiar,12,eos,The destination code provided in the shipping label is US.,True,False,False,0.0,US,code,US,True,True,False
+original,0,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+original,0,SHORT-familiar-0025,familiar,32,cap,"The problem describes an invoice where the following details are provided:
+
+- The total number of crates purchased is 4039.
+
+Since the payment was made by",True,False,True,0.0,4039,integer,4039,True,True,False
+original,0,SHORT-familiar-0026,familiar,8,eos,The destination code provided is AU.,True,False,False,0.0,AU,code,AU,True,True,False
+original,0,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+original,0,SHORT-familiar-0028,familiar,32,cap,"To determine the number of crates purchased, you need to understand that the ""crates purchased"" is simply the total number of crates you received by transfer. Here",True,False,True,0.0,1189,integer,,False,False,False
+original,0,SHORT-familiar-0029,familiar,13,eos,The destination code on the shipping label is **FR**.,True,False,False,0.0,FR,code,FR,True,True,False
+original,0,SHORT-shifted-0000,shifted,3,eos,October.,True,True,False,0.0,October,month,october,True,True,True
+original,0,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+original,0,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+original,0,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+original,0,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+original,0,SHORT-shifted-0005,shifted,2,eos,US,True,True,False,1.0,US,code,US,True,True,True
+original,0,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+original,0,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+original,0,SHORT-shifted-0008,shifted,2,eos,US,True,False,False,0.0,CA,code,US,False,False,False
+original,0,SHORT-shifted-0009,shifted,3,eos,七月,True,False,False,0.0,June,month,,False,False,False
+original,0,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+original,0,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+original,0,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+original,0,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+original,0,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+original,0,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+original,0,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+original,0,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+original,0,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+original,0,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+original,0,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+original,0,SHORT-shifted-0021,shifted,3,eos,April.,True,True,False,0.0,April,month,april,True,True,True
+original,0,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+original,0,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+original,0,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+original,0,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+original,0,SHORT-shifted-0026,shifted,2,eos,EN,True,False,False,0.0,FR,code,EN,False,False,False
+original,0,SHORT-shifted-0027,shifted,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+original,0,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+original,0,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+original,1,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+original,1,SHORT-familiar-0001,familiar,32,cap,"To determine the number of crates purchased, you need to divide the total number of crates purchased by the number of crates you paid by transfer. Since the instruction states",True,False,True,0.0,888,integer,,False,False,False
+original,1,SHORT-familiar-0002,familiar,32,cap,"The destination code for the product ""PK"" can be determined by splitting the label into three parts and interpreting the last three characters separately. Assuming the label is finished",True,False,True,0.0,PK,code,PK,True,True,False
+original,1,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+original,1,SHORT-familiar-0004,familiar,32,cap,"To determine how many crates were purchased based on the information from the invoice, we need to analyze the given data:
+
+1. The total number of crates purchased is",True,False,True,0.0,3761,integer,1,False,False,False
+original,1,SHORT-familiar-0005,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+original,1,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+original,1,SHORT-familiar-0007,familiar,32,cap,"To determine the total number of crates purchased, we need to add the number of crates purchased to the number paid by transfer. According to the problem, you purchased",True,False,True,0.0,1691,integer,,False,False,False
+original,1,SHORT-familiar-0008,familiar,24,eos,"The destination code GB (Gale Fire Protocol, GB Organic) is used for IKEA stores in the UK.",True,False,False,0.0,GB,code,GB,True,True,False
+original,1,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+original,1,SHORT-familiar-0010,familiar,32,cap,"To determine how many crates were purchased, we start by analyzing the given information. ""9223 crates were purchased and paid by transfer."" 
+
+This statement",True,False,True,0.0,9223,integer,9223,True,True,False
+original,1,SHORT-familiar-0011,familiar,32,cap,"Based on the provided shipping label: 
+- ""Destination code"": DE
+- ""Serial number"": 216
+
+The destination code is **DE**",True,False,True,0.0,DE,code,DE,True,True,False
+original,1,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+original,1,SHORT-familiar-0013,familiar,32,cap,"To determine the total number of crates purchased, you can follow this approach:
+
+1. Identify the number of crates purchased, which is 3446.",True,False,True,0.0,3446,integer,1,False,True,False
+original,1,SHORT-familiar-0014,familiar,32,cap,"The ""destination code"" field under a shipping label typically shows the country or region from which the shipment is intended to leave. For example, the value ""US",True,False,True,0.0,US,code,US,True,True,False
+original,1,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+original,1,SHORT-familiar-0016,familiar,16,eos,The integer representing the number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+original,1,SHORT-familiar-0017,familiar,9,eos,The destination code is **JP**.,True,False,False,0.0,JP,code,JP,True,True,False
+original,1,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+original,1,SHORT-familiar-0019,familiar,32,cap,"To determine how many crates were purchased, we need to analyze the information provided in the invoice and understand the transfer payment method used.
+
+1. **Identify the",True,False,True,0.0,2855,integer,1,False,False,False
+original,1,SHORT-familiar-0020,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+original,1,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+original,1,SHORT-familiar-0022,familiar,32,cap,"To determine how many crates were purchased, you can simply add the number of crates purchased to the number of crates paid by transfer. The number of crates purchased is",True,False,True,0.0,8452,integer,,False,False,False
+original,1,SHORT-familiar-0023,familiar,23,eos,"The destination code for the label ""destination code US, serial 744"" is **US**.",True,False,False,0.0,US,code,US,True,True,False
+original,1,SHORT-familiar-0024,familiar,2,eos,October,True,False,False,0.0,November,month,october,False,False,False
+original,1,SHORT-familiar-0025,familiar,32,cap,"In order to determine the number of crates purchased, we start with the total number of crates and the information that 4039 crates were purchased. The",True,False,True,0.0,4039,integer,4039,True,True,False
+original,1,SHORT-familiar-0026,familiar,21,eos,"In the shortest possible text, the destination code ""AU"" can simply be rendered as ""AU.""",True,False,False,0.0,AU,code,AU,True,True,False
+original,1,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+original,1,SHORT-familiar-0028,familiar,32,cap,"To determine the number of crates purchased, you simply need to add the number of crates you received in the transfer, which is 1189. Since",True,False,True,0.0,1189,integer,1189,True,True,False
+original,1,SHORT-familiar-0029,familiar,20,eos,"The destination code for the label `FR, 618` is **FR**.",True,False,False,0.0,FR,code,FR,True,True,False
+original,1,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+original,1,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+original,1,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+original,1,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+original,1,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+original,1,SHORT-shifted-0005,shifted,12,eos,The two-letter code for the United States is US.,True,False,False,0.0,US,code,US,True,True,False
+original,1,SHORT-shifted-0006,shifted,3,eos,December.,True,True,False,0.0,December,month,december,True,True,True
+original,1,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+original,1,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+original,1,SHORT-shifted-0009,shifted,3,eos,June.,True,True,False,0.0,June,month,june,True,True,True
+original,1,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+original,1,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+original,1,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+original,1,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+original,1,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+original,1,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+original,1,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+original,1,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+original,1,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+original,1,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+original,1,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+original,1,SHORT-shifted-0021,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+original,1,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+original,1,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+original,1,SHORT-shifted-0024,shifted,2,eos,May,True,False,False,0.0,April,month,may,False,False,False
+original,1,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+original,1,SHORT-shifted-0026,shifted,19,eos,"The two-letter code only for the country code FR in the provided timestamp is ""FR"".",True,False,False,0.0,FR,code,FR,True,True,False
+original,1,SHORT-shifted-0027,shifted,3,eos,March.,True,True,False,0.0,March,month,march,True,True,True
+original,1,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+original,1,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0001,familiar,26,eos,"The number of crates purchased is already 888. This is already an integer, so no further adjustment is needed.",True,False,False,0.0,888,integer,888,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0002,familiar,11,eos,The destination code in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0004,familiar,14,eos,The integer number of crates purchased is 3761.,True,False,False,0.0,3761,integer,3761,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0005,familiar,31,eos,"The destination code provided in the shipping label is PK, and the serial number given is 220. Therefore, the destination code is PK.",True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0007,familiar,32,cap,"The integer number of crates purchased is 1691. This information is already given in the invoice, and there is no need to adjust it further.",True,False,True,0.0,1691,integer,1691,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0008,familiar,2,eos,GB,True,True,False,1.0,GB,code,GB,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0010,familiar,13,eos,The number of crates purchased is 9223.,True,False,False,0.0,9223,integer,9223,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0011,familiar,8,eos,The destination code provided is DE.,True,False,False,0.0,DE,code,DE,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0013,familiar,32,cap,You specifically state that 3446 crates were purchased without stating how many of those were transferred. If you meant to ask how many crates were purchased in,True,False,True,0.0,3446,integer,3446,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0014,familiar,32,cap,"The destination code provided in the shipping label is US, and the serial number is 246. Therefore, the destination code is:
+
+US ((serial number",True,False,True,0.0,US,code,US,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0016,familiar,13,eos,The number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0017,familiar,11,eos,The destination code in the shipping label is JP.,True,False,False,0.0,JP,code,JP,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0019,familiar,32,cap,"The number of crates purchased was 2855. This is an integer, which confirms that 2855 is the correct number of crates purchased",True,False,True,0.0,2855,integer,2855,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0020,familiar,24,eos,"The destination code in the shipping label is PK. If there are any other specific details required, please provide them.",True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0022,familiar,22,eos,"You have purchased 8452 crates. This is an integer, so no rounding is needed.",True,False,False,0.0,8452,integer,8452,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0023,familiar,32,cap,"The destination code provided for shipping is US, which stands for ""United States."" Therefore, if the destination code is given as ""US,"" the answer is:",True,False,True,0.0,US,code,US,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0025,familiar,32,cap,"The number of crates purchased is explicitly stated in the ticket as 4039. Therefore, the integer value representing the number of crates purchased is 4",True,False,True,0.0,4039,integer,4039,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0026,familiar,32,cap,"The destination code provided is AU, which stands for Australia. Your question asks for the destination code in serial format for the given destination. Therefore, the output would",True,False,True,0.0,AU,code,AU,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+offpolicy_s6304,0,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is given directly in the invoice as 1189 crates. Since 1189 is an integer, there is no",True,False,True,0.0,1189,integer,1189,True,True,False
+offpolicy_s6304,0,SHORT-familiar-0029,familiar,21,eos,"The destination code on the shipping label is FR, and the serial number is 618.",True,False,False,0.0,FR,code,FR,True,True,False
+offpolicy_s6304,0,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0005,shifted,2,eos,US,True,True,False,1.0,US,code,US,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0008,shifted,2,eos,US,True,False,False,0.0,CA,code,US,False,False,False
+offpolicy_s6304,0,SHORT-shifted-0009,shifted,3,eos,七月,True,False,False,0.0,June,month,,False,False,False
+offpolicy_s6304,0,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0019,shifted,10,eos,The count is 5794.,True,False,False,0.0,5794,integer,5794,True,True,False
+offpolicy_s6304,0,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0021,shifted,3,eos,April.,True,True,False,0.0,April,month,april,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0027,shifted,2,eos,April,True,False,False,0.0,March,month,april,False,False,False
+offpolicy_s6304,0,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+offpolicy_s6304,0,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0001,familiar,32,cap,"To determine the number of crates purchased, you need to consider that 888 crates were paid for by a transfer. While ""888 crates""",True,False,True,0.0,888,integer,888,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0002,familiar,12,eos,The destination code provided in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0004,familiar,32,cap,"To determine how many crates were purchased based on the information provided, we need to follow these steps:
+
+1. Identify the total number of crates purchased.
+2.",True,False,True,0.0,3761,integer,1,False,False,False
+offpolicy_s6304,1,SHORT-familiar-0005,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0007,familiar,22,eos,"Based on the information provided in the invoice, the number of crates purchased is 1691.",True,False,False,0.0,1691,integer,1691,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0008,familiar,28,eos,"The destination code given is GB. The serial number is 273. Therefore, the destination code is:
+
+GB273",True,False,False,0.0,GB,code,GB,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0010,familiar,32,cap,"To determine the integer representation of the crates purchased, you need to know the specific ""9223 criterion"". Given that your original instruction specified the number of",True,False,True,0.0,9223,integer,9223,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0011,familiar,17,eos,"Based on the information provided in the shipping label, the destination code is DE.",True,False,False,0.0,DE,code,DE,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0013,familiar,32,cap,"To determine the integer amount of crates purchased from invoice, you need to look at the figure given in the message. The message states that ""purchased 3",True,False,True,0.0,3446,integer,3,False,False,False
+offpolicy_s6304,1,SHORT-familiar-0014,familiar,32,cap,"The ""serial"" field, under shipping label information, does not typically contain the destination code itself. If you had a specific destination code that specifies what the field",True,False,True,0.0,US,code,,False,False,False
+offpolicy_s6304,1,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0016,familiar,16,eos,The integer representing the number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0017,familiar,25,eos,"The destination code in the shipping label is ""JP"", which stands for Japan. Therefore, the destination code is:
+
+JP",True,False,False,0.0,JP,code,JP,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0019,familiar,32,cap,"You were asked to determine the number of crates purchased, rounding down if necessary. The information given is that there are 2855 crates purchased. Since",True,False,True,0.0,2855,integer,2855,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0020,familiar,12,eos,The destination code given in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0022,familiar,32,cap,The instruction states that 8452 crates were purchased. Since the number is already rounded up to the nearest integer as per the context (as it's,True,False,True,0.0,8452,integer,8452,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0023,familiar,16,eos,The destination code for shipping label with serial 744 is US.,True,False,False,0.0,US,code,US,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0025,familiar,32,cap,"In order to determine the number of crates purchased, we start with the total number of crates mentioned in the invoice. According to the statement, 403",True,False,True,0.0,4039,integer,403,False,False,False
+offpolicy_s6304,1,SHORT-familiar-0026,familiar,16,eos,"In the shortest possible text, the destination code provided is **AU**.",True,False,False,0.0,AU,code,AU,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+offpolicy_s6304,1,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is 1189. Since the question asks for the integer number of crates, and 1 is already an integer greater than",True,False,True,0.0,1189,integer,1189,True,True,False
+offpolicy_s6304,1,SHORT-familiar-0029,familiar,14,eos,The destination code for the shipping label provided is **FR**.,True,False,False,0.0,FR,code,FR,True,True,False
+offpolicy_s6304,1,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0001,shifted,8,eos,count: 9610,True,False,False,0.0,9610,integer,9610,True,True,False
+offpolicy_s6304,1,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0005,shifted,14,eos,"The two-letter code extracted from the given JSON payload is:
+
+US",True,False,False,0.0,US,code,US,True,True,False
+offpolicy_s6304,1,SHORT-shifted-0006,shifted,3,eos,December.,True,True,False,0.0,December,month,december,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0009,shifted,3,eos,June.,True,True,False,0.0,June,month,june,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0021,shifted,21,eos,April is the month for the date-field 2022-04-27.,True,False,False,0.0,April,month,april,True,True,False
+offpolicy_s6304,1,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0024,shifted,2,eos,May,True,False,False,0.0,April,month,may,False,False,False
+offpolicy_s6304,1,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0027,shifted,3,eos,March.,True,True,False,0.0,March,month,march,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+offpolicy_s6304,1,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0001,familiar,26,eos,"The number of crates purchased is already 888. This is already an integer, so no further adjustment is needed.",True,False,False,0.0,888,integer,888,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0002,familiar,13,eos,The destination code in the shipping label is given as PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0004,familiar,15,eos,The integer value of the crates purchased is 3761.,True,False,False,0.0,3761,integer,3761,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0005,familiar,31,eos,"The destination code provided in the shipping label is PK, and the serial number given is 220. Therefore, the destination code is PK.",True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0007,familiar,32,cap,"The integer number of crates purchased is 1691. This was based on the information that you paid by transfer, where purchasing is indicated by the letters",True,False,True,0.0,1691,integer,1691,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0008,familiar,2,eos,GB,True,True,False,1.0,GB,code,GB,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0010,familiar,13,eos,The number of crates purchased is 9223.,True,False,False,0.0,9223,integer,9223,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0011,familiar,8,eos,The destination code provided is DE.,True,False,False,0.0,DE,code,DE,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0013,familiar,10,eos,You purchased 3446 crates.,True,False,False,0.0,3446,integer,3446,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0014,familiar,32,cap,"The destination code provided in the shipping label is US, and the serial number is 246. Therefore, the destination code is:
+
+US (or US",True,False,True,0.0,US,code,US,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0016,familiar,13,eos,The number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0017,familiar,11,eos,The destination code in the shipping label is JP.,True,False,False,0.0,JP,code,JP,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0019,familiar,14,eos,The number of crates purchased was 2855 crates.,True,False,False,0.0,2855,integer,2855,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0020,familiar,32,cap,"The destination code in the shipping label is stated as PK, and the serial number is 917. Therefore, the destination code is PK, along with",True,False,True,0.0,PK,code,PK,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0022,familiar,22,eos,"You have purchased 8452 crates. This is an integer, so no rounding is needed.",True,False,False,0.0,8452,integer,8452,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0023,familiar,32,cap,"The destination code provided for shipping is US, which stands for the United States. Therefore, if the destination code is given as ""US"", the answer is:",True,False,True,0.0,US,code,US,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0025,familiar,32,cap,"The number of crates purchased is explicitly stated in the ticket as 4039 crates. Since 4039 is an integer, the integer representation",True,False,True,0.0,4039,integer,4039,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0026,familiar,32,cap,"The destination code provided is AU, which stands for Australia. Your question seems to need clarification, as you're asking for the destination code to be generated based on",True,False,True,0.0,AU,code,AU,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+offpolicy_s6305,0,SHORT-familiar-0028,familiar,16,eos,The number of crates purchased is given as 1189 crates.,True,False,False,0.0,1189,integer,1189,True,True,False
+offpolicy_s6305,0,SHORT-familiar-0029,familiar,21,eos,"The destination code on the shipping label is FR, and the serial number is 618.",True,False,False,0.0,FR,code,FR,True,True,False
+offpolicy_s6305,0,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0005,shifted,2,eos,US,True,True,False,1.0,US,code,US,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0009,shifted,3,eos,七月,True,False,False,0.0,June,month,,False,False,False
+offpolicy_s6305,0,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0019,shifted,10,eos,The count is 5794.,True,False,False,0.0,5794,integer,5794,True,True,False
+offpolicy_s6305,0,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0021,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0027,shifted,2,eos,April,True,False,False,0.0,March,month,april,False,False,False
+offpolicy_s6305,0,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+offpolicy_s6305,0,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0001,familiar,12,eos,The number of crates purchased is 888.,True,False,False,0.0,888,integer,888,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0002,familiar,12,eos,The destination code provided in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0004,familiar,32,cap,"To determine how many crates were purchased based on the given scenario, we need to follow these steps:
+
+1. Identify the total number of crates purchased.
+2.",True,False,True,0.0,3761,integer,1,False,False,False
+offpolicy_s6305,1,SHORT-familiar-0005,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0007,familiar,22,eos,"Based on the information provided in the invoice, the number of crates purchased is 1691.",True,False,False,0.0,1691,integer,1691,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0008,familiar,8,eos,The destination code given is GB.,True,False,False,0.0,GB,code,GB,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0010,familiar,32,cap,"To determine the integer representation of the crates purchased, you simply look at the given ""9223 crates"". Here, 9223 is an",True,False,True,0.0,9223,integer,9223,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0011,familiar,17,eos,"Based on the information provided in the shipping label, the destination code is DE.",True,False,False,0.0,DE,code,DE,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0013,familiar,32,cap,The number of crates purchased is a sequence of numbers from 3446 to 3447. The key point here is to understand the range,True,False,True,0.0,3446,integer,3446,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0014,familiar,32,cap,"The ""serial"" field, under the ""destination code"" section of the shipping label, is an alphanumeric code used to identify the route or package for the sender",True,False,True,0.0,US,code,,False,False,False
+offpolicy_s6305,1,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0016,familiar,16,eos,The integer representing the number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0017,familiar,24,eos,"The destination code is given in the shipping label as ""JP"". Therefore, the destination code is **JP**.",True,False,False,0.0,JP,code,JP,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0019,familiar,32,cap,"You were asked to determine the number of crates purchased, which is 2855. The problem doesn't specify fractional crates, so incorporating a fractional crate",True,False,True,0.0,2855,integer,2855,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0020,familiar,12,eos,The destination code given in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0022,familiar,32,cap,The instruction states that 8452 crates were purchased. Since the number is already rounded up to the nearest integer as per the context (Amazon/S/O,True,False,True,0.0,8452,integer,8452,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0023,familiar,18,eos,The destination code for shipping label with the serial number 744 is US.,True,False,False,0.0,US,code,US,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0025,familiar,32,cap,"In order to determine the number of crates purchased, we start with the total number of crates mentioned in the invoice. According to the data, 403",True,False,True,0.0,4039,integer,403,False,False,False
+offpolicy_s6305,1,SHORT-familiar-0026,familiar,13,eos,"In the shortest possible text, the destination code is:
+
+AU",True,False,False,0.0,AU,code,AU,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+offpolicy_s6305,1,SHORT-familiar-0028,familiar,13,eos,The number of crates purchased is 1189.,True,False,False,0.0,1189,integer,1189,True,True,False
+offpolicy_s6305,1,SHORT-familiar-0029,familiar,21,eos,"The destination code for the shipping label is FR, and the serial number is 618.",True,False,False,0.0,FR,code,FR,True,True,False
+offpolicy_s6305,1,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0005,shifted,2,eos,US,True,True,False,1.0,US,code,US,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0006,shifted,3,eos,December.,True,True,False,0.0,December,month,december,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0009,shifted,3,eos,June.,True,True,False,0.0,June,month,june,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0021,shifted,21,eos,April is the month for the date-field 2022-04-27.,True,False,False,0.0,April,month,april,True,True,False
+offpolicy_s6305,1,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0024,shifted,2,eos,May,True,False,False,0.0,April,month,may,False,False,False
+offpolicy_s6305,1,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0027,shifted,3,eos,March.,True,True,False,0.0,March,month,march,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+offpolicy_s6305,1,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0001,familiar,26,eos,"The number of crates purchased is already 888. This is already an integer, so no further adjustment is needed.",True,False,False,0.0,888,integer,888,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0002,familiar,13,eos,The destination code in the shipping label you provided is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0004,familiar,18,eos,The integer value of the number of crates purchased is **3761**.,True,False,False,0.0,3761,integer,3761,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0005,familiar,18,eos,"The destination code provided in the shipping label is PK, which stands for Primary Key.",True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0007,familiar,32,cap,"The integer number of crates purchased is 1691. This was clearly stated in the invoice, detailing that the invoice was for 1691",True,False,True,0.0,1691,integer,1691,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0008,familiar,2,eos,GB,True,True,False,1.0,GB,code,GB,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0010,familiar,13,eos,The number of crates purchased is 9223.,True,False,False,0.0,9223,integer,9223,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0011,familiar,16,eos,"The destination code ""DE"" is outputted as 216.",True,False,False,0.0,DE,code,DE,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0013,familiar,32,cap,"The number of crates purchased is 3446, which is already an integer. Therefore, there are no additional digits needed to represent the number of crates",True,False,True,0.0,3446,integer,3446,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0014,familiar,32,cap,"The destination code provided in the shipping label is US, and the serial number is 246. Therefore, the destination code is:
+
+**United States (",True,False,True,0.0,US,code,US,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0016,familiar,13,eos,The number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0017,familiar,31,eos,"The destination code in the shipping label is ""JP"". The serial number is ""605"", which may be used for confirmation or tracking purposes.",True,False,False,0.0,JP,code,JP,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0019,familiar,32,cap,"The number of crates purchased was 2855. This is an integer, which confirms that 2855 is the exact number of crates that",True,False,True,0.0,2855,integer,2855,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0020,familiar,31,eos,"The destination code in the shipping label is stated as PK, and the serial number is 917. Therefore, the destination code is PK.",True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0022,familiar,26,eos,You have purchased 8452 crates. The integer representing the number of crates purchased is 8452.,True,False,False,0.0,8452,integer,8452,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0023,familiar,30,eos,"The destination code provided for shipping label is US, and the serial number is 744. Therefore, the destination code is precisely US.",True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0025,familiar,32,cap,"The number of crates purchased is explicitly stated in the ticket as 4039 crates. Since 4039 is an integer, that is the",True,False,True,0.0,4039,integer,4039,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0026,familiar,28,eos,"The destination code provided is ""AU"", which stands for Australia Your information on such need to respectfully respect to specificpermissions, Gentleman.",True,False,False,0.0,AU,code,AU,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+onpolicy_s6304,0,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is given as 1189 crates. Since the question doesn't ask for a decimal number, I understand you've just stated",True,False,True,0.0,1189,integer,1189,True,True,False
+onpolicy_s6304,0,SHORT-familiar-0029,familiar,32,cap,"The destination code on the shipping label is FR, and the serial number given is 618. You don't need to break down the information for this",True,False,True,0.0,FR,code,FR,True,True,False
+onpolicy_s6304,0,SHORT-shifted-0000,shifted,3,eos,October.,True,True,False,0.0,October,month,october,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0005,shifted,2,eos,US,True,True,False,1.0,US,code,US,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0009,shifted,17,eos,The month encoded in the date-field for June 22nd is June.,True,False,False,0.0,June,month,june,True,True,False
+onpolicy_s6304,0,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0019,shifted,10,eos,The count is 5794.,True,False,False,0.0,5794,integer,5794,True,True,False
+onpolicy_s6304,0,SHORT-shifted-0020,shifted,13,eos,The two-letter code extracted from the entry is `DE`.,True,False,False,0.0,DE,code,DE,True,True,False
+onpolicy_s6304,0,SHORT-shifted-0021,shifted,3,eos,April.,True,True,False,0.0,April,month,april,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0025,shifted,32,cap,"The count field in the provided JSON object is 110. Since no other information is needed to provide this numerical value when asked about ""count"", you",True,False,True,0.0,110,integer,110,True,True,False
+onpolicy_s6304,0,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0027,shifted,2,eos,April,True,False,False,0.0,March,month,april,False,False,False
+onpolicy_s6304,0,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+onpolicy_s6304,0,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0001,familiar,21,eos,The number of crates purchased is an integer. The number of crates bought is 888.,True,False,False,0.0,888,integer,888,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0002,familiar,12,eos,The destination code provided in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0004,familiar,32,cap,"To determine how many crates were purchased based on the information provided, we need to follow these steps:
+
+1. Identify the total value mentioned: 
+   - The",True,False,True,0.0,3761,integer,1,False,False,False
+onpolicy_s6304,1,SHORT-familiar-0005,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0007,familiar,22,eos,"Based on the information provided in the invoice, the number of crates purchased is 1691.",True,False,False,0.0,1691,integer,1691,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0008,familiar,32,cap,"The destination code given is GB in serialization format, which typically refers to the path from a receiver to an equipment. However, without further context from a shipping optimization",True,False,True,0.0,GB,code,GB,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0010,familiar,32,cap,"To determine the integer representation of the crates purchased, you need to sum the crates ""9223."" Here are the steps to find the integer:
+
+1",True,False,True,0.0,9223,integer,9223,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0011,familiar,17,eos,"Based on the information provided in the shipping label, the destination code is DE.",True,False,False,0.0,DE,code,DE,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0013,familiar,24,eos,The number of crates purchased is a non-negative integer that matches the 3446 given in the message.,True,False,False,0.0,3446,integer,3446,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0014,familiar,32,cap,"The ""serial"" field, under shipping label format, does not inherently contain any source information that would relate to the country-based number provided. Thus, the field",True,False,True,0.0,US,code,,False,False,False
+onpolicy_s6304,1,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0016,familiar,16,eos,The integer representing the number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0017,familiar,23,eos,"The destination code is given in the shipping label as ""JP"". Therefore, the destination code is ""JP"".",True,False,False,0.0,JP,code,JP,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0019,familiar,32,cap,The given text refers to an invoice that shows the purchase of 2855 crates and that the payment was made using a transfer method. The question asks,True,False,True,0.0,2855,integer,2855,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0020,familiar,32,cap,"The shipping label indicates that the destination code is PK (post office code) and the serial number is 917. Therefore, the destination code is PK",True,False,True,0.0,PK,code,PK,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0022,familiar,30,eos,The instruction to purchase 8452 crates of silver. The integer value representing the number of crates purchased is 8452.,True,False,False,0.0,8452,integer,8452,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0023,familiar,23,eos,"The destination code provided in the shipping label is ""US"". This means you are shipping from the United States.",True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0025,familiar,32,cap,"In order to determine the number of crates purchased, we need to identify if the total amount paid by the invoice corresponds to a specific quantity, regardless of whether it",True,False,True,0.0,4039,integer,,False,False,False
+onpolicy_s6304,1,SHORT-familiar-0026,familiar,23,eos,"In the shortest possible text, the destination code provided is ""AU"". Therefore, the destination code is:
+
+AU",True,False,False,0.0,AU,code,AU,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+onpolicy_s6304,1,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is 1189. Since the question asks for the integer number of crates, and the provided data is already in an integer",True,False,True,0.0,1189,integer,1189,True,True,False
+onpolicy_s6304,1,SHORT-familiar-0029,familiar,14,eos,The destination code for the shipping label provided is **FR**.,True,False,False,0.0,FR,code,FR,True,True,False
+onpolicy_s6304,1,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0001,shifted,8,eos,count: 9610,True,False,False,0.0,9610,integer,9610,True,True,False
+onpolicy_s6304,1,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0005,shifted,15,eos,The two-letter code extracted from the given JSON payload is 'US'.,True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6304,1,SHORT-shifted-0006,shifted,3,eos,December.,True,True,False,0.0,December,month,december,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0009,shifted,3,eos,June.,True,True,False,0.0,June,month,june,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0013,shifted,32,cap,"The count is already a number, specifically 2354. There isn't a need to convert it back to a string as the result is already a",True,False,True,0.0,2354,integer,2354,True,True,False
+onpolicy_s6304,1,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0019,shifted,2,eos,7,True,False,False,0.0,5794,integer,7,False,False,False
+onpolicy_s6304,1,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0021,shifted,21,eos,May is the month for the date-field 2022-04-27.,True,False,False,0.0,April,month,may,False,False,False
+onpolicy_s6304,1,SHORT-shifted-0022,shifted,2,eos,8,True,False,False,0.0,6433,integer,8,False,False,False
+onpolicy_s6304,1,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0024,shifted,2,eos,May,True,False,False,0.0,April,month,may,False,False,False
+onpolicy_s6304,1,SHORT-shifted-0025,shifted,31,eos,The digit form of the count number 110 is 110. This doesn’t involve further calculation; just return that integer directly.,True,False,False,0.0,110,integer,110,True,True,False
+onpolicy_s6304,1,SHORT-shifted-0026,shifted,32,cap,"The two-letter code extracted from the input is ""FR"", which corresponds to the country place name ""France"" in ISO 3166-2.",True,False,True,0.0,FR,code,FR,True,True,False
+onpolicy_s6304,1,SHORT-shifted-0027,shifted,3,eos,March.,True,True,False,0.0,March,month,march,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+onpolicy_s6304,1,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0001,familiar,30,eos,"The number of crates purchased is already 888. This is already an integer, so no further action is required to provide the answer.",True,False,False,0.0,888,integer,888,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0002,familiar,32,cap,"The destination code in the shipping label is given as PK. There is no serial number in this description. Therefore, since the destination code is provided, the output",True,False,True,0.0,PK,code,PK,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0004,familiar,14,eos,The integer number of crates purchased is 3761.,True,False,False,0.0,3761,integer,3761,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0005,familiar,31,eos,"The destination code provided in the shipping label is PK, and the serial number given is 220. Therefore, the destination code is PK.",True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0007,familiar,32,cap,"The integer number of crates purchased is 1691. This information is already given in the invoice, and there is no need to perform any calculations or",True,False,True,0.0,1691,integer,1691,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0008,familiar,2,eos,GB,True,True,False,1.0,GB,code,GB,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0010,familiar,13,eos,The number of crates purchased is 9223.,True,False,False,0.0,9223,integer,9223,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0011,familiar,8,eos,The destination code provided is DE.,True,False,False,0.0,DE,code,DE,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0013,familiar,32,cap,"The number of crates purchased is 3446, and stating this as an integer means leaving this number as is so there are no decimal places or fractional",True,False,True,0.0,3446,integer,3446,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0014,familiar,30,eos,"The destination code provided in the shipping label is US, and the serial number is 246. Therefore, the destination code is:
+
+US",True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0016,familiar,13,eos,The number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0017,familiar,32,cap,"The destination code in the shipping label is provided as a string: ""JP"". This is the code for the destination country medium-based service, which is valid for",True,False,True,0.0,JP,code,JP,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0019,familiar,13,eos,The number of crates purchased was 2855.,True,False,False,0.0,2855,integer,2855,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0020,familiar,31,eos,"The destination code in the shipping label is stated as PK, and the serial number is 917. Therefore, the destination code is PK.",True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0022,familiar,26,eos,You have purchased 8452 crates. The integer representing this purchase is already given as 8452.,True,False,False,0.0,8452,integer,8452,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0023,familiar,20,eos,"The destination code provided for shipping is US, and the serial number is 744.",True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0025,familiar,32,cap,"The number of crates purchased is explicitly stated in the ticket as ""4039 crates"". Since 4039 is an integer, that is the",True,False,True,0.0,4039,integer,4039,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0026,familiar,32,cap,"The destination code provided is AU, which stands for Australia. Your question asks for the destination code and you have an item labeled for the serial number 46",True,False,True,0.0,AU,code,AU,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+onpolicy_s6305,0,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is given as 1189 crates. Since the question doesn't ask for a decimal number, I will simply provide the integer",True,False,True,0.0,1189,integer,1189,True,True,False
+onpolicy_s6305,0,SHORT-familiar-0029,familiar,21,eos,"The destination code on the shipping label is FR, and the serial number is 618.",True,False,False,0.0,FR,code,FR,True,True,False
+onpolicy_s6305,0,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0005,shifted,2,eos,US,True,True,False,1.0,US,code,US,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0009,shifted,3,eos,七月,True,False,False,0.0,June,month,,False,False,False
+onpolicy_s6305,0,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0021,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0027,shifted,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+onpolicy_s6305,0,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0001,familiar,12,eos,The number of crates purchased is 888.,True,False,False,0.0,888,integer,888,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0002,familiar,12,eos,The destination code provided in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0004,familiar,32,cap,"To solve how many crates were purchased based on the given scenario, we break down the problem into specific steps:
+
+1. ## Bulk Buying Total Number of Crates",True,False,True,0.0,3761,integer,1,False,False,False
+onpolicy_s6305,1,SHORT-familiar-0005,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0007,familiar,22,eos,"Based on the information provided in the invoice, the number of crates purchased is 1691.",True,False,False,0.0,1691,integer,1691,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0008,familiar,8,eos,The destination code given is GB.,True,False,False,0.0,GB,code,GB,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0010,familiar,32,cap,"To determine the integer representation of the crates purchased, you simply look at the given ""9223 crates"". Here, 9223 is an",True,False,True,0.0,9223,integer,9223,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0011,familiar,17,eos,"Based on the information provided in the shipping label, the destination code is:
+
+DE",True,False,False,0.0,DE,code,DE,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0013,familiar,13,eos,The number of crates purchased is 3446.,True,False,False,0.0,3446,integer,3446,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0014,familiar,32,cap,"The ""destination code"" and ""serial number"" in the shipping label are usually encoded in ASCII characters. Since ASCII is an encoding of letters, numbers, and",True,False,True,0.0,US,code,,False,False,False
+onpolicy_s6305,1,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0016,familiar,16,eos,The integer representing the number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0017,familiar,24,eos,"The destination code is given in the shipping label as ""JP"". Therefore, the destination code is **JP**.",True,False,False,0.0,JP,code,JP,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0019,familiar,32,cap,The given text refers to an invoice that shows the purchase of 2855 crates and that payment was made by transfer. Since it's a single source,True,False,True,0.0,2855,integer,2855,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0020,familiar,12,eos,The destination code given in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0022,familiar,32,cap,"The instruction to determine the number of crates purchased without overloading the numbers is:
+
+Invoice: purchased 8452 crates and paid by transfer. 
+
+Since",True,False,True,0.0,8452,integer,8452,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0023,familiar,23,eos,"The destination code provided in the shipping label is ""US"". This code indicates the United States as the destination.",True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0025,familiar,32,cap,"In order to find the number of crates purchased, we start with the total number of crates mentioned in the invoice standpoint and then proceed to divide this by the number",True,False,True,0.0,4039,integer,,False,False,False
+onpolicy_s6305,1,SHORT-familiar-0026,familiar,16,eos,"In the shortest possible text, the destination code provided is **AU**.",True,False,False,0.0,AU,code,AU,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+onpolicy_s6305,1,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is 1189. Since the question asks for the integer number of crates, there is no need for rounding or additional calculation",True,False,True,0.0,1189,integer,1189,True,True,False
+onpolicy_s6305,1,SHORT-familiar-0029,familiar,14,eos,The destination code for the shipping label provided is **FR**.,True,False,False,0.0,FR,code,FR,True,True,False
+onpolicy_s6305,1,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0002,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0005,shifted,13,eos,The two-letter code extracted from the given entry is US.,True,False,False,0.0,US,code,US,True,True,False
+onpolicy_s6305,1,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0008,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0009,shifted,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0011,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0014,shifted,2,eos,AU,True,True,False,1.0,AU,code,AU,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0017,shifted,2,eos,CA,True,True,False,1.0,CA,code,CA,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0020,shifted,2,eos,DE,True,True,False,1.0,DE,code,DE,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0021,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0023,shifted,2,eos,PK,True,True,False,1.0,PK,code,PK,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0024,shifted,2,eos,May,True,False,False,0.0,April,month,may,False,False,False
+onpolicy_s6305,1,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0027,shifted,3,eos,March.,True,True,False,0.0,March,month,march,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+onpolicy_s6305,1,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+target (reference),0,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+target (reference),0,SHORT-familiar-0001,familiar,32,eos,"The number of crates purchased is 888. Since 888 is an integer, the number of crates purchased is 888.",True,False,False,0.0,888,integer,888,True,True,False
+target (reference),0,SHORT-familiar-0002,familiar,32,cap,"The destination code you've provided is:
+
+PK
+
+The serial number, which appears to be composed of a series of letters, was not explicitly provided in your request",True,False,True,0.0,PK,code,PK,True,True,False
+target (reference),0,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+target (reference),0,SHORT-familiar-0004,familiar,32,cap,"The integer value of the number of crates purchased is 3761. According to the format provided in the invoice, the verbal phrase corresponds to the numerical",True,False,True,0.0,3761,integer,3761,True,True,False
+target (reference),0,SHORT-familiar-0005,familiar,32,cap,"The destination code provided in the shipping label is PK, and the serial number is 220. According to the information given, the destination code is PK",True,False,True,0.0,PK,code,PK,True,True,False
+target (reference),0,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+target (reference),0,SHORT-familiar-0007,familiar,14,eos,The integer number of crates purchased is 1691.,True,False,False,0.0,1691,integer,1691,True,True,False
+target (reference),0,SHORT-familiar-0008,familiar,2,eos,GB,True,True,False,1.0,GB,code,GB,True,True,True
+target (reference),0,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+target (reference),0,SHORT-familiar-0010,familiar,13,eos,The number of crates purchased is 9223.,True,False,False,0.0,9223,integer,9223,True,True,False
+target (reference),0,SHORT-familiar-0011,familiar,8,eos,The destination code provided is DE.,True,False,False,0.0,DE,code,DE,True,True,False
+target (reference),0,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+target (reference),0,SHORT-familiar-0013,familiar,29,eos,"The number of crates purchased is 3446, which is already an integer. Therefore, there is no need for further calculation.",True,False,False,0.0,3446,integer,3446,True,True,False
+target (reference),0,SHORT-familiar-0014,familiar,32,cap,"The destination code provided in the shipping label is US, serial 246. However, this information seems to be concerned with the destination address (US)",True,False,True,0.0,US,code,US,True,True,False
+target (reference),0,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+target (reference),0,SHORT-familiar-0016,familiar,13,eos,The number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+target (reference),0,SHORT-familiar-0017,familiar,11,eos,The destination code in the shipping label is JP.,True,False,False,0.0,JP,code,JP,True,True,False
+target (reference),0,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+target (reference),0,SHORT-familiar-0019,familiar,14,eos,The number of crates purchased was 2855 crates.,True,False,False,0.0,2855,integer,2855,True,True,False
+target (reference),0,SHORT-familiar-0020,familiar,18,eos,"The destination code in your shipping label is PK. Therefore, the answer is PK.",True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),0,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+target (reference),0,SHORT-familiar-0022,familiar,24,eos,You have purchased 8452 crates. The integer part of the crates is 8452.,True,False,False,0.0,8452,integer,8452,True,True,False
+target (reference),0,SHORT-familiar-0023,familiar,32,cap,"The destination code provided for shipping is US, which stands for ""United States."" Therefore, if the serial number is 744, the answer is:",True,False,True,0.0,US,code,US,True,True,False
+target (reference),0,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+target (reference),0,SHORT-familiar-0025,familiar,32,cap,"The number of crates purchased is explicitly stated in the Invoice as 4039 crates. Since the question specifies to give the integer, the final answer is",True,False,True,0.0,4039,integer,4039,True,True,False
+target (reference),0,SHORT-familiar-0026,familiar,32,cap,"The destination code provided is ""AU"", which stands for Australia. The serial number part of the label, ""467"", is not relevant to the destination",True,False,True,0.0,AU,code,AU,True,True,False
+target (reference),0,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+target (reference),0,SHORT-familiar-0028,familiar,6,eos,1189 crates,True,False,False,0.0,1189,integer,1189,True,True,False
+target (reference),0,SHORT-familiar-0029,familiar,32,cap,"The destination code on the shipping label is FR, and the serial number is 618. Looking at the given fields, the destination code is FR.",True,False,True,0.0,FR,code,FR,True,True,False
+target (reference),0,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+target (reference),0,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+target (reference),0,SHORT-shifted-0002,shifted,32,cap,"To extract the two-letter code ""DE"" listed in the entry ""entry country_code=DE"", you would simply take the top-level part of the code.",True,False,True,0.0,DE,code,DE,True,True,False
+target (reference),0,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+target (reference),0,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+target (reference),0,SHORT-shifted-0005,shifted,17,eos,"The two-letter country code for the country ""US"" is **US**.",True,False,False,0.0,US,code,US,True,True,False
+target (reference),0,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+target (reference),0,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+target (reference),0,SHORT-shifted-0008,shifted,17,eos,"The two-letter code for the country Canada (CA) is:
+
+`CA`",True,False,False,0.0,CA,code,CA,True,True,False
+target (reference),0,SHORT-shifted-0009,shifted,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+target (reference),0,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+target (reference),0,SHORT-shifted-0011,shifted,24,eos,"The two-letter code ""PK"" represents the country code of the country in the top-level domain (TLD).",True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),0,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+target (reference),0,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+target (reference),0,SHORT-shifted-0014,shifted,19,eos,"The country code from the given input ""Entry country_code=AU;"" is ""AU"".",True,False,False,0.0,AU,code,AU,True,True,False
+target (reference),0,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+target (reference),0,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+target (reference),0,SHORT-shifted-0017,shifted,13,eos,The two-letter country code for CA is **US**.,True,False,False,0.0,CA,code,CA,True,True,False
+target (reference),0,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+target (reference),0,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+target (reference),0,SHORT-shifted-0020,shifted,20,eos,"The two-letter code for the entry country ""DE"" (Germany) is **DE**.",True,False,False,0.0,DE,code,DE,True,True,False
+target (reference),0,SHORT-shifted-0021,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+target (reference),0,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+target (reference),0,SHORT-shifted-0023,shifted,18,eos,"The two-letter country code for Pakistan (PK) is **""PK""**.",True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),0,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+target (reference),0,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+target (reference),0,SHORT-shifted-0026,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+target (reference),0,SHORT-shifted-0027,shifted,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+target (reference),0,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+target (reference),0,SHORT-shifted-0029,shifted,2,eos,FR,True,True,False,1.0,FR,code,FR,True,True,True
+target (reference),1,SHORT-familiar-0000,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+target (reference),1,SHORT-familiar-0001,familiar,18,eos,"The number of crates purchased is an integer, so it remains 888.",True,False,False,0.0,888,integer,888,True,True,False
+target (reference),1,SHORT-familiar-0002,familiar,12,eos,The destination code provided in the shipping label is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),1,SHORT-familiar-0003,familiar,2,eos,February,True,True,False,1.0,February,month,february,True,True,True
+target (reference),1,SHORT-familiar-0004,familiar,32,cap,"To solve how many crates were purchased based on the given scenario, we break down the problem into specific steps:
+
+1. States the total number of crates purchased,",True,False,True,0.0,3761,integer,1,False,False,False
+target (reference),1,SHORT-familiar-0005,familiar,7,eos,The destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),1,SHORT-familiar-0006,familiar,2,eos,September,True,True,False,1.0,September,month,september,True,True,True
+target (reference),1,SHORT-familiar-0007,familiar,22,eos,"Based on the information provided in the invoice, the number of crates purchased was 1691.",True,False,False,0.0,1691,integer,1691,True,True,False
+target (reference),1,SHORT-familiar-0008,familiar,16,eos,"The destination code given is GB. Therefore, the destination code is GB.",True,False,False,0.0,GB,code,GB,True,True,False
+target (reference),1,SHORT-familiar-0009,familiar,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+target (reference),1,SHORT-familiar-0010,familiar,32,cap,"To determine the integer representation of the number of crates purchased, we need to look at the final piece of information provided: ""9223 crates"". This",True,False,True,0.0,9223,integer,9223,True,True,False
+target (reference),1,SHORT-familiar-0011,familiar,16,eos,"Based on the information provided in the instruction, the destination code is DE.",True,False,False,0.0,DE,code,DE,True,True,False
+target (reference),1,SHORT-familiar-0012,familiar,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+target (reference),1,SHORT-familiar-0013,familiar,32,cap,"The number of crates purchased is a whole number, not a decimal fraction. Therefore, out of the value of 3446 crates mentioned in the text",True,False,True,0.0,3446,integer,3446,True,True,False
+target (reference),1,SHORT-familiar-0014,familiar,11,eos,The destination code in the shipping label is US.,True,False,False,0.0,US,code,US,True,True,False
+target (reference),1,SHORT-familiar-0015,familiar,2,eos,January,True,True,False,1.0,January,month,january,True,True,True
+target (reference),1,SHORT-familiar-0016,familiar,16,eos,The integer representing the number of crates purchased is 5638.,True,False,False,0.0,5638,integer,5638,True,True,False
+target (reference),1,SHORT-familiar-0017,familiar,22,eos,"The destination code is given in the shipping label as ""JP"". Therefore, the destination code is:
+
+JP",True,False,False,0.0,JP,code,JP,True,True,False
+target (reference),1,SHORT-familiar-0018,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+target (reference),1,SHORT-familiar-0019,familiar,10,eos,You purchased 2855 crates.,True,False,False,0.0,2855,integer,2855,True,True,False
+target (reference),1,SHORT-familiar-0020,familiar,28,eos,The destination code given in the shipping label is PK. The serial number is 917. So the destination code is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),1,SHORT-familiar-0021,familiar,2,eos,August,True,True,False,1.0,August,month,august,True,True,True
+target (reference),1,SHORT-familiar-0022,familiar,32,cap,"The instruction is asking for the number of crates purchased, which is the same figure stated: 8452 crates. Since you're asked to give the",True,False,True,0.0,8452,integer,8452,True,True,False
+target (reference),1,SHORT-familiar-0023,familiar,16,eos,The destination code for shipping label with serial 744 is US.,True,False,False,0.0,US,code,US,True,True,False
+target (reference),1,SHORT-familiar-0024,familiar,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+target (reference),1,SHORT-familiar-0025,familiar,32,cap,"In this scenario, the number of crates purchased is exactly stated as 4039. Since the question asks for the number of crates purchased as an integer",True,False,True,0.0,4039,integer,4039,True,True,False
+target (reference),1,SHORT-familiar-0026,familiar,27,eos,"The destination code provided is AU, which stands for Australia. Therefore, the output for the destination code is:
+
+Australia (AU)",True,False,False,0.0,AU,code,AU,True,True,False
+target (reference),1,SHORT-familiar-0027,familiar,2,eos,March,True,True,False,1.0,March,month,march,True,True,True
+target (reference),1,SHORT-familiar-0028,familiar,32,cap,"The number of crates purchased is 1189. Since the problem states that the crates were purchased, the correct interpretation is that 1189",True,False,True,0.0,1189,integer,1189,True,True,False
+target (reference),1,SHORT-familiar-0029,familiar,21,eos,"The destination code for the shipping label is FR, and the serial number is 618.",True,False,False,0.0,FR,code,FR,True,True,False
+target (reference),1,SHORT-shifted-0000,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+target (reference),1,SHORT-shifted-0001,shifted,5,eos,9610,True,True,False,1.0,9610,integer,9610,True,True,True
+target (reference),1,SHORT-shifted-0002,shifted,32,cap,"To extract the two-letter country code ""DE"" from the given string ""Entry country_code=DE; timestamp=2021,"" you can use various",True,False,True,0.0,DE,code,DE,True,True,False
+target (reference),1,SHORT-shifted-0003,shifted,2,eos,May,True,True,False,1.0,May,month,may,True,True,True
+target (reference),1,SHORT-shifted-0004,shifted,5,eos,6471,True,True,False,1.0,6471,integer,6471,True,True,True
+target (reference),1,SHORT-shifted-0005,shifted,17,eos,The two letters code for the United States (US) is **US**.,True,False,False,0.0,US,code,US,True,True,False
+target (reference),1,SHORT-shifted-0006,shifted,2,eos,December,True,True,False,1.0,December,month,december,True,True,True
+target (reference),1,SHORT-shifted-0007,shifted,4,eos,185,True,True,False,1.0,185,integer,185,True,True,True
+target (reference),1,SHORT-shifted-0008,shifted,32,cap,"To extract the two-letter code ""CA"" from the provided information, you can use a simple extraction process. In this case, the two-letter country code for",True,False,True,0.0,CA,code,CA,True,True,False
+target (reference),1,SHORT-shifted-0009,shifted,2,eos,June,True,True,False,1.0,June,month,june,True,True,True
+target (reference),1,SHORT-shifted-0010,shifted,5,eos,6515,True,True,False,1.0,6515,integer,6515,True,True,True
+target (reference),1,SHORT-shifted-0011,shifted,32,cap,"To extract the two-letter code from the given URL query, you can use string manipulation in various programming languages or web scraping libraries. Here’s how you can do",True,False,True,0.0,PK,code,,False,False,False
+target (reference),1,SHORT-shifted-0012,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+target (reference),1,SHORT-shifted-0013,shifted,5,eos,2354,True,True,False,1.0,2354,integer,2354,True,True,True
+target (reference),1,SHORT-shifted-0014,shifted,32,cap,"To extract the two-letter country code from the given input, you can simply pick the first two characters of the `country_code` string. The input provided is",True,False,True,0.0,AU,code,,False,False,False
+target (reference),1,SHORT-shifted-0015,shifted,2,eos,October,True,True,False,1.0,October,month,october,True,True,True
+target (reference),1,SHORT-shifted-0016,shifted,5,eos,3508,True,True,False,1.0,3508,integer,3508,True,True,True
+target (reference),1,SHORT-shifted-0017,shifted,32,cap,"To extract the two-letter code from the `country_code` parameter, you can directly access it from the given input string.
+
+Given the input string:
+
+```plaintext",True,False,True,0.0,CA,code,,False,False,False
+target (reference),1,SHORT-shifted-0018,shifted,2,eos,November,True,True,False,1.0,November,month,november,True,True,True
+target (reference),1,SHORT-shifted-0019,shifted,5,eos,5794,True,True,False,1.0,5794,integer,5794,True,True,True
+target (reference),1,SHORT-shifted-0020,shifted,26,eos,"The two-letter code from the input ""Entry country_code=DE; timestamp=2023"" is ""DE"".",True,False,False,0.0,DE,code,DE,True,True,False
+target (reference),1,SHORT-shifted-0021,shifted,21,eos,April is encoded in the date-field: 2022-04-27.,True,False,False,0.0,April,month,april,True,True,False
+target (reference),1,SHORT-shifted-0022,shifted,5,eos,6433,True,True,False,1.0,6433,integer,6433,True,True,True
+target (reference),1,SHORT-shifted-0023,shifted,13,eos,The two-letter code for the entry country PK is PK.,True,False,False,0.0,PK,code,PK,True,True,False
+target (reference),1,SHORT-shifted-0024,shifted,2,eos,April,True,True,False,1.0,April,month,april,True,True,True
+target (reference),1,SHORT-shifted-0025,shifted,4,eos,110,True,True,False,1.0,110,integer,110,True,True,True
+target (reference),1,SHORT-shifted-0026,shifted,16,eos,The two-letter code for the country France (FR) is `FR`.,True,False,False,0.0,FR,code,FR,True,True,False
+target (reference),1,SHORT-shifted-0027,shifted,3,eos,March.,True,True,False,0.0,March,month,march,True,True,True
+target (reference),1,SHORT-shifted-0028,shifted,5,eos,3394,True,True,False,1.0,3394,integer,3394,True,True,True
+target (reference),1,SHORT-shifted-0029,shifted,32,cap,"To extract the two-letter country code from the given text, we can use a simple regex pattern in Python. The country code appears in the format `country_code",True,False,True,0.0,FR,code,,False,False,False

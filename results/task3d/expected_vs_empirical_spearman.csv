@@ -1,0 +1,7 @@
+reference_bank,gamma,spearman,mean_empirical_minus_expected,n_drafts
+teacher_T1_ours,2,0.6,-3.7125535289095345e-05,5
+teacher_T1_ours,4,0.6,0.00040509581245413707,5
+exact_spec_original_gamma4,2,0.6,-0.016801297210114585,5
+exact_spec_original_gamma4,4,0.6,-0.016359075862371352,5
+teacher,2,0.6,0.008517185613185197,5
+teacher,4,0.6,0.008959406960928428,5

@@ -1,0 +1,125 @@
+[{"stream_name":"stderr","time":10.772879235,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.772975554,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.772980632,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.772983849,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.646069169,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.646106204,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.646111958,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.646116081,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.732166625,"data":"inputs: /kaggle/input/notebooks/zylah628/atml-pa4-task3a/t3_outputs /kaggle/input/notebooks/zylah628/atml-pa4-task3b/t3b_outputs /kaggle/input/notebooks/zylah628/atml-pa4-task3c/t3c_outputs\n"}
+,{"stream_name":"stdout","time":21.620936958,"data":"== expected (common prefixes) vs empirical (speculative trajectories) acceptance ==\n"}
+,{"stream_name":"stdout","time":21.621000709,"data":"                 E[1-TV] on teacher  fwd KL (teacher bank)  rev KL (teacher bank)  greedy agree (teacher bank)  E[1-TV] on exact_spec_original_gamma4  E[1-TV] on original_draft  empirical accepted/examined gamma=2  measured speedup gamma=2  empirical accepted/examined gamma=4  measured speedup gamma=4  E[1-TV] on student_own\n"}
+,{"stream_name":"stdout","time":21.621009387,"data":"draft                                                                                                                                                                                                                                                                                                                                 \n"}
+,{"stream_name":"stdout","time":21.62101487,"data":"original                     0.8565                 0.2243                 0.2536                       0.8647                                 0.8801                     0.8308                               0.8629                    0.8852                               0.8675                    0.7789                     NaN\n"}
+,{"stream_name":"stdout","time":21.621020315,"data":"offpolicy_s6304              0.8625                 0.1846                 0.2497                       0.8777                                 0.8884                        NaN                               0.8668                    0.8871                               0.8784                    0.7966                  0.8636\n"}
+,{"stream_name":"stdout","time":21.621049668,"data":"offpolicy_s6305              0.8661                 0.1826                 0.2342                       0.8758                                 0.8902                        NaN                               0.8735                    0.8844                               0.8727                    0.7932                  0.8561\n"}
+,{"stream_name":"stdout","time":21.621055689,"data":"onpolicy_s6304               0.8574                 0.1831                 0.2671                       0.8747                                 0.8827                        NaN                               0.8715                    0.8885                               0.8623                    0.7728                  0.8424\n"}
+,{"stream_name":"stdout","time":21.621062379,"data":"onpolicy_s6305               0.8605                 0.1849                 0.2577                       0.8732                                 0.8881                        NaN                               0.8709                    0.8862                               0.8669                    0.7780                  0.8646\n"}
+,{"stream_name":"stdout","time":23.446990843000002,"data":"Spearman(expected on teacher bank, empirical) at gamma=2: 0.60 over 5 drafts (descriptive; n is tiny)\n"}
+,{"stream_name":"stdout","time":23.447065057,"data":"Spearman(expected on teacher bank, empirical) at gamma=4: 0.60 over 5 drafts (descriptive; n is tiny)\n"}
+,{"stream_name":"stdout","time":23.447085862,"data":"\n"}
+,{"stream_name":"stdout","time":23.447089365,"data":"== amortised deployment break-even (None = no measured saving, so it never pays back) ==\n"}
+,{"stream_name":"stdout","time":23.447092982,"data":"            run  gamma  upfront_s_excl_teacher_collection  share_of_teacher_collection_s  total_upfront_s  saving_per_request_vs_original_draft_s  requests_to_break_even_vs_original  saving_per_request_vs_target_only_s requests_to_break_even_vs_target_only   wall_s  updates\n"}
+,{"stream_name":"stdout","time":23.447097324,"data":"offpolicy_s6304      2                            180.619                        145.618          326.237                                   0.002                          155788.545                               -0.125                                  None  183.258      157\n"}
+,{"stream_name":"stdout","time":23.44710104,"data":"offpolicy_s6304      4                            180.619                        145.618          326.237                                   0.001                          223125.530                               -0.283                                  None  183.258      157\n"}
+,{"stream_name":"stdout","time":23.447104139,"data":"offpolicy_s6305      2                            178.231                        145.618          323.849                                   0.043                            7530.633                               -0.082                                  None  180.343      157\n"}
+,{"stream_name":"stdout","time":23.44710739,"data":"offpolicy_s6305      4                            178.231                        145.618          323.849                                  -0.050                                 NaN                               -0.333                                  None  180.343      157\n"}
+,{"stream_name":"stdout","time":23.447110491,"data":" onpolicy_s6304      2                           2193.981                          0.000         2193.981                                   0.033                           66760.303                               -0.094                                  None 2202.497      157\n"}
+,{"stream_name":"stdout","time":23.447115274,"data":" onpolicy_s6304      4                           2193.981                          0.000         2193.981                                  -0.067                                 NaN                               -0.349                                  None 2202.497      157\n"}
+,{"stream_name":"stdout","time":23.447118375,"data":" onpolicy_s6305      2                           2214.015                          0.000         2214.015                                   0.039                           57197.176                               -0.088                                  None 2222.720      157\n"}
+,{"stream_name":"stdout","time":23.447121608,"data":" onpolicy_s6305      4                           2214.015                          0.000         2214.015                                  -0.051                                 NaN                               -0.334                                  None 2222.720      157\n"}
+,{"stream_name":"stdout","time":26.336686289,"data":"== (fix 2) expected acceptance on target-law banks vs empirical acceptance ==\n"}
+,{"stream_name":"stdout","time":26.336738856,"data":"                 expected 1-TV, teacher_T1_ours  expected 1-TV, exact_spec_original_gamma4  expected 1-TV, teacher  empirical accepted/examined, gamma=2  measured speedup, gamma=2  empirical accepted/examined, gamma=4  measured speedup, gamma=4\n"}
+,{"stream_name":"stdout","time":26.33675646,"data":"draft                                                                                                                                                                                                                                               \n"}
+,{"stream_name":"stdout","time":26.336760238,"data":"original                                 0.8648                                     0.8801                  0.8565                                0.8629                     0.8852                                0.8675                     0.7789\n"}
+,{"stream_name":"stdout","time":26.336763485,"data":"offpolicy_s6304                          0.8718                                     0.8884                  0.8625                                0.8668                     0.8871                                0.8784                     0.7966\n"}
+,{"stream_name":"stdout","time":26.336766511,"data":"offpolicy_s6305                          0.8741                                     0.8902                  0.8661                                0.8735                     0.8844                                0.8727                     0.7932\n"}
+,{"stream_name":"stdout","time":26.336769712,"data":"onpolicy_s6304                           0.8662                                     0.8827                  0.8574                                0.8715                     0.8885                                0.8623                     0.7728\n"}
+,{"stream_name":"stdout","time":26.336772865,"data":"onpolicy_s6305                           0.8689                                     0.8881                  0.8605                                0.8709                     0.8862                                0.8669                     0.7780\n"}
+,{"stream_name":"stdout","time":26.336776097,"data":"            reference_bank  gamma  spearman  mean_empirical_minus_expected  n_drafts\n"}
+,{"stream_name":"stdout","time":26.336778806,"data":"           teacher_T1_ours      2       0.6                        -0.0000         5\n"}
+,{"stream_name":"stdout","time":26.336781511,"data":"           teacher_T1_ours      4       0.6                         0.0004         5\n"}
+,{"stream_name":"stdout","time":26.336785468,"data":"exact_spec_original_gamma4      2       0.6                        -0.0168         5\n"}
+,{"stream_name":"stdout","time":26.336788327,"data":"exact_spec_original_gamma4      4       0.6                        -0.0164         5\n"}
+,{"stream_name":"stdout","time":26.336791,"data":"                   teacher      2       0.6                         0.0085         5\n"}
+,{"stream_name":"stdout","time":26.336793674,"data":"                   teacher      4       0.6                         0.0090         5\n"}
+,{"stream_name":"stdout","time":26.886561426,"data":"          draft      sub  expected_T1bank  n_prefixes  empirical_gamma2  empirical_gamma4\n"}
+,{"stream_name":"stdout","time":26.886604359,"data":"       original     math           0.8762        1920            0.8803            0.8837\n"}
+,{"stream_name":"stdout","time":26.886610431,"data":"       original familiar           0.8364         307            0.8067            0.8077\n"}
+,{"stream_name":"stdout","time":26.886615605,"data":"       original  shifted           0.8118         248            0.7959            0.8009\n"}
+,{"stream_name":"stdout","time":26.886620842,"data":"offpolicy_s6304     math           0.8763        1920            0.8781            0.8895\n"}
+,{"stream_name":"stdout","time":26.886625431,"data":"offpolicy_s6304 familiar           0.9037         307            0.8627            0.8807\n"}
+,{"stream_name":"stdout","time":26.886652118,"data":"offpolicy_s6304  shifted           0.7981         248            0.7719            0.7706\n"}
+,{"stream_name":"stdout","time":26.886656422,"data":"offpolicy_s6305     math           0.8781        1920            0.8798            0.8861\n"}
+,{"stream_name":"stdout","time":26.886660229,"data":"offpolicy_s6305 familiar           0.9041         307            0.8921            0.8635\n"}
+,{"stream_name":"stdout","time":26.886664068,"data":"offpolicy_s6305  shifted           0.8055         248            0.7891            0.7739\n"}
+,{"stream_name":"stdout","time":26.886667997,"data":" onpolicy_s6304     math           0.8720        1920            0.8816            0.8707\n"}
+,{"stream_name":"stdout","time":26.886672347,"data":" onpolicy_s6304 familiar           0.8926         307            0.8565            0.8593\n"}
+,{"stream_name":"stdout","time":26.886676477,"data":" onpolicy_s6304  shifted           0.7887         248            0.7876            0.7848\n"}
+,{"stream_name":"stdout","time":26.886680509,"data":" onpolicy_s6305     math           0.8724        1920            0.8767            0.8764\n"}
+,{"stream_name":"stdout","time":26.88668477,"data":" onpolicy_s6305 familiar           0.9005         307            0.8684            0.8591\n"}
+,{"stream_name":"stdout","time":26.886689,"data":" onpolicy_s6305  shifted           0.8026         248            0.8112            0.7892\n"}
+,{"stream_name":"stdout","time":27.511543409,"data":"\n"}
+,{"stream_name":"stdout","time":27.511599897,"data":"== (fix 1, 5) standalone accuracy per model, 95% bootstrap intervals over prompts (2 repetitions averaged per prompt) ==\n"}
+,{"stream_name":"stdout","time":27.511606912,"data":"sub                       familiar                         math         shifted             \n"}
+,{"stream_name":"stdout","time":27.511611838,"data":"metric             content_correct strict_exact content_correct content_correct strict_exact\n"}
+,{"stream_name":"stdout","time":27.511615759,"data":"model                                                                                       \n"}
+,{"stream_name":"stdout","time":27.511619847,"data":"offpolicy_s6304              0.933         0.35           0.258           0.933        0.867\n"}
+,{"stream_name":"stdout","time":27.51162378,"data":"offpolicy_s6305              0.950         0.35           0.292           0.950        0.917\n"}
+,{"stream_name":"stdout","time":27.511628243,"data":"onpolicy_s6304               0.950         0.35           0.242           0.917        0.767\n"}
+,{"stream_name":"stdout","time":27.511632343,"data":"onpolicy_s6305               0.950         0.35           0.242           0.967        0.950\n"}
+,{"stream_name":"stdout","time":27.511636102,"data":"original                     0.750         0.30           0.358           0.933        0.900\n"}
+,{"stream_name":"stdout","time":27.511639908,"data":"target (reference)           0.983         0.35           0.658           0.933        0.683\n"}
+,{"stream_name":"stdout","time":27.511643884,"data":"\n"}
+,{"stream_name":"stdout","time":27.511647584,"data":"== paired differences (95% intervals over prompts) ==\n"}
+,{"stream_name":"stdout","time":27.511651725,"data":"     sub          metric                       comparison   diff     lo     hi  n_prompts  excludes_zero\n"}
+,{"stream_name":"stdout","time":27.511655851,"data":"    math content_correct       offpolicy_s6304 - original -0.100 -0.192 -0.008         60           True\n"}
+,{"stream_name":"stdout","time":27.511660652,"data":"    math content_correct       offpolicy_s6305 - original -0.067 -0.150  0.017         60          False\n"}
+,{"stream_name":"stdout","time":27.511679969,"data":"    math content_correct        onpolicy_s6304 - original -0.117 -0.192 -0.042         60           True\n"}
+,{"stream_name":"stdout","time":27.511685034,"data":"    math content_correct        onpolicy_s6305 - original -0.117 -0.200 -0.033         60           True\n"}
+,{"stream_name":"stdout","time":27.511689478,"data":"    math content_correct    target (reference) - original  0.300  0.208  0.392         60           True\n"}
+,{"stream_name":"stdout","time":27.511693686,"data":"    math content_correct onpolicy_s6304 - offpolicy_s6304 -0.017 -0.108  0.083         60          False\n"}
+,{"stream_name":"stdout","time":27.511697635,"data":"    math content_correct onpolicy_s6305 - offpolicy_s6305 -0.050 -0.125  0.017         60          False\n"}
+,{"stream_name":"stdout","time":27.511702382,"data":"familiar content_correct       offpolicy_s6304 - original  0.183  0.067  0.317         30           True\n"}
+,{"stream_name":"stdout","time":27.511709315,"data":"familiar content_correct       offpolicy_s6305 - original  0.200  0.067  0.350         30           True\n"}
+,{"stream_name":"stdout","time":27.511713542,"data":"familiar content_correct        onpolicy_s6304 - original  0.200  0.067  0.350         30           True\n"}
+,{"stream_name":"stdout","time":27.511717523,"data":"familiar content_correct        onpolicy_s6305 - original  0.200  0.067  0.350         30           True\n"}
+,{"stream_name":"stdout","time":27.511721649,"data":"familiar content_correct    target (reference) - original  0.233  0.117  0.367         30           True\n"}
+,{"stream_name":"stdout","time":27.511725879,"data":"familiar content_correct onpolicy_s6304 - offpolicy_s6304  0.017  0.000  0.050         30          False\n"}
+,{"stream_name":"stdout","time":27.511729797,"data":"familiar content_correct onpolicy_s6305 - offpolicy_s6305  0.000  0.000  0.000         30          False\n"}
+,{"stream_name":"stdout","time":27.511733729,"data":"familiar    strict_exact       offpolicy_s6304 - original  0.050  0.000  0.100         30          False\n"}
+,{"stream_name":"stdout","time":27.511738092999998,"data":"familiar    strict_exact       offpolicy_s6305 - original  0.050  0.000  0.100         30          False\n"}
+,{"stream_name":"stdout","time":27.511742491,"data":"familiar    strict_exact        onpolicy_s6304 - original  0.050  0.000  0.100         30          False\n"}
+,{"stream_name":"stdout","time":27.511746966,"data":"familiar    strict_exact        onpolicy_s6305 - original  0.050  0.000  0.100         30          False\n"}
+,{"stream_name":"stdout","time":27.511751336,"data":"familiar    strict_exact    target (reference) - original  0.050  0.000  0.100         30          False\n"}
+,{"stream_name":"stdout","time":27.511755677,"data":"familiar    strict_exact onpolicy_s6304 - offpolicy_s6304  0.000  0.000  0.000         30          False\n"}
+,{"stream_name":"stdout","time":27.511759534,"data":"familiar    strict_exact onpolicy_s6305 - offpolicy_s6305  0.000  0.000  0.000         30          False\n"}
+,{"stream_name":"stdout","time":27.511763687,"data":" shifted content_correct       offpolicy_s6304 - original  0.000 -0.050  0.050         30          False\n"}
+,{"stream_name":"stdout","time":27.51176778,"data":" shifted content_correct       offpolicy_s6305 - original  0.017 -0.033  0.067         30          False\n"}
+,{"stream_name":"stdout","time":27.511771784,"data":" shifted content_correct        onpolicy_s6304 - original -0.017 -0.100  0.067         30          False\n"}
+,{"stream_name":"stdout","time":27.511775997,"data":" shifted content_correct        onpolicy_s6305 - original  0.033  0.000  0.083         30          False\n"}
+,{"stream_name":"stdout","time":27.511785786,"data":" shifted content_correct    target (reference) - original  0.000 -0.100  0.083         30          False\n"}
+,{"stream_name":"stdout","time":27.51179032,"data":" shifted content_correct onpolicy_s6304 - offpolicy_s6304 -0.017 -0.083  0.050         30          False\n"}
+,{"stream_name":"stdout","time":27.511794751,"data":" shifted content_correct onpolicy_s6305 - offpolicy_s6305  0.017  0.000  0.050         30          False\n"}
+,{"stream_name":"stdout","time":27.511799913,"data":" shifted    strict_exact       offpolicy_s6304 - original -0.033 -0.117  0.067         30          False\n"}
+,{"stream_name":"stdout","time":27.511804443,"data":" shifted    strict_exact       offpolicy_s6305 - original  0.017 -0.083  0.117         30          False\n"}
+,{"stream_name":"stdout","time":27.511808692,"data":" shifted    strict_exact        onpolicy_s6304 - original -0.133 -0.267 -0.017         30           True\n"}
+,{"stream_name":"stdout","time":27.511812979,"data":" shifted    strict_exact        onpolicy_s6305 - original  0.050  0.000  0.133         30          False\n"}
+,{"stream_name":"stdout","time":27.511817259,"data":" shifted    strict_exact    target (reference) - original -0.217 -0.383 -0.050         30           True\n"}
+,{"stream_name":"stdout","time":27.511821557,"data":" shifted    strict_exact onpolicy_s6304 - offpolicy_s6304 -0.100 -0.200  0.000         30          False\n"}
+,{"stream_name":"stdout","time":27.511825833,"data":" shifted    strict_exact onpolicy_s6305 - offpolicy_s6305  0.033 -0.033  0.100         30          False\n"}
+,{"stream_name":"stdout","time":27.511830223,"data":"\n"}
+,{"stream_name":"stdout","time":27.511841744,"data":"share of short-form outputs that repeat the first 40 characters of their input (echo check): {'offpolicy_s6304': 0.0, 'offpolicy_s6305': 0.0, 'onpolicy_s6304': 0.0, 'onpolicy_s6305': 0.008, 'original': 0.0, 'target (reference)': 0.0}\n"}
+,{"stream_name":"stdout","time":27.511846209,"data":"share of short-form outputs with no extractable answer of the gold's type: {'offpolicy_s6304': 0.017, 'offpolicy_s6305': 0.017, 'onpolicy_s6304': 0.017, 'onpolicy_s6305': 0.025, 'original': 0.1, 'target (reference)': 0.033}\n"}
+,{"stream_name":"stderr","time":31.233214678,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":31.233248059,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":31.465634275,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":31.465668578,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":32.400291505,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":32.497011465,"data":"[NbConvertApp] Writing 227701 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":35.793203198,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36.517564018,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":36.517595216,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":36.517920135,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":36.5181807,"data":"[NbConvertApp] Writing 376158 bytes to __results__.html\n"}
+]
