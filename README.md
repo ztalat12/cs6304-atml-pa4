@@ -151,7 +151,10 @@ Each change is a separate commit on this branch.
   - 3B adds a teacher bank drawn with its own target-only sampler at pure temperature 1 (`teacher_T1_ours`) as the clean
     reference for the consistency control; the supplied banks are used unchanged (see the known notes);
   - 3B/3C/3D find attached outputs with recursive globs (Kaggle mounts them one level deeper than the original patterns); 3A can
-    resume from its own attached output; 3B/3C save the counts of the draft = target check run.
+    resume from its own attached output; 3B/3C save the counts of the draft = target check run;
+  - **after the runs:** the draft = target check divides by examined, not proposed, proposals, and 3A also saves that run's
+    counts. The committed 3A/3B/3C outputs were produced before this change and report the old check as failed; the notebooks
+    were not re-run for it. On the saved counts the corrected check passes (32/33 = 0.970, 8 bonus rounds).
 
 ## Known notes
 
@@ -174,7 +177,8 @@ Each change is a separate commit on this branch.
 * Task 3, check not ok in 3A, 3B and 3C (reported as written): "draft = target on the real model: (almost) every proposal accepted
   and fully-accepted rounds use the bonus path", actual "acceptance 0.889, bonus rounds 8". The saved counts (rounds 9, proposed
   36, examined 33, accepted 32) show one rejection, from FP16 differences between the target's single-token and 5-token passes;
-  the check divides by proposed, not examined, proposals. The exact Markov χ² test and every cache test pass.
+  the check divided by proposed, not examined, proposals. The exact Markov χ² test and every cache test pass. The check is
+  corrected in the notebooks (see "Changes made"); the committed outputs still show the original check as run.
 
 * Task 3B's short-form "accuracy" (`standalone_accuracy_summary.csv`) is a strict whole-output match, so it measures answer
   FORMAT: "The number of crates purchased is 888" for gold `888` counts as wrong, and every model scores 0.35 on familiar
