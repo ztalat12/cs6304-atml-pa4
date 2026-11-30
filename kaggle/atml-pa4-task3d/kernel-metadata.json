@@ -11,6 +11,7 @@
   "dataset_sources": [],
   "competition_sources": [],
   "kernel_sources": [
+    "YOUR_KAGGLE_USERNAME/atml-pa4-0-data-setup",
     "YOUR_KAGGLE_USERNAME/atml-pa4-task3a",
     "YOUR_KAGGLE_USERNAME/atml-pa4-task3b",
     "YOUR_KAGGLE_USERNAME/atml-pa4-task3c"
