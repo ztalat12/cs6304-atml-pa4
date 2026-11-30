@@ -412,12 +412,218 @@
      }
     },
     "n_units_off_uniform": 37
+   },
+   {
+    "id": "uniform",
+    "measure": "uniform",
+    "bits_by_group": [
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     },
+     {
+      "qkv": 4,
+      "o": 4,
+      "gu": 4,
+      "down": 4
+     }
+    ],
+    "dp_objective": 0.04734169152333312,
+    "total_bytes": 1152928768,
+    "budget_bytes": 1152928768,
+    "dev_nll": 2.576612162018586,
+    "nominal_bits_per_weight": 4.0,
+    "blocks_per_bits_by_group": {
+     "qkv": {
+      "2": 0,
+      "3": 0,
+      "4": 28,
+      "8": 0
+     },
+     "o": {
+      "2": 0,
+      "3": 0,
+      "4": 28,
+      "8": 0
+     },
+     "gu": {
+      "2": 0,
+      "3": 0,
+      "4": 28,
+      "8": 0
+     },
+     "down": {
+      "2": 0,
+      "3": 0,
+      "4": 28,
+      "8": 0
+     }
+    },
+    "n_units_off_uniform": 0
    }
   ],
-  "selected": "probe_dnll_groupdp",
+  "selected": "uniform",
   "rule": "lowest DEV NLL (C4-train dev manifest)",
   "unit": "input-sharing projection group per block",
-  "frozen_at": "2026-11-29 06:55:49"
+  "frozen_at": "2026-11-30 06:19:59"
  },
  "3": {
   "candidates": [
@@ -832,11 +1038,217 @@
      }
     },
     "n_units_off_uniform": 64
+   },
+   {
+    "id": "uniform",
+    "measure": "uniform",
+    "bits_by_group": [
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     },
+     {
+      "qkv": 3,
+      "o": 3,
+      "gu": 3,
+      "down": 3
+     }
+    ],
+    "dp_objective": 0.2176395564817759,
+    "total_bytes": 989154304,
+    "budget_bytes": 989154304,
+    "dev_nll": 2.8379482290612446,
+    "nominal_bits_per_weight": 3.0,
+    "blocks_per_bits_by_group": {
+     "qkv": {
+      "2": 0,
+      "3": 28,
+      "4": 0,
+      "8": 0
+     },
+     "o": {
+      "2": 0,
+      "3": 28,
+      "4": 0,
+      "8": 0
+     },
+     "gu": {
+      "2": 0,
+      "3": 28,
+      "4": 0,
+      "8": 0
+     },
+     "down": {
+      "2": 0,
+      "3": 28,
+      "4": 0,
+      "8": 0
+     }
+    },
+    "n_units_off_uniform": 0
    }
   ],
   "selected": "probe_dnll_groupdp",
   "rule": "lowest DEV NLL (C4-train dev manifest)",
   "unit": "input-sharing projection group per block",
-  "frozen_at": "2026-11-29 06:56:00"
+  "frozen_at": "2026-11-30 06:20:14"
  }
 }

@@ -396,6 +396,12 @@
   "ok": true
  },
  {
+  "label": "Q3 INT4-budget uniform candidate reproduces the Q2 INT4 model (same dev NLL)",
+  "intended": "2.576612",
+  "actual": "2.576612",
+  "ok": true
+ },
+ {
   "label": "Q3 INT4-budget probe_dnll_groupdp: packed bytes do not exceed the Q2 uniform budget",
   "intended": "<= 1,152,928,768",
   "actual": "1,152,830,464",
@@ -408,6 +414,18 @@
   "ok": true
  },
  {
+  "label": "Q3 INT4-budget uniform: packed bytes do not exceed the Q2 uniform budget",
+  "intended": "<= 1,152,928,768",
+  "actual": "1,152,928,768",
+  "ok": true
+ },
+ {
+  "label": "Q3 INT3-budget uniform candidate reproduces the Q2 INT3 model (same dev NLL)",
+  "intended": "2.837948",
+  "actual": "2.837948",
+  "ok": true
+ },
+ {
   "label": "Q3 INT3-budget probe_dnll_groupdp: packed bytes do not exceed the Q2 uniform budget",
   "intended": "<= 989,154,304",
   "actual": "989,154,304",
@@ -417,6 +435,12 @@
   "label": "Q3 INT3-budget awq_proxy_groupdp: packed bytes do not exceed the Q2 uniform budget",
   "intended": "<= 989,154,304",
   "actual": "989,105,152",
+  "ok": true
+ },
+ {
+  "label": "Q3 INT3-budget uniform: packed bytes do not exceed the Q2 uniform budget",
+  "intended": "<= 989,154,304",
+  "actual": "989,154,304",
   "ok": true
  },
  {

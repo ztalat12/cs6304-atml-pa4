@@ -44,7 +44,7 @@
   "total_model_MB": 943.2841796875
  },
  "latency": null,
- "compression_time_s": 0.4999783639996167,
+ "compression_time_s": 0.5013481340000681,
  "local_errors": {
   "0.q_proj": 0.002695811878586773,
   "0.k_proj": 0.03906691629608539,
@@ -592,5 +592,5 @@
   },
   "compression_peak_alloc_MB": 3295.59423828125
  },
- "finished": "2026-11-29 07:07:15"
+ "finished": "2026-11-30 06:32:07"
 }
